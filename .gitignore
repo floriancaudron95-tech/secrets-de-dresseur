@@ -5,3 +5,5 @@ livraison/
 # pistes audio régénérables (voix : scripts/voice.py --reuse ; musique et bruitages : scripts/audio.py)
 public/ep*/*.wav
 public/sfx/*.wav
+__pycache__/
+*.pyc

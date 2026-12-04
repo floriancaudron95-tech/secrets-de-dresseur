@@ -544,7 +544,7 @@ export const Compare: T = ({x}) => {
       {items.map((it, k) => {
         const op = lin(f, ts[k] + 4, ts[k] + 10);
         return (
-          <div key={k} style={{position: 'absolute', left: vx(xs[k]) - 160, width: 320, top: 850, textAlign: 'center', opacity: op}}>
+          <div key={k} style={{position: 'absolute', left: vx(xs[k]) - 160, width: 320, top: n === 3 ? 760 : 850, textAlign: 'center', opacity: op}}>
             <div style={{fontFamily: FONT.jeu, fontWeight: 700, fontSize: n === 3 ? 44 : 56, color: C.craie, textShadow: pixelOutline(C.nuit, 5, 4), lineHeight: 1.1}}>{it.label}</div>
             {it.value ? <div style={{marginTop: 22, fontFamily: FONT.titre, fontSize: n === 3 ? 34 : 44, color: C.or, textShadow: pixelOutline(C.nuit, 5, 5), whiteSpace: 'nowrap'}}>{it.value}</div> : null}
           </div>
@@ -644,13 +644,14 @@ export const Outro: T = ({x}) => {
     }
     gridBg(c, 180, 320, f, '#1d1240', '#2a1a58', 0.25);
     stars(c, 180, 320, f, 33, 80);
-    const cy = 158 + Math.round(Math.sin(f / 10) * 3);
+    // Pokémon entre le logo (≈ y 420) et la question (y 1050) : pied à y virtuel 170 (≈ y 1020 vidéo)
+    const cy = 152 + Math.round(Math.sin(f / 10) * 3);
     halo(c, 90, cy - 16, 40, a.main, a.glow, 0.5 + 0.15 * Math.sin(f / 6));
     if (star) {
       const b = bounce(lin(f, pEnd, pEnd + 16));
-      ellipse(c, 90, 177, 18, 3, 'rgba(0,0,0,0.35)');
-      mon(c, star, 90, 176 - Math.round((1 - b) * 40), {outline: C.nuit});
-    } else sprite(c, BALL, 84, 150);
+      ellipse(c, 90, 171, 18, 3, 'rgba(0,0,0,0.35)');
+      mon(c, star, 90, 170 - Math.round((1 - b) * 40), {outline: C.nuit});
+    } else sprite(c, BALL, 84, 144);
     sparkleRing(c, 90, cy - 16, f - pEnd, 40, 30, [a.glow, C.or], 6);
   };
   const End: React.FC = () => {
@@ -662,7 +663,7 @@ export const Outro: T = ({x}) => {
         <div style={{position: 'absolute', left: 0, right: 0, top: 300, display: 'flex', justifyContent: 'center', transform: `scale(${backOut(lin(k, 0, 10))})`}}>
           <SeriesLogo scale={1.15} />
         </div>
-        <div style={{position: 'absolute', left: 60, right: 60, top: 590, textAlign: 'center', opacity: lin(k, 6, 12), fontFamily: FONT.jeu, fontWeight: 700, fontSize: s.question.length > 26 ? 56 : 66, lineHeight: 1.15, color: C.craie, textShadow: pixelOutline(C.nuit, 5, 4)}}>
+        <div style={{position: 'absolute', left: 60, right: 60, top: 1050, textAlign: 'center', opacity: lin(k, 6, 12), fontFamily: FONT.jeu, fontWeight: 700, fontSize: s.question.length > 40 ? 48 : s.question.length > 26 ? 56 : 66, lineHeight: 1.15, color: C.craie, textShadow: pixelOutline(C.nuit, 5, 4)}}>
           {s.question}
         </div>
         <div style={{position: 'absolute', left: 0, right: 0, top: 1210, display: 'flex', justifyContent: 'center', opacity: lin(k, 14, 20)}}>

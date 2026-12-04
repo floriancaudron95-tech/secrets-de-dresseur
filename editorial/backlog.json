@@ -1,22 +1,174 @@
 {
  "_doc": "Réserve de sujets. Rien ici n'est encore vérifié : chaque fait est recherché et recoupé (≥ 2 sources fiables) au moment de la production. Sujet invérifiable → statut « rejeté » avec la raison. Statuts : idée | produit | rejeté.",
- "mix": {"cartes": 0.40, "jeux": 0.30, "origines": 0.15, "anime": 0.10, "pop": 0.05},
+ "mix": {
+  "cartes": 0.4,
+  "jeux": 0.3,
+  "origines": 0.15,
+  "anime": 0.1,
+  "pop": 0.05
+ },
  "topics": [
-  {"id": "pikachu-illustrator", "category": "cartes", "status": "idée", "angle": "La carte la plus chère du monde : un prix de concours d'illustration CoroCoro, quelques dizaines d'exemplaires, des ventes record.", "leads": ["Bulbapedia : Illustrator (promo)", "Guinness World Records", "PSA", "ventes Goldin"]},
-  {"id": "charizard-1st-edition", "category": "cartes", "status": "idée", "angle": "Pourquoi le Dracaufeu Édition 1 du Set de Base vaut une fortune (tirage, « shadowless », gradation).", "leads": ["Bulbapedia : Charizard (Base Set 4)", "PSA population report", "ventes aux enchères"]},
-  {"id": "topsun-1995", "category": "cartes", "status": "idée", "angle": "Avant le JCC : les cartes Topsun de 1995, et les rares « dos bleus ».", "leads": ["Bulbapedia : Topsun cards", "PSA"]},
-  {"id": "ancient-mew", "category": "cartes", "status": "idée", "angle": "Ancient Mew : la carte aux glyphes donnée au cinéma en 2000, et son « langage » secret.", "leads": ["Bulbapedia : Ancient Mew (promo)", "Pokémon : le film 2"]},
-  {"id": "trophy-pikachu", "category": "cartes", "status": "idée", "angle": "Les cartes trophées No.1 Trainer : impossible à acheter, il faut gagner un championnat.", "leads": ["Bulbapedia : No.1 Trainer", "PSA"]},
-  {"id": "kangaskhan-parent-child", "category": "cartes", "status": "idée", "angle": "Le Kangourex du tournoi parent-enfant de 1998 : une carte qu'on gagnait en équipe avec son parent.", "leads": ["Bulbapedia : Kangaskhan (Parent/Child Mega Battle promo)"]},
-  {"id": "machamp-1st-edition", "category": "cartes", "status": "idée", "angle": "Mackogneur, la seule carte Édition 1 « banale » du Set de Base (decks de démarrage).", "leads": ["Bulbapedia : Machamp (Base Set 8)"]},
-  {"id": "missingno", "category": "jeux", "status": "idée", "angle": "MissingNo. : le bug de l'île Cramois'Île qui dupliquait les objets.", "leads": ["Bulbapedia : MissingNo.", "Nintendo Power 1999 (avertissement officiel)"]},
-  {"id": "gold-silver-compression", "category": "jeux", "status": "idée", "angle": "Comment Satoru Iwata a fait tenir Kanto dans Or et Argent grâce à la compression.", "leads": ["Iwata Asks HGSS", "Shigeki Morimoto (interview 2018)"]},
-  {"id": "rhydon-first", "category": "jeux", "status": "idée", "angle": "Rhinoféros, premier Pokémon jamais créé (n°1 dans le code du jeu).", "leads": ["Bulbapedia : Rhydon", "index interne Gen I"]},
-  {"id": "lavender-town", "category": "jeux", "status": "idée", "angle": "Le « syndrome de Lavanville » : une creepypasta, pas un fait. Ce qui est vrai sur la musique.", "leads": ["Know Your Meme / creepypasta", "Bulbapedia : Lavender Town"]},
-  {"id": "spaceworld-97", "category": "jeux", "status": "idée", "angle": "La démo Space World 1997 d'Or et Argent : les Pokémon abandonnés révélés en 2018/2020.", "leads": ["Bulbapedia : Pokémon Gold and Silver beta", "fuite 2020"]},
-  {"id": "capsule-monsters", "category": "origines", "status": "idée", "angle": "Avant « Pokémon » : le projet Capsule Monsters et l'enfance de Satoshi Tajiri chasseur d'insectes.", "leads": ["Time (1999) interview Tajiri", "Bulbapedia : Capsule Monsters"]},
-  {"id": "pikachu-name", "category": "origines", "status": "idée", "angle": "Pourquoi Pikachu s'appelle Pikachu (pika + chu), et qui l'a dessiné.", "leads": ["Atsuko Nishida interviews", "Bulbapedia : Pikachu"]},
-  {"id": "porygon-episode", "category": "anime", "status": "idée", "angle": "L'épisode 38 « Dennō Senshi Porygon » (16/12/1997) et les centaines d'enfants hospitalisés.", "leads": ["Bulbapedia : EP038", "presse japonaise 1997", "étude médicale (Epilepsia)"]},
-  {"id": "pokemon-go-launch", "category": "pop", "status": "idée", "angle": "Pokémon GO en 2016 : les records de téléchargement homologués par Guinness.", "leads": ["Guinness World Records 2016", "Niantic"]}
+  {
+   "id": "pikachu-illustrator",
+   "category": "cartes",
+   "status": "produit",
+   "angle": "La carte la plus chère du monde : un prix de concours d'illustration CoroCoro, quelques dizaines d'exemplaires, des ventes record.",
+   "leads": [
+    "Bulbapedia : Illustrator (promo)",
+    "Guinness World Records",
+    "PSA",
+    "ventes Goldin"
+   ]
+  },
+  {
+   "id": "charizard-1st-edition",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Pourquoi le Dracaufeu Édition 1 du Set de Base vaut une fortune (tirage, « shadowless », gradation).",
+   "leads": [
+    "Bulbapedia : Charizard (Base Set 4)",
+    "PSA population report",
+    "ventes aux enchères"
+   ]
+  },
+  {
+   "id": "topsun-1995",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Avant le JCC : les cartes Topsun de 1995, et les rares « dos bleus ».",
+   "leads": [
+    "Bulbapedia : Topsun cards",
+    "PSA"
+   ]
+  },
+  {
+   "id": "ancient-mew",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Ancient Mew : la carte aux glyphes donnée au cinéma en 2000, et son « langage » secret.",
+   "leads": [
+    "Bulbapedia : Ancient Mew (promo)",
+    "Pokémon : le film 2"
+   ]
+  },
+  {
+   "id": "trophy-pikachu",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Les cartes trophées No.1 Trainer : impossible à acheter, il faut gagner un championnat.",
+   "leads": [
+    "Bulbapedia : No.1 Trainer",
+    "PSA"
+   ]
+  },
+  {
+   "id": "kangaskhan-parent-child",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Le Kangourex du tournoi parent-enfant de 1998 : une carte qu'on gagnait en équipe avec son parent.",
+   "leads": [
+    "Bulbapedia : Kangaskhan (Parent/Child Mega Battle promo)"
+   ]
+  },
+  {
+   "id": "machamp-1st-edition",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Mackogneur, la seule carte Édition 1 « banale » du Set de Base (decks de démarrage).",
+   "leads": [
+    "Bulbapedia : Machamp (Base Set 8)"
+   ]
+  },
+  {
+   "id": "missingno",
+   "category": "jeux",
+   "status": "idée",
+   "angle": "MissingNo. : le bug de l'île Cramois'Île qui dupliquait les objets.",
+   "leads": [
+    "Bulbapedia : MissingNo.",
+    "Nintendo Power 1999 (avertissement officiel)"
+   ]
+  },
+  {
+   "id": "gold-silver-compression",
+   "category": "jeux",
+   "status": "idée",
+   "angle": "Comment Satoru Iwata a fait tenir Kanto dans Or et Argent grâce à la compression.",
+   "leads": [
+    "Iwata Asks HGSS",
+    "Shigeki Morimoto (interview 2018)"
+   ]
+  },
+  {
+   "id": "rhydon-first",
+   "category": "jeux",
+   "status": "idée",
+   "angle": "Rhinoféros, premier Pokémon jamais créé (n°1 dans le code du jeu).",
+   "leads": [
+    "Bulbapedia : Rhydon",
+    "index interne Gen I"
+   ]
+  },
+  {
+   "id": "lavender-town",
+   "category": "jeux",
+   "status": "idée",
+   "angle": "Le « syndrome de Lavanville » : une creepypasta, pas un fait. Ce qui est vrai sur la musique.",
+   "leads": [
+    "Know Your Meme / creepypasta",
+    "Bulbapedia : Lavender Town"
+   ]
+  },
+  {
+   "id": "spaceworld-97",
+   "category": "jeux",
+   "status": "idée",
+   "angle": "La démo Space World 1997 d'Or et Argent : les Pokémon abandonnés révélés en 2018/2020.",
+   "leads": [
+    "Bulbapedia : Pokémon Gold and Silver beta",
+    "fuite 2020"
+   ]
+  },
+  {
+   "id": "capsule-monsters",
+   "category": "origines",
+   "status": "idée",
+   "angle": "Avant « Pokémon » : le projet Capsule Monsters et l'enfance de Satoshi Tajiri chasseur d'insectes.",
+   "leads": [
+    "Time (1999) interview Tajiri",
+    "Bulbapedia : Capsule Monsters"
+   ]
+  },
+  {
+   "id": "pikachu-name",
+   "category": "origines",
+   "status": "idée",
+   "angle": "Pourquoi Pikachu s'appelle Pikachu (pika + chu), et qui l'a dessiné.",
+   "leads": [
+    "Atsuko Nishida interviews",
+    "Bulbapedia : Pikachu"
+   ]
+  },
+  {
+   "id": "porygon-episode",
+   "category": "anime",
+   "status": "idée",
+   "angle": "L'épisode 38 « Dennō Senshi Porygon » (16/12/1997) et les centaines d'enfants hospitalisés.",
+   "leads": [
+    "Bulbapedia : EP038",
+    "presse japonaise 1997",
+    "étude médicale (Epilepsia)"
+   ]
+  },
+  {
+   "id": "pokemon-go-launch",
+   "category": "pop",
+   "status": "idée",
+   "angle": "Pokémon GO en 2016 : les records de téléchargement homologués par Guinness.",
+   "leads": [
+    "Guinness World Records 2016",
+    "Niantic"
+   ]
+  }
  ]
 }
