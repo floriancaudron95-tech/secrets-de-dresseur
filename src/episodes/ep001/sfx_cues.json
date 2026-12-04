@@ -1,0 +1,954 @@
+{
+ "fps": 30,
+ "totalFrames": 2428,
+ "cues": [
+  {
+   "at": 1,
+   "name": "beep",
+   "vol": 0.35
+  },
+  {
+   "at": 34,
+   "name": "glitch",
+   "vol": 0.4,
+   "len": 0.5
+  },
+  {
+   "at": 156,
+   "name": "appear",
+   "vol": 0.45
+  },
+  {
+   "at": 182,
+   "name": "jingle",
+   "vol": 0.62,
+   "len": 3.4
+  },
+  {
+   "at": 203,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 213,
+   "name": "whoosh",
+   "vol": 0.35
+  },
+  {
+   "at": 328,
+   "name": "drop",
+   "vol": 0.55
+  },
+  {
+   "at": 337,
+   "name": "drop",
+   "vol": 0.55
+  },
+  {
+   "at": 348,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 374,
+   "name": "select",
+   "vol": 0.4
+  },
+  {
+   "at": 381,
+   "name": "select",
+   "vol": 0.4
+  },
+  {
+   "at": 385,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 388,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 391,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 394,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 397,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 400,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 403,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 406,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 409,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 412,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 415,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 418,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 421,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 424,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 427,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 430,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 433,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 436,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 439,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 442,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 445,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 448,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 451,
+   "name": "tick",
+   "vol": 0.16,
+   "len": 0.2
+  },
+  {
+   "at": 456,
+   "name": "glitch",
+   "vol": 0.45,
+   "len": 0.5
+  },
+  {
+   "at": 458,
+   "name": "stamp",
+   "vol": 0.5
+  },
+  {
+   "at": 523,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 562,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 595,
+   "name": "beep",
+   "vol": 0.3
+  },
+  {
+   "at": 603,
+   "name": "type",
+   "vol": 0.3,
+   "len": 0.2
+  },
+  {
+   "at": 605,
+   "name": "type",
+   "vol": 0.3,
+   "len": 0.2
+  },
+  {
+   "at": 607,
+   "name": "type",
+   "vol": 0.3,
+   "len": 0.2
+  },
+  {
+   "at": 607,
+   "name": "blip",
+   "vol": 0.3
+  },
+  {
+   "at": 611,
+   "name": "type",
+   "vol": 0.3,
+   "len": 0.2
+  },
+  {
+   "at": 613,
+   "name": "type",
+   "vol": 0.3,
+   "len": 0.2
+  },
+  {
+   "at": 615,
+   "name": "type",
+   "vol": 0.3,
+   "len": 0.2
+  },
+  {
+   "at": 615,
+   "name": "blip",
+   "vol": 0.3
+  },
+  {
+   "at": 619,
+   "name": "type",
+   "vol": 0.3,
+   "len": 0.2
+  },
+  {
+   "at": 621,
+   "name": "type",
+   "vol": 0.3,
+   "len": 0.2
+  },
+  {
+   "at": 623,
+   "name": "type",
+   "vol": 0.3,
+   "len": 0.2
+  },
+  {
+   "at": 623,
+   "name": "blip",
+   "vol": 0.3
+  },
+  {
+   "at": 626,
+   "name": "type",
+   "vol": 0.3,
+   "len": 0.2
+  },
+  {
+   "at": 628,
+   "name": "type",
+   "vol": 0.3,
+   "len": 0.2
+  },
+  {
+   "at": 630,
+   "name": "type",
+   "vol": 0.3,
+   "len": 0.2
+  },
+  {
+   "at": 631,
+   "name": "blip",
+   "vol": 0.3
+  },
+  {
+   "at": 634,
+   "name": "type",
+   "vol": 0.3,
+   "len": 0.2
+  },
+  {
+   "at": 636,
+   "name": "type",
+   "vol": 0.3,
+   "len": 0.2
+  },
+  {
+   "at": 638,
+   "name": "type",
+   "vol": 0.3,
+   "len": 0.2
+  },
+  {
+   "at": 638,
+   "name": "blip",
+   "vol": 0.3
+  },
+  {
+   "at": 652,
+   "name": "lock",
+   "vol": 0.6
+  },
+  {
+   "at": 675,
+   "name": "alarm",
+   "vol": 0.18,
+   "len": 1
+  },
+  {
+   "at": 705,
+   "name": "stamp",
+   "vol": 0.55
+  },
+  {
+   "at": 739,
+   "name": "blip",
+   "vol": 0.35
+  },
+  {
+   "at": 770,
+   "name": "glitch",
+   "vol": 0.22,
+   "len": 0.5
+  },
+  {
+   "at": 770,
+   "name": "tick",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 772,
+   "name": "tick",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 774,
+   "name": "tick",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 776,
+   "name": "tick",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 778,
+   "name": "tick",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 780,
+   "name": "tick",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 782,
+   "name": "tick",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 784,
+   "name": "tick",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 786,
+   "name": "tick",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 788,
+   "name": "tick",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 790,
+   "name": "tick",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 792,
+   "name": "tick",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 794,
+   "name": "tick",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 811,
+   "name": "coin",
+   "vol": 0.45
+  },
+  {
+   "at": 848,
+   "name": "whoosh",
+   "vol": 0.4
+  },
+  {
+   "at": 876,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 913,
+   "name": "select",
+   "vol": 0.4
+  },
+  {
+   "at": 969,
+   "name": "beep",
+   "vol": 0.3
+  },
+  {
+   "at": 1003,
+   "name": "rise",
+   "vol": 0.38,
+   "len": 1.7
+  },
+  {
+   "at": 1051,
+   "name": "reveal",
+   "vol": 0.7,
+   "len": 2.3
+  },
+  {
+   "at": 1071,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1086,
+   "name": "bubble",
+   "vol": 0.25
+  },
+  {
+   "at": 1087,
+   "name": "pop",
+   "vol": 0.35
+  },
+  {
+   "at": 1126,
+   "name": "beep",
+   "vol": 0.28
+  },
+  {
+   "at": 1169,
+   "name": "select",
+   "vol": 0.4
+  },
+  {
+   "at": 1175,
+   "name": "whoosh",
+   "vol": 0.35
+  },
+  {
+   "at": 1189,
+   "name": "error",
+   "vol": 0.4
+  },
+  {
+   "at": 1201,
+   "name": "stamp",
+   "vol": 0.55
+  },
+  {
+   "at": 1228,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1341,
+   "name": "glitch",
+   "vol": 0.5,
+   "len": 0.6
+  },
+  {
+   "at": 1362,
+   "name": "battle",
+   "vol": 0.5
+  },
+  {
+   "at": 1372,
+   "name": "select",
+   "vol": 0.3
+  },
+  {
+   "at": 1421,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1429,
+   "name": "bubble",
+   "vol": 0.32
+  },
+  {
+   "at": 1434,
+   "name": "bubble",
+   "vol": 0.32
+  },
+  {
+   "at": 1439,
+   "name": "bubble",
+   "vol": 0.32
+  },
+  {
+   "at": 1444,
+   "name": "bubble",
+   "vol": 0.32
+  },
+  {
+   "at": 1445,
+   "name": "whoosh",
+   "vol": 0.45
+  },
+  {
+   "at": 1447,
+   "name": "boom",
+   "vol": 0.3
+  },
+  {
+   "at": 1449,
+   "name": "bubble",
+   "vol": 0.32
+  },
+  {
+   "at": 1454,
+   "name": "bubble",
+   "vol": 0.32
+  },
+  {
+   "at": 1474,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1503,
+   "name": "stamp",
+   "vol": 0.6
+  },
+  {
+   "at": 1545,
+   "name": "coin",
+   "vol": 0.4
+  },
+  {
+   "at": 1572,
+   "name": "fanfare",
+   "vol": 0.38,
+   "len": 1.6
+  },
+  {
+   "at": 1600,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1633,
+   "name": "select",
+   "vol": 0.32
+  },
+  {
+   "at": 1662,
+   "name": "mail",
+   "vol": 0.5
+  },
+  {
+   "at": 1683,
+   "name": "whoosh",
+   "vol": 0.35
+  },
+  {
+   "at": 1693,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1696,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1699,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1702,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1705,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1706,
+   "name": "appear",
+   "vol": 0.5
+  },
+  {
+   "at": 1717,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1725,
+   "name": "whoosh",
+   "vol": 0.25
+  },
+  {
+   "at": 1758,
+   "name": "boom",
+   "vol": 0.6
+  },
+  {
+   "at": 1759,
+   "name": "tick",
+   "vol": 0.18,
+   "len": 0.2
+  },
+  {
+   "at": 1761,
+   "name": "tick",
+   "vol": 0.18,
+   "len": 0.2
+  },
+  {
+   "at": 1763,
+   "name": "tick",
+   "vol": 0.18,
+   "len": 0.2
+  },
+  {
+   "at": 1763,
+   "name": "mail",
+   "vol": 0.16,
+   "len": 0.4
+  },
+  {
+   "at": 1765,
+   "name": "tick",
+   "vol": 0.18,
+   "len": 0.2
+  },
+  {
+   "at": 1767,
+   "name": "tick",
+   "vol": 0.18,
+   "len": 0.2
+  },
+  {
+   "at": 1769,
+   "name": "tick",
+   "vol": 0.18,
+   "len": 0.2
+  },
+  {
+   "at": 1771,
+   "name": "tick",
+   "vol": 0.18,
+   "len": 0.2
+  },
+  {
+   "at": 1771,
+   "name": "mail",
+   "vol": 0.18,
+   "len": 0.4
+  },
+  {
+   "at": 1773,
+   "name": "tick",
+   "vol": 0.18,
+   "len": 0.2
+  },
+  {
+   "at": 1775,
+   "name": "tick",
+   "vol": 0.18,
+   "len": 0.2
+  },
+  {
+   "at": 1777,
+   "name": "tick",
+   "vol": 0.18,
+   "len": 0.2
+  },
+  {
+   "at": 1779,
+   "name": "tick",
+   "vol": 0.18,
+   "len": 0.2
+  },
+  {
+   "at": 1779,
+   "name": "mail",
+   "vol": 0.16,
+   "len": 0.4
+  },
+  {
+   "at": 1781,
+   "name": "tick",
+   "vol": 0.18,
+   "len": 0.2
+  },
+  {
+   "at": 1783,
+   "name": "tick",
+   "vol": 0.18,
+   "len": 0.2
+  },
+  {
+   "at": 1787,
+   "name": "mail",
+   "vol": 0.18,
+   "len": 0.4
+  },
+  {
+   "at": 1795,
+   "name": "mail",
+   "vol": 0.16,
+   "len": 0.4
+  },
+  {
+   "at": 1803,
+   "name": "mail",
+   "vol": 0.18,
+   "len": 0.4
+  },
+  {
+   "at": 1822,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1830,
+   "name": "clock",
+   "vol": 0.35,
+   "len": 1.3
+  },
+  {
+   "at": 1863,
+   "name": "select",
+   "vol": 0.35
+  },
+  {
+   "at": 1943,
+   "name": "whoosh",
+   "vol": 0.35
+  },
+  {
+   "at": 1981,
+   "name": "rocket",
+   "vol": 0.45
+  },
+  {
+   "at": 1989,
+   "name": "pop",
+   "vol": 0.4
+  },
+  {
+   "at": 1998,
+   "name": "pop",
+   "vol": 0.4
+  },
+  {
+   "at": 2007,
+   "name": "pop",
+   "vol": 0.4
+  },
+  {
+   "at": 2029,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 2037,
+   "name": "glitch",
+   "vol": 0.2,
+   "len": 0.4
+  },
+  {
+   "at": 2058,
+   "name": "coin",
+   "vol": 0.4
+  },
+  {
+   "at": 2093,
+   "name": "reveal",
+   "vol": 0.45,
+   "len": 2.3
+  },
+  {
+   "at": 2148,
+   "name": "sparkle",
+   "vol": 0.5
+  },
+  {
+   "at": 2167,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 2199,
+   "name": "step",
+   "vol": 0.28,
+   "len": 0.2
+  },
+  {
+   "at": 2207,
+   "name": "step",
+   "vol": 0.28,
+   "len": 0.2
+  },
+  {
+   "at": 2215,
+   "name": "step",
+   "vol": 0.28,
+   "len": 0.2
+  },
+  {
+   "at": 2218,
+   "name": "bubble",
+   "vol": 0.35
+  },
+  {
+   "at": 2223,
+   "name": "step",
+   "vol": 0.28,
+   "len": 0.2
+  },
+  {
+   "at": 2231,
+   "name": "step",
+   "vol": 0.28,
+   "len": 0.2
+  },
+  {
+   "at": 2239,
+   "name": "step",
+   "vol": 0.28,
+   "len": 0.2
+  },
+  {
+   "at": 2247,
+   "name": "step",
+   "vol": 0.28,
+   "len": 0.2
+  },
+  {
+   "at": 2254,
+   "name": "blip",
+   "vol": 0.4
+  },
+  {
+   "at": 2260,
+   "name": "push",
+   "vol": 0.45,
+   "len": 1
+  },
+  {
+   "at": 2266,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 2303,
+   "name": "stamp",
+   "vol": 0.6
+  },
+  {
+   "at": 2337,
+   "name": "jingle_end",
+   "vol": 0.62,
+   "len": 4.2
+  }
+ ]
+}

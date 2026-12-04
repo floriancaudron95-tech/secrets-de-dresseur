@@ -1,0 +1,89 @@
+{
+ "episode": "ep001",
+ "title": "Le Pokémon qui n'aurait jamais dû exister",
+ "fps": 30,
+ "tail": 2.8,
+ "lead": 0.12,
+ "scenes": [
+  {
+   "id": "hook",
+   "word": 0,
+   "music": "hook"
+  },
+  {
+   "id": "japon",
+   "word": 20,
+   "music": "context"
+  },
+  {
+   "id": "office",
+   "word": 45,
+   "music": "secret"
+  },
+  {
+   "id": "memory",
+   "word": 67,
+   "music": "secret"
+  },
+  {
+   "id": "morimoto",
+   "word": 76,
+   "music": "build"
+  },
+  {
+   "id": "prank",
+   "word": 90,
+   "music": "playful"
+  },
+  {
+   "id": "sales",
+   "word": 104,
+   "music": "slow"
+  },
+  {
+   "id": "bug",
+   "word": 111,
+   "music": "glitch"
+  },
+  {
+   "id": "rumors",
+   "word": 122,
+   "music": "build"
+  },
+  {
+   "id": "corocoro",
+   "word": 125,
+   "music": "hype"
+  },
+  {
+   "id": "mail",
+   "word": 136,
+   "music": "hype"
+  },
+  {
+   "id": "count",
+   "word": 150,
+   "music": "hype"
+  },
+  {
+   "id": "iwata",
+   "word": 153,
+   "music": "triumph"
+  },
+  {
+   "id": "mythical",
+   "word": 172,
+   "music": "dream"
+  },
+  {
+   "id": "truck",
+   "word": 183,
+   "music": "playful"
+  },
+  {
+   "id": "outro",
+   "word": 199,
+   "music": "outro"
+  }
+ ]
+}

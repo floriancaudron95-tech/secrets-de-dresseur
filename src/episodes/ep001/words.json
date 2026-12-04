@@ -1,0 +1,1237 @@
+{
+ "duration": 78.12997732426304,
+ "model": "eleven_v4",
+ "voice": "Florian",
+ "settings": {
+  "stability": 0.3,
+  "similarity_boost": 1.0
+ },
+ "seed": 153,
+ "pauses_added": 2.6999773242630383,
+ "words": [
+  {
+   "text": "Ce",
+   "start": 0.12,
+   "end": 0.2,
+   "para": 0
+  },
+  {
+   "text": "Pokémon",
+   "start": 0.28,
+   "end": 0.7,
+   "para": 0
+  },
+  {
+   "text": "n'aurait",
+   "start": 0.74,
+   "end": 1.0,
+   "para": 0
+  },
+  {
+   "text": "jamais",
+   "start": 1.12,
+   "end": 1.4,
+   "para": 0
+  },
+  {
+   "text": "dû",
+   "start": 1.44,
+   "end": 1.54,
+   "para": 0
+  },
+  {
+   "text": "se",
+   "start": 1.56,
+   "end": 1.62,
+   "para": 0
+  },
+  {
+   "text": "trouver",
+   "start": 1.66,
+   "end": 1.88,
+   "para": 0
+  },
+  {
+   "text": "dans",
+   "start": 1.92,
+   "end": 2.02,
+   "para": 0
+  },
+  {
+   "text": "le",
+   "start": 2.06,
+   "end": 2.1,
+   "para": 0
+  },
+  {
+   "text": "jeu...",
+   "start": 2.16,
+   "end": 2.4,
+   "para": 0
+  },
+  {
+   "text": "Et",
+   "start": 3.11,
+   "end": 3.17,
+   "para": 0
+  },
+  {
+   "text": "pourtant,",
+   "start": 3.25,
+   "end": 3.63,
+   "para": 0
+  },
+  {
+   "text": "c'est",
+   "start": 4.03,
+   "end": 4.23,
+   "para": 0
+  },
+  {
+   "text": "peut-être",
+   "start": 4.27,
+   "end": 4.71,
+   "para": 0
+  },
+  {
+   "text": "lui",
+   "start": 4.79,
+   "end": 4.97,
+   "para": 0
+  },
+  {
+   "text": "qui",
+   "start": 5.05,
+   "end": 5.11,
+   "para": 0
+  },
+  {
+   "text": "a",
+   "start": 5.15,
+   "end": 5.21,
+   "para": 0
+  },
+  {
+   "text": "sauvé",
+   "start": 5.25,
+   "end": 5.45,
+   "para": 0
+  },
+  {
+   "text": "la",
+   "start": 5.49,
+   "end": 5.57,
+   "para": 0
+  },
+  {
+   "text": "série.",
+   "start": 5.61,
+   "end": 5.93,
+   "para": 0
+  },
+  {
+   "text": "Japon,",
+   "start": 7.1,
+   "end": 7.46,
+   "para": 1
+  },
+  {
+   "text": "27",
+   "start": 7.84,
+   "end": 8.18,
+   "para": 1
+  },
+  {
+   "text": "février",
+   "start": 8.22,
+   "end": 8.66,
+   "para": 1
+  },
+  {
+   "text": "1996.",
+   "start": 8.74,
+   "end": 9.9,
+   "para": 1
+  },
+  {
+   "text": "Pokémon",
+   "start": 10.46,
+   "end": 10.84,
+   "para": 1
+  },
+  {
+   "text": "Rouge",
+   "start": 10.94,
+   "end": 11.1,
+   "para": 1
+  },
+  {
+   "text": "et",
+   "start": 11.12,
+   "end": 11.2,
+   "para": 1
+  },
+  {
+   "text": "Vert",
+   "start": 11.24,
+   "end": 11.5,
+   "para": 1
+  },
+  {
+   "text": "sortent",
+   "start": 11.6,
+   "end": 11.86,
+   "para": 1
+  },
+  {
+   "text": "sur",
+   "start": 11.92,
+   "end": 12.06,
+   "para": 1
+  },
+  {
+   "text": "Game",
+   "start": 12.12,
+   "end": 12.28,
+   "para": 1
+  },
+  {
+   "text": "Boy,",
+   "start": 12.36,
+   "end": 12.6,
+   "para": 1
+  },
+  {
+   "text": "avec",
+   "start": 12.84,
+   "end": 13.04,
+   "para": 1
+  },
+  {
+   "text": "150",
+   "start": 13.16,
+   "end": 13.68,
+   "para": 1
+  },
+  {
+   "text": "créatures",
+   "start": 13.72,
+   "end": 14.14,
+   "para": 1
+  },
+  {
+   "text": "à",
+   "start": 14.18,
+   "end": 14.22,
+   "para": 1
+  },
+  {
+   "text": "attraper.",
+   "start": 14.26,
+   "end": 14.68,
+   "para": 1
+  },
+  {
+   "text": "Enfin...",
+   "start": 15.2,
+   "end": 15.62,
+   "para": 1
+  },
+  {
+   "text": "c'est",
+   "start": 16.0,
+   "end": 16.1,
+   "para": 1
+  },
+  {
+   "text": "ce",
+   "start": 16.14,
+   "end": 16.18,
+   "para": 1
+  },
+  {
+   "text": "que",
+   "start": 16.2,
+   "end": 16.28,
+   "para": 1
+  },
+  {
+   "text": "tout",
+   "start": 16.36,
+   "end": 16.44,
+   "para": 1
+  },
+  {
+   "text": "le",
+   "start": 16.46,
+   "end": 16.5,
+   "para": 1
+  },
+  {
+   "text": "monde",
+   "start": 16.54,
+   "end": 16.7,
+   "para": 1
+  },
+  {
+   "text": "croit.",
+   "start": 16.74,
+   "end": 16.94,
+   "para": 1
+  },
+  {
+   "text": "Juste",
+   "start": 17.76,
+   "end": 17.96,
+   "para": 2
+  },
+  {
+   "text": "avant",
+   "start": 18.0,
+   "end": 18.14,
+   "para": 2
+  },
+  {
+   "text": "la",
+   "start": 18.18,
+   "end": 18.24,
+   "para": 2
+  },
+  {
+   "text": "sortie,",
+   "start": 18.28,
+   "end": 18.6,
+   "para": 2
+  },
+  {
+   "text": "chez",
+   "start": 18.86,
+   "end": 18.98,
+   "para": 2
+  },
+  {
+   "text": "Game",
+   "start": 19.02,
+   "end": 19.16,
+   "para": 2
+  },
+  {
+   "text": "Freak,",
+   "start": 19.22,
+   "end": 19.44,
+   "para": 2
+  },
+  {
+   "text": "on",
+   "start": 19.86,
+   "end": 19.94,
+   "para": 2
+  },
+  {
+   "text": "retire",
+   "start": 20.02,
+   "end": 20.38,
+   "para": 2
+  },
+  {
+   "text": "les",
+   "start": 20.42,
+   "end": 20.52,
+   "para": 2
+  },
+  {
+   "text": "outils",
+   "start": 20.56,
+   "end": 20.76,
+   "para": 2
+  },
+  {
+   "text": "de",
+   "start": 20.8,
+   "end": 20.86,
+   "para": 2
+  },
+  {
+   "text": "débogage.",
+   "start": 20.92,
+   "end": 21.44,
+   "para": 2
+  },
+  {
+   "text": "Consigne",
+   "start": 21.86,
+   "end": 22.26,
+   "para": 2
+  },
+  {
+   "text": "stricte :",
+   "start": 22.38,
+   "end": 23.0,
+   "para": 2
+  },
+  {
+   "text": "ne",
+   "start": 23.04,
+   "end": 23.12,
+   "para": 2
+  },
+  {
+   "text": "plus",
+   "start": 23.3,
+   "end": 23.46,
+   "para": 2
+  },
+  {
+   "text": "toucher",
+   "start": 23.5,
+   "end": 23.92,
+   "para": 2
+  },
+  {
+   "text": "à",
+   "start": 24.0,
+   "end": 24.18,
+   "para": 2
+  },
+  {
+   "text": "un",
+   "start": 24.24,
+   "end": 24.34,
+   "para": 2
+  },
+  {
+   "text": "seul",
+   "start": 24.4,
+   "end": 24.56,
+   "para": 2
+  },
+  {
+   "text": "bit.",
+   "start": 24.62,
+   "end": 24.88,
+   "para": 2
+  },
+  {
+   "text": "Mais",
+   "start": 25.3,
+   "end": 25.4,
+   "para": 2
+  },
+  {
+   "text": "cette",
+   "start": 25.44,
+   "end": 25.62,
+   "para": 2
+  },
+  {
+   "text": "suppression",
+   "start": 25.66,
+   "end": 26.18,
+   "para": 2
+  },
+  {
+   "text": "libère",
+   "start": 26.24,
+   "end": 26.52,
+   "para": 2
+  },
+  {
+   "text": "environ",
+   "start": 26.56,
+   "end": 26.96,
+   "para": 2
+  },
+  {
+   "text": "300",
+   "start": 27.02,
+   "end": 27.52,
+   "para": 2
+  },
+  {
+   "text": "octets.",
+   "start": 27.56,
+   "end": 27.94,
+   "para": 2
+  },
+  {
+   "text": "Presque",
+   "start": 28.28,
+   "end": 28.62,
+   "para": 2
+  },
+  {
+   "text": "rien.",
+   "start": 28.68,
+   "end": 28.9,
+   "para": 2
+  },
+  {
+   "text": "Juste",
+   "start": 29.52,
+   "end": 29.76,
+   "para": 2
+  },
+  {
+   "text": "assez",
+   "start": 29.82,
+   "end": 30.12,
+   "para": 2
+  },
+  {
+   "text": "pour",
+   "start": 30.16,
+   "end": 30.26,
+   "para": 2
+  },
+  {
+   "text": "que",
+   "start": 30.3,
+   "end": 30.36,
+   "para": 2
+  },
+  {
+   "text": "le",
+   "start": 30.4,
+   "end": 30.44,
+   "para": 2
+  },
+  {
+   "text": "programmeur",
+   "start": 30.5,
+   "end": 30.98,
+   "para": 2
+  },
+  {
+   "text": "Shigeki",
+   "start": 31.06,
+   "end": 31.5,
+   "para": 2
+  },
+  {
+   "text": "Morimoto",
+   "start": 31.56,
+   "end": 32.12,
+   "para": 2
+  },
+  {
+   "text": "y",
+   "start": 32.3,
+   "end": 32.36,
+   "para": 2
+  },
+  {
+   "text": "glisse",
+   "start": 32.42,
+   "end": 32.66,
+   "para": 2
+  },
+  {
+   "text": "un",
+   "start": 32.72,
+   "end": 32.84,
+   "para": 2
+  },
+  {
+   "text": "151e",
+   "start": 32.92,
+   "end": 33.74,
+   "para": 2
+  },
+  {
+   "text": "Pokémon :",
+   "start": 33.82,
+   "end": 34.3,
+   "para": 2
+  },
+  {
+   "text": "Mew !",
+   "start": 35.03,
+   "end": 35.37,
+   "para": 2
+  },
+  {
+   "text": "Une",
+   "start": 36.04,
+   "end": 36.14,
+   "para": 3
+  },
+  {
+   "text": "farce",
+   "start": 36.26,
+   "end": 36.44,
+   "para": 3
+  },
+  {
+   "text": "entre",
+   "start": 36.48,
+   "end": 36.66,
+   "para": 3
+  },
+  {
+   "text": "développeurs :",
+   "start": 36.7,
+   "end": 37.62,
+   "para": 3
+  },
+  {
+   "text": "Mew",
+   "start": 37.68,
+   "end": 37.88,
+   "para": 3
+  },
+  {
+   "text": "est",
+   "start": 38.0,
+   "end": 38.1,
+   "para": 3
+  },
+  {
+   "text": "dans",
+   "start": 38.14,
+   "end": 38.26,
+   "para": 3
+  },
+  {
+   "text": "la",
+   "start": 38.28,
+   "end": 38.36,
+   "para": 3
+  },
+  {
+   "text": "cartouche,",
+   "start": 38.4,
+   "end": 38.84,
+   "para": 3
+  },
+  {
+   "text": "mais",
+   "start": 39.02,
+   "end": 39.24,
+   "para": 3
+  },
+  {
+   "text": "impossible",
+   "start": 39.3,
+   "end": 39.76,
+   "para": 3
+  },
+  {
+   "text": "à",
+   "start": 39.8,
+   "end": 39.82,
+   "para": 3
+  },
+  {
+   "text": "attraper",
+   "start": 39.86,
+   "end": 40.18,
+   "para": 3
+  },
+  {
+   "text": "normalement.",
+   "start": 40.22,
+   "end": 40.64,
+   "para": 3
+  },
+  {
+   "text": "À",
+   "start": 41.27,
+   "end": 41.31,
+   "para": 4
+  },
+  {
+   "text": "sa",
+   "start": 41.35,
+   "end": 41.45,
+   "para": 4
+  },
+  {
+   "text": "sortie,",
+   "start": 41.49,
+   "end": 41.85,
+   "para": 4
+  },
+  {
+   "text": "le",
+   "start": 42.17,
+   "end": 42.25,
+   "para": 4
+  },
+  {
+   "text": "jeu",
+   "start": 42.29,
+   "end": 42.41,
+   "para": 4
+  },
+  {
+   "text": "démarre",
+   "start": 42.45,
+   "end": 42.75,
+   "para": 4
+  },
+  {
+   "text": "doucement.",
+   "start": 42.87,
+   "end": 43.29,
+   "para": 4
+  },
+  {
+   "text": "Puis,",
+   "start": 43.73,
+   "end": 43.95,
+   "para": 4
+  },
+  {
+   "text": "à",
+   "start": 44.25,
+   "end": 44.29,
+   "para": 4
+  },
+  {
+   "text": "cause",
+   "start": 44.35,
+   "end": 44.51,
+   "para": 4
+  },
+  {
+   "text": "d'un",
+   "start": 44.53,
+   "end": 44.65,
+   "para": 4
+  },
+  {
+   "text": "bug",
+   "start": 44.69,
+   "end": 44.83,
+   "para": 4
+  },
+  {
+   "text": "imprévu,",
+   "start": 44.87,
+   "end": 45.29,
+   "para": 4
+  },
+  {
+   "text": "Mew",
+   "start": 45.73,
+   "end": 45.95,
+   "para": 4
+  },
+  {
+   "text": "apparaît",
+   "start": 46.11,
+   "end": 46.45,
+   "para": 4
+  },
+  {
+   "text": "chez",
+   "start": 46.49,
+   "end": 46.61,
+   "para": 4
+  },
+  {
+   "text": "certains",
+   "start": 46.65,
+   "end": 46.93,
+   "para": 4
+  },
+  {
+   "text": "joueurs.",
+   "start": 46.97,
+   "end": 47.29,
+   "para": 4
+  },
+  {
+   "text": "Les",
+   "start": 47.71,
+   "end": 47.79,
+   "para": 4
+  },
+  {
+   "text": "rumeurs",
+   "start": 47.85,
+   "end": 48.17,
+   "para": 4
+  },
+  {
+   "text": "s'enflamment !",
+   "start": 48.23,
+   "end": 49.17,
+   "para": 4
+  },
+  {
+   "text": "Alors,",
+   "start": 49.45,
+   "end": 49.75,
+   "para": 5
+  },
+  {
+   "text": "le",
+   "start": 49.99,
+   "end": 50.03,
+   "para": 5
+  },
+  {
+   "text": "magazine",
+   "start": 50.09,
+   "end": 50.49,
+   "para": 5
+  },
+  {
+   "text": "CoroCoro",
+   "start": 50.59,
+   "end": 51.11,
+   "para": 5
+  },
+  {
+   "text": "lance",
+   "start": 51.23,
+   "end": 51.41,
+   "para": 5
+  },
+  {
+   "text": "un",
+   "start": 51.45,
+   "end": 51.51,
+   "para": 5
+  },
+  {
+   "text": "concours :",
+   "start": 51.55,
+   "end": 51.97,
+   "para": 5
+  },
+  {
+   "text": "20",
+   "start": 52.39,
+   "end": 52.53,
+   "para": 5
+  },
+  {
+   "text": "Mew",
+   "start": 52.59,
+   "end": 52.75,
+   "para": 5
+  },
+  {
+   "text": "à",
+   "start": 52.79,
+   "end": 52.85,
+   "para": 5
+  },
+  {
+   "text": "gagner !",
+   "start": 52.89,
+   "end": 53.63,
+   "para": 5
+  },
+  {
+   "text": "Les",
+   "start": 53.67,
+   "end": 53.77,
+   "para": 5
+  },
+  {
+   "text": "gagnants",
+   "start": 53.81,
+   "end": 54.13,
+   "para": 5
+  },
+  {
+   "text": "devront",
+   "start": 54.17,
+   "end": 54.47,
+   "para": 5
+  },
+  {
+   "text": "envoyer",
+   "start": 54.51,
+   "end": 54.81,
+   "para": 5
+  },
+  {
+   "text": "leur",
+   "start": 54.85,
+   "end": 54.95,
+   "para": 5
+  },
+  {
+   "text": "cartouche",
+   "start": 55.01,
+   "end": 55.37,
+   "para": 5
+  },
+  {
+   "text": "par",
+   "start": 55.41,
+   "end": 55.51,
+   "para": 5
+  },
+  {
+   "text": "la",
+   "start": 55.55,
+   "end": 55.61,
+   "para": 5
+  },
+  {
+   "text": "poste,",
+   "start": 55.69,
+   "end": 55.97,
+   "para": 5
+  },
+  {
+   "text": "pour",
+   "start": 56.19,
+   "end": 56.27,
+   "para": 5
+  },
+  {
+   "text": "qu'on",
+   "start": 56.31,
+   "end": 56.41,
+   "para": 5
+  },
+  {
+   "text": "y",
+   "start": 56.49,
+   "end": 56.51,
+   "para": 5
+  },
+  {
+   "text": "ajoute",
+   "start": 56.57,
+   "end": 56.81,
+   "para": 5
+  },
+  {
+   "text": "Mew.",
+   "start": 56.87,
+   "end": 57.05,
+   "para": 5
+  },
+  {
+   "text": "Résultat ?",
+   "start": 57.55,
+   "end": 58.29,
+   "para": 5
+  },
+  {
+   "text": "78 000",
+   "start": 58.64,
+   "end": 59.66,
+   "para": 5
+  },
+  {
+   "text": "participations !",
+   "start": 59.7,
+   "end": 60.84,
+   "para": 5
+  },
+  {
+   "text": "Des",
+   "start": 61.08,
+   "end": 61.22,
+   "para": 6
+  },
+  {
+   "text": "années",
+   "start": 61.28,
+   "end": 61.46,
+   "para": 6
+  },
+  {
+   "text": "plus",
+   "start": 61.5,
+   "end": 61.64,
+   "para": 6
+  },
+  {
+   "text": "tard,",
+   "start": 61.68,
+   "end": 61.94,
+   "para": 6
+  },
+  {
+   "text": "Satoru",
+   "start": 62.22,
+   "end": 62.6,
+   "para": 6
+  },
+  {
+   "text": "Iwata,",
+   "start": 62.68,
+   "end": 63.08,
+   "para": 6
+  },
+  {
+   "text": "président",
+   "start": 63.3,
+   "end": 63.7,
+   "para": 6
+  },
+  {
+   "text": "de",
+   "start": 63.74,
+   "end": 63.8,
+   "para": 6
+  },
+  {
+   "text": "Nintendo,",
+   "start": 63.86,
+   "end": 64.34,
+   "para": 6
+  },
+  {
+   "text": "dira",
+   "start": 64.82,
+   "end": 65.0,
+   "para": 6
+  },
+  {
+   "text": "que",
+   "start": 65.08,
+   "end": 65.16,
+   "para": 6
+  },
+  {
+   "text": "c'est",
+   "start": 65.24,
+   "end": 65.36,
+   "para": 6
+  },
+  {
+   "text": "là",
+   "start": 65.48,
+   "end": 65.6,
+   "para": 6
+  },
+  {
+   "text": "que",
+   "start": 65.68,
+   "end": 65.76,
+   "para": 6
+  },
+  {
+   "text": "tout",
+   "start": 65.92,
+   "end": 66.06,
+   "para": 6
+  },
+  {
+   "text": "a",
+   "start": 66.1,
+   "end": 66.14,
+   "para": 6
+  },
+  {
+   "text": "basculé",
+   "start": 66.18,
+   "end": 66.6,
+   "para": 6
+  },
+  {
+   "text": "pour",
+   "start": 66.62,
+   "end": 66.74,
+   "para": 6
+  },
+  {
+   "text": "Pokémon.",
+   "start": 66.78,
+   "end": 67.26,
+   "para": 6
+  },
+  {
+   "text": "Une",
+   "start": 67.95,
+   "end": 68.09,
+   "para": 7
+  },
+  {
+   "text": "farce",
+   "start": 68.17,
+   "end": 68.39,
+   "para": 7
+  },
+  {
+   "text": "de",
+   "start": 68.43,
+   "end": 68.55,
+   "para": 7
+  },
+  {
+   "text": "300",
+   "start": 68.59,
+   "end": 69.03,
+   "para": 7
+  },
+  {
+   "text": "octets...",
+   "start": 69.07,
+   "end": 69.39,
+   "para": 7
+  },
+  {
+   "text": "devenue",
+   "start": 69.89,
+   "end": 70.25,
+   "para": 7
+  },
+  {
+   "text": "le",
+   "start": 70.31,
+   "end": 70.37,
+   "para": 7
+  },
+  {
+   "text": "tout",
+   "start": 70.59,
+   "end": 70.73,
+   "para": 7
+  },
+  {
+   "text": "premier",
+   "start": 70.77,
+   "end": 71.05,
+   "para": 7
+  },
+  {
+   "text": "Pokémon",
+   "start": 71.13,
+   "end": 71.53,
+   "para": 7
+  },
+  {
+   "text": "fabuleux.",
+   "start": 71.59,
+   "end": 71.99,
+   "para": 7
+  },
+  {
+   "text": "Et",
+   "start": 72.58,
+   "end": 72.64,
+   "para": 8
+  },
+  {
+   "text": "chez",
+   "start": 72.68,
+   "end": 72.78,
+   "para": 8
+  },
+  {
+   "text": "nous ?",
+   "start": 72.82,
+   "end": 72.94,
+   "para": 8
+  },
+  {
+   "text": "Une",
+   "start": 73.42,
+   "end": 73.5,
+   "para": 8
+  },
+  {
+   "text": "rumeur",
+   "start": 73.56,
+   "end": 73.84,
+   "para": 8
+  },
+  {
+   "text": "jurait",
+   "start": 73.94,
+   "end": 74.16,
+   "para": 8
+  },
+  {
+   "text": "qu'il",
+   "start": 74.18,
+   "end": 74.3,
+   "para": 8
+  },
+  {
+   "text": "se",
+   "start": 74.36,
+   "end": 74.44,
+   "para": 8
+  },
+  {
+   "text": "cachait",
+   "start": 74.5,
+   "end": 74.76,
+   "para": 8
+  },
+  {
+   "text": "sous",
+   "start": 74.8,
+   "end": 74.94,
+   "para": 8
+  },
+  {
+   "text": "un",
+   "start": 74.96,
+   "end": 75.08,
+   "para": 8
+  },
+  {
+   "text": "camion,",
+   "start": 75.12,
+   "end": 75.46,
+   "para": 8
+  },
+  {
+   "text": "à",
+   "start": 75.64,
+   "end": 75.68,
+   "para": 8
+  },
+  {
+   "text": "Carmin",
+   "start": 75.74,
+   "end": 76.02,
+   "para": 8
+  },
+  {
+   "text": "sur",
+   "start": 76.06,
+   "end": 76.2,
+   "para": 8
+  },
+  {
+   "text": "Mer.",
+   "start": 76.26,
+   "end": 76.46,
+   "para": 8
+  },
+  {
+   "text": "Toi,",
+   "start": 76.82,
+   "end": 77.04,
+   "para": 8
+  },
+  {
+   "text": "tu",
+   "start": 77.3,
+   "end": 77.4,
+   "para": 8
+  },
+  {
+   "text": "y",
+   "start": 77.44,
+   "end": 77.46,
+   "para": 8
+  },
+  {
+   "text": "as",
+   "start": 77.5,
+   "end": 77.56,
+   "para": 8
+  },
+  {
+   "text": "cru ?",
+   "start": 77.62,
+   "end": 77.78,
+   "para": 8
+  }
+ ]
+}

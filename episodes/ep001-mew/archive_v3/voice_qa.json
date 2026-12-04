@@ -1,0 +1,16 @@
+{
+ "transcript": "Ce Pokémon n'aurait jamais dû se trouver dans le jeu. Et pourtant, c'est peut-être lui qui a sauvé la série. Japon, 27 février 1996. « Pokémon Rouge et Vert » sortent sur Game Boy avec 150 créatures à attraper. Enfin, c'est ce que tout le monde croit. Juste avant la sortie, chez Game Freak, on retire les outils de débogage. Consigne stricte : ne plus toucher à un seul bit. Mais cette suppression libère environ 300 octets. Presque rien. Juste assez pour que le programmeur Shigeki Morimoto y glisse un 151e Pokémon : Mew. Une farce entre développeurs. Mew est dans la cartouche, mais impossible à attraper normalement. À sa sortie, le jeu démarre doucement. Puis, à cause d'un bug imprévu, Mew apparaît chez certains joueurs. Les rumeurs s'enflamment. Alors, le magazine « CoroCoro » lance un concours : 20 Mew à gagner. Les gagnants devront envoyer leur cartouche par la poste pour qu'on y ajoute Mew. Résultat : 78 000 participations. Des années plus tard, Satoru Iwata, président de Nintendo, dira que c'est là que tout a basculé pour Pokémon. Une farce de 300 octets devenue le tout premier Pokémon fabuleux. Et chez nous, une rumeur jurait qu'il se cachait sous un camion à Carmin-sur-Mer. Toi, tu y as cru ?",
+ "ratio": 0.9927007299270073,
+ "diffs": [
+  [
+   "replace",
+   [
+    "78000"
+   ],
+   [
+    "78",
+    "000"
+   ]
+  ]
+ ]
+}

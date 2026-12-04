@@ -1,0 +1,31 @@
+{
+  "name": "secrets-de-dresseur",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Série vidéo verticale « Secrets de Dresseur » – anecdotes Pokémon en pixel art (Remotion)",
+  "scripts": {
+    "studio": "remotion studio",
+    "voice:ep001": "python3 scripts/voice.py ep001-mew --reuse",
+    "sprites": "python3 scripts/fetch_sprites.py",
+    "audio:sfx": "python3 scripts/audio.py sfx",
+    "audio:ep001": "python3 scripts/audio.py music ep001 && tsx scripts/export_cues.ts && python3 scripts/audio.py sfxmix ep001",
+    "render:ep001": "remotion render Ep001Mew out/ep001-mew-raw.mp4 && bash scripts/master.sh out/ep001-mew-raw.mp4 out/ep001-mew.mp4",
+    "still:ep001": "remotion still Ep001Thumbnail out/ep001-miniature.png"
+  },
+  "dependencies": {
+    "@fontsource/pixelify-sans": "^5.3.0",
+    "@fontsource/press-start-2p": "^5.3.0",
+    "@fontsource/rubik": "^5.3.0",
+    "@remotion/bundler": "^4.0.548",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/renderer": "^4.0.548",
+    "@types/react": "^19.3.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.548",
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  }
+}

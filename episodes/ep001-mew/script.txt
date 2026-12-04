@@ -1,0 +1,12 @@
+# Secrets de Dresseur — Dossier #001 — Mew
+# Balisage : {affiché|prononcé} · [tag] = direction de jeu Eleven v3 (non affichée)
+# <0.6> = silence ajouté (secondes) · une ligne = un paragraphe
+[curious] Ce Pokémon n'aurait jamais dû se trouver dans le jeu... <0.15> Et pourtant, c'est peut-être lui qui a sauvé la série. <0.45>
+Japon, {27|vingt-sept} février {1996|mille neuf cent quatre-vingt-seize}. Pokémon Rouge et Vert sortent sur Game Boy, avec {150|cent cinquante} créatures à attraper. [mischievously] Enfin... c'est ce que tout le monde croit. <0.2>
+Juste avant la sortie, chez Game Freak, on retire les outils de débogage. Consigne stricte : ne plus toucher à un seul bit. [whispers] Mais cette suppression libère environ {300|trois cents} octets. Presque rien. <0.1> Juste assez pour que le programmeur {Shigeki|Shiguéki} Morimoto y glisse un {151e|cent-cinquante-et-unième} Pokémon : <0.35> [excited] {Mew|Miou} ! <0.15>
+Une farce entre développeurs : {Mew|Miou} est dans la cartouche, mais impossible à attraper normalement. <0.15>
+À sa sortie, le jeu démarre doucement. Puis, à cause d'un bug imprévu, {Mew|Miou} apparaît chez certains joueurs. Les rumeurs s'enflamment ! <0.2>
+Alors, le magazine CoroCoro lance un concours : {20|vingt} {Mew|Miou} à gagner ! Les gagnants devront envoyer leur cartouche par la poste, pour qu'on y ajoute {Mew|Miou}. Résultat ? <0.25> [excited] {78 000|Soixante-dix-huit mille} participations ! <0.2>
+Des années plus tard, Satoru Iwata, président de Nintendo, dira que c'est là que tout a basculé pour Pokémon. <0.25>
+Une farce de {300|trois cents} octets... <0.1> devenue le tout premier Pokémon fabuleux. <0.15>
+Et chez nous ? Une rumeur jurait qu'il se cachait sous un camion, à Carmin sur Mer. [playfully] Toi, tu y as cru ?
