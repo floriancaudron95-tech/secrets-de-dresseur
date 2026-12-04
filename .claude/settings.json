@@ -2,6 +2,7 @@
   "permissions": {
     "allow": [
       "mcp__Buffer",
+      "mcp__25c2d073-44a6-4dae-a309-079babc82500",
       "Bash",
       "Read",
       "Edit",
