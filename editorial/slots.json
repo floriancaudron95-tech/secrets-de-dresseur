@@ -1,13 +1,28 @@
 {
- "_doc": "Créneaux d'audience par réseau (heure de Paris). 4 publications par semaine et par réseau. max_queue : plafond de publications programmées par réseau (Buffer gratuit : 10).",
+ "_doc": "Jours de publication (heure de Paris). Règle : un jour = un seul épisode, publié ce jour-là sur les 3 réseaux, chacun à son heure d'audience ; jamais deux épisodes différents le même jour. 3 jours par semaine = 3 épisodes. Choix (décembre 2026) : TikTok le soir 18–23 h (Metricool France, Influencer Marketing Hub), mardi/vendredi en tête (Metricool) ; YouTube Shorts vendredi 16 h et 17–21 h en général (Buffer), week-end 16–18 h ; Facebook matin–mi-journée, mardi en tête (Sprout Social, Hootsuite). À réajuster avec les statistiques de la chaîne après quelques semaines. max_queue : plafond de publications programmées par réseau (Buffer gratuit : 10).",
  "timezone": "Europe/Paris",
  "min_lead_hours": 6,
  "max_queue": 7,
- "slots": {
-  "youtube": [{"day": "mer", "time": "18:00"}, {"day": "jeu", "time": "18:00"}, {"day": "ven", "time": "19:00"}, {"day": "sam", "time": "16:00"}],
-  "tiktok": [{"day": "lun", "time": "13:00"}, {"day": "jeu", "time": "17:00"}, {"day": "sam", "time": "17:00"}, {"day": "dim", "time": "09:00"}],
-  "facebook": [{"day": "mer", "time": "09:00"}, {"day": "jeu", "time": "09:00"}, {"day": "ven", "time": "09:00"}, {"day": "dim", "time": "09:00"}]
- },
+ "days": [
+  {
+   "day": "mar",
+   "youtube": "18:00",
+   "tiktok": "19:00",
+   "facebook": "12:00"
+  },
+  {
+   "day": "ven",
+   "youtube": "16:00",
+   "tiktok": "19:00",
+   "facebook": "12:00"
+  },
+  {
+   "day": "dim",
+   "youtube": "16:00",
+   "tiktok": "19:00",
+   "facebook": "10:00"
+  }
+ ],
  "channels": {
   "youtube": "6b12d8b08541f09ecb4479d0",
   "tiktok": "6b12d8cb8541f09ecb447b7b",

@@ -2,7 +2,8 @@
 
 Ce runbook décrit une production complète : un épisode, de la recherche à la programmation sur YouTube, TikTok et Facebook.
 
-- **Cadence :** 4 épisodes par semaine.
+- **Cadence :** 3 épisodes par semaine, publiés le mardi, le vendredi et le dimanche.
+- **Règle de diffusion :** un jour = un seul épisode, sur les 3 réseaux le même jour (chacun à son heure). Jamais deux épisodes différents le même jour.
 - **Déclenchement :** une tâche planifiée, dans le cloud, sans intervention.
 - **En fin de run :** une notification résume le résultat, succès ou échec.
 
@@ -38,7 +39,7 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 | 8 | Fabrication | `bash scripts/build.sh <slug>`, qui enchaîne : sprites → contrôles du storyboard → musique → bruitages → rendu → mastering → planche → QA |
 | 9 | Contrôle visuel | Regarder `out/<slug>/review/sheet.png` et `out/<slug>/miniature.png`. Rien ne doit passer sous les sous-titres (y 1230 à 1410) ni dans les marges réseaux. Corriger `episode.json` et relancer l'étape 8 si besoin. |
 | 10 | Hébergement | `python3 scripts/media.py push <slug> --keep <vidéos encore programmées>`. Pour `--keep` : les fichiers `epXXX-*.mp4` des publications encore en attente dans Buffer. |
-| 11 | Créneaux | Écrire les dates programmées dans un fichier (format en tête de `scripts/next_slots.py`), puis lancer `python3 scripts/next_slots.py <fichier>`. |
+| 11 | Créneaux | Écrire les dates programmées dans un fichier (format en tête de `scripts/next_slots.py`), puis lancer `python3 scripts/next_slots.py <fichier>`. Il renvoie le prochain jour libre (`editorial/slots.json`) et l'heure de chaque réseau ce jour-là. Ne jamais choisir une date à la main. |
 | 12 | Programmation | `python3 scripts/buffer_payloads.py <slug> --youtube … --tiktok … --facebook …`, puis `create_post` × 3 avec exactement ces paramètres |
 | 13 | Archivage | Voir la liste ci-dessous. |
 | 14 | Notification | Titre, catégorie, dates de diffusion par réseau, durée, QA. En cas d'échec : l'étape et l'erreur. |
