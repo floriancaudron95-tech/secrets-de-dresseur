@@ -1,0 +1,238 @@
+{
+ "episode": "_demo",
+ "num": 2,
+ "slug": "_demo",
+ "title": "Démo des gabarits",
+ "stamp": "DÉMO MOTEUR",
+ "accent": "or",
+ "category": "cartes",
+ "fps": 30,
+ "tail": 3.2,
+ "lead": 0.15,
+ "hookEnd": 12,
+ "hits": [
+  45,
+  150
+ ],
+ "keywords": {
+  "mot5": "nom",
+  "mot45": "nombre",
+  "mot60": "vedette",
+  "mot80": "alerte"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "word": 0,
+   "music": "hook",
+   "type": "hook",
+   "pokemon": 25,
+   "reveal": 8,
+   "glitch": 3,
+   "text": "5 275 000 $",
+   "textAt": 10
+  },
+  {
+   "id": "place",
+   "word": 20,
+   "music": "context",
+   "type": "place",
+   "bg": "city",
+   "title": "JAPON · 1998",
+   "sub": "Concours CoroCoro",
+   "pokemons": [
+    25,
+    6,
+    151
+   ]
+  },
+  {
+   "id": "pkmn",
+   "word": 40,
+   "music": "secret",
+   "type": "pokemon",
+   "pokemon": 448,
+   "silhouette": true,
+   "reveal": 45,
+   "role": "Le Pokémon Aura"
+  },
+  {
+   "id": "card",
+   "word": 60,
+   "music": "build",
+   "type": "card",
+   "pokemon": 25,
+   "hp": 60,
+   "holo": true,
+   "flip": 62,
+   "slab": {
+    "label": "PSA",
+    "grade": "10"
+   },
+   "slabAt": 68,
+   "price": "5 275 000 $",
+   "priceAt": 74,
+   "source": "Source : Guinness World Records",
+   "sourceAt": 64,
+   "element": "electrik"
+  },
+  {
+   "id": "booster",
+   "word": 80,
+   "music": "hype",
+   "type": "booster",
+   "color": "#3fc1e0",
+   "open": 84,
+   "reveal": 92,
+   "rare": 6
+  },
+  {
+   "id": "counter",
+   "word": 100,
+   "music": "playful",
+   "type": "counter",
+   "value": 39,
+   "suffix": " ex.",
+   "label": "Exemplaires connus",
+   "at": 102,
+   "until": 110,
+   "pokemon": 25
+  },
+  {
+   "id": "chart",
+   "word": 120,
+   "music": "build",
+   "type": "chart",
+   "values": [
+    1,
+    1.5,
+    2,
+    3,
+    5,
+    9,
+    20,
+    60
+   ],
+   "title": "COTE (K$)",
+   "labels": [
+    "2000",
+    "2022"
+   ],
+   "at": 122,
+   "tip": "x 500"
+  },
+  {
+   "id": "quote",
+   "word": 140,
+   "music": "context",
+   "type": "quote",
+   "name": "Ken Sugimori",
+   "role": "Illustrateur",
+   "text": "« Une carte unique pour un concours. »",
+   "bg": "office"
+  },
+  {
+   "id": "console",
+   "word": 160,
+   "music": "glitch",
+   "type": "console",
+   "screen": "glitch",
+   "lines": [
+    "ERREUR"
+   ],
+   "cart": [
+    "#e83f3f",
+    "#ff8a3d"
+   ],
+   "at": 166
+  },
+  {
+   "id": "battle",
+   "word": 180,
+   "music": "hype",
+   "type": "battle",
+   "foe": 151,
+   "ally": 6,
+   "hit": 186,
+   "text": "Dracaufeu utilise Lance-Flammes !",
+   "textAt": 182
+  },
+  {
+   "id": "myth",
+   "word": 200,
+   "music": "slow",
+   "type": "myth",
+   "claim": "Mew est sous le camion",
+   "verdict": "FAUX",
+   "pokemon": 151
+  },
+  {
+   "id": "compare",
+   "word": 220,
+   "music": "playful",
+   "type": "compare",
+   "title": "AVANT / APRÈS",
+   "items": [
+    {
+     "pokemon": 25,
+     "label": "1996",
+     "value": "1 $"
+    },
+    {
+     "pokemon": 900,
+     "label": "2022",
+     "value": "5 M$"
+    }
+   ]
+  },
+  {
+   "id": "grid",
+   "word": 240,
+   "music": "secret",
+   "type": "grid",
+   "pokemons": [
+    1,
+    4,
+    7,
+    25,
+    6,
+    151,
+    448,
+    700,
+    900
+   ],
+   "highlight": 151,
+   "at": 250,
+   "title": "POKÉDEX"
+  },
+  {
+   "id": "tv",
+   "word": 260,
+   "music": "dream",
+   "type": "tv",
+   "pokemon": 700,
+   "title": "ÉPISODE 38",
+   "sub": "Diffusé en 1997"
+  },
+  {
+   "id": "outro",
+   "word": 280,
+   "music": "outro",
+   "type": "outro",
+   "question": "Et toi, tu l'aurais vendue ?",
+   "card": 286,
+   "pokemon": 25,
+   "verdict": "VRAI"
+  }
+ ],
+ "thumbnail": {
+  "pokemon": 25,
+  "lines": [
+   "LA CARTE",
+   "LA PLUS CHÈRE",
+   "DU MONDE"
+  ],
+  "banner": "Le secret du PIKACHU Illustrator",
+  "bannerHighlight": "PIKACHU"
+ }
+}

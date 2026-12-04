@@ -1,0 +1,7 @@
+{
+ "_doc": "Épisodes produits (sert au calcul du mix éditorial et aux numéros). published : dates programmées par réseau (heure de Paris).",
+ "episodes": [
+  {"num": 1, "slug": "ep001-mew", "category": "jeux", "topic": "mew", "title": "Il n'aurait jamais dû être dans le jeu… (le secret de Mew)",
+   "published": {"youtube": "2026-12-04T19:00:00+01:00", "tiktok": "2026-12-05T17:00:00+01:00", "facebook": "2026-12-06T09:00:00+01:00"}}
+ ]
+}

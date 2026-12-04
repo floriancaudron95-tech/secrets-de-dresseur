@@ -32,10 +32,11 @@ export function chunkWords(words: SubWord[], fps: number, maxWords = 3, maxChars
   });
 }
 
-export type Keywords = Record<string, keyof typeof KW>;
+export type Keywords = Record<string, string>;
 
-/** Sous-titres dynamiques, synchronisés mot à mot, placés hors des interfaces des réseaux sociaux. */
-export const Subtitles: React.FC<{words: SubWord[]; fps: number; keywords: Keywords; hide?: number[][]}> = ({words, fps, keywords, hide = []}) => {
+/** Sous-titres dynamiques, synchronisés mot à mot, placés hors des interfaces des réseaux sociaux.
+ *  palette : couleur de chaque catégorie de mot-clé (par défaut KW ; le moteur générique ajoute « vedette »). */
+export const Subtitles: React.FC<{words: SubWord[]; fps: number; keywords: Keywords; hide?: number[][]; palette?: Record<string, string>}> = ({words, fps, keywords, hide = [], palette = KW as Record<string, string>}) => {
   const f = useCurrentFrame();
   const chunks = useMemo(() => chunkWords(words, fps), [words, fps]);
   if (hide.some(([a, b]) => f >= a && f <= b)) return null;
@@ -55,7 +56,7 @@ export const Subtitles: React.FC<{words: SubWord[]; fps: number; keywords: Keywo
           return (
             <span key={i} style={{
               display: 'inline-block', margin: '0 10px', fontFamily: FONT.sousTitre, fontWeight: 800, fontSize: 72,
-              color: kw ? KW[kw] : C.blanc, opacity: active ? 1 : 0.62,
+              color: kw ? palette[kw] ?? C.or : C.blanc, opacity: active ? 1 : 0.62,
               transform: `translateY(${-8 * lift * (current ? 1 : 0.4)}px) scale(${current ? 1.06 : 1})`,
               textShadow: pixelOutline(C.nuit, 6, 6), letterSpacing: 0.5, whiteSpace: 'nowrap',
             }}>{w.text}</span>

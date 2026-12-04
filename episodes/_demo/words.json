@@ -1,0 +1,1805 @@
+{
+"duration": 97.99999999999949,
+"words": [
+{
+"text": "mot0",
+"start": 0.3,
+"end": 0.54,
+"para": 0
+},
+{
+"text": "mot1",
+"start": 0.6,
+"end": 0.84,
+"para": 0
+},
+{
+"text": "mot2",
+"start": 0.9,
+"end": 1.14,
+"para": 0
+},
+{
+"text": "mot3",
+"start": 1.2,
+"end": 1.44,
+"para": 0
+},
+{
+"text": "mot4",
+"start": 1.5,
+"end": 1.74,
+"para": 0
+},
+{
+"text": "mot5",
+"start": 1.8,
+"end": 2.04,
+"para": 0
+},
+{
+"text": "mot6",
+"start": 2.1,
+"end": 2.34,
+"para": 0
+},
+{
+"text": "mot7",
+"start": 2.4,
+"end": 2.64,
+"para": 0
+},
+{
+"text": "mot8",
+"start": 2.7,
+"end": 2.94,
+"para": 0
+},
+{
+"text": "mot9",
+"start": 3.0,
+"end": 3.24,
+"para": 0
+},
+{
+"text": "mot10",
+"start": 3.3,
+"end": 3.54,
+"para": 0
+},
+{
+"text": "mot11",
+"start": 3.6,
+"end": 3.84,
+"para": 0
+},
+{
+"text": "mot12",
+"start": 3.9,
+"end": 4.14,
+"para": 0
+},
+{
+"text": "mot13",
+"start": 4.2,
+"end": 4.44,
+"para": 0
+},
+{
+"text": "mot14",
+"start": 4.5,
+"end": 4.74,
+"para": 0
+},
+{
+"text": "mot15",
+"start": 4.8,
+"end": 5.04,
+"para": 0
+},
+{
+"text": "mot16",
+"start": 5.1,
+"end": 5.34,
+"para": 0
+},
+{
+"text": "mot17",
+"start": 5.4,
+"end": 5.64,
+"para": 0
+},
+{
+"text": "mot18",
+"start": 5.7,
+"end": 5.94,
+"para": 0
+},
+{
+"text": "mot19.",
+"start": 6.0,
+"end": 6.24,
+"para": 0
+},
+{
+"text": "mot20",
+"start": 6.8,
+"end": 7.04,
+"para": 1
+},
+{
+"text": "mot21",
+"start": 7.1,
+"end": 7.34,
+"para": 1
+},
+{
+"text": "mot22",
+"start": 7.4,
+"end": 7.64,
+"para": 1
+},
+{
+"text": "mot23",
+"start": 7.7,
+"end": 7.94,
+"para": 1
+},
+{
+"text": "mot24",
+"start": 8.0,
+"end": 8.24,
+"para": 1
+},
+{
+"text": "mot25",
+"start": 8.3,
+"end": 8.54,
+"para": 1
+},
+{
+"text": "mot26",
+"start": 8.6,
+"end": 8.84,
+"para": 1
+},
+{
+"text": "mot27",
+"start": 8.9,
+"end": 9.14,
+"para": 1
+},
+{
+"text": "mot28",
+"start": 9.2,
+"end": 9.44,
+"para": 1
+},
+{
+"text": "mot29",
+"start": 9.5,
+"end": 9.74,
+"para": 1
+},
+{
+"text": "mot30",
+"start": 9.8,
+"end": 10.04,
+"para": 1
+},
+{
+"text": "mot31",
+"start": 10.1,
+"end": 10.34,
+"para": 1
+},
+{
+"text": "mot32",
+"start": 10.4,
+"end": 10.64,
+"para": 1
+},
+{
+"text": "mot33",
+"start": 10.7,
+"end": 10.94,
+"para": 1
+},
+{
+"text": "mot34",
+"start": 11.0,
+"end": 11.24,
+"para": 1
+},
+{
+"text": "mot35",
+"start": 11.3,
+"end": 11.54,
+"para": 1
+},
+{
+"text": "mot36",
+"start": 11.6,
+"end": 11.84,
+"para": 1
+},
+{
+"text": "mot37",
+"start": 11.9,
+"end": 12.14,
+"para": 1
+},
+{
+"text": "mot38",
+"start": 12.2,
+"end": 12.44,
+"para": 1
+},
+{
+"text": "mot39.",
+"start": 12.5,
+"end": 12.74,
+"para": 1
+},
+{
+"text": "mot40",
+"start": 13.3,
+"end": 13.54,
+"para": 2
+},
+{
+"text": "mot41",
+"start": 13.6,
+"end": 13.84,
+"para": 2
+},
+{
+"text": "mot42",
+"start": 13.9,
+"end": 14.14,
+"para": 2
+},
+{
+"text": "mot43",
+"start": 14.2,
+"end": 14.44,
+"para": 2
+},
+{
+"text": "mot44",
+"start": 14.5,
+"end": 14.74,
+"para": 2
+},
+{
+"text": "mot45",
+"start": 14.8,
+"end": 15.04,
+"para": 2
+},
+{
+"text": "mot46",
+"start": 15.1,
+"end": 15.34,
+"para": 2
+},
+{
+"text": "mot47",
+"start": 15.4,
+"end": 15.64,
+"para": 2
+},
+{
+"text": "mot48",
+"start": 15.7,
+"end": 15.94,
+"para": 2
+},
+{
+"text": "mot49",
+"start": 16.0,
+"end": 16.24,
+"para": 2
+},
+{
+"text": "mot50",
+"start": 16.3,
+"end": 16.54,
+"para": 2
+},
+{
+"text": "mot51",
+"start": 16.6,
+"end": 16.84,
+"para": 2
+},
+{
+"text": "mot52",
+"start": 16.9,
+"end": 17.14,
+"para": 2
+},
+{
+"text": "mot53",
+"start": 17.2,
+"end": 17.44,
+"para": 2
+},
+{
+"text": "mot54",
+"start": 17.5,
+"end": 17.74,
+"para": 2
+},
+{
+"text": "mot55",
+"start": 17.8,
+"end": 18.04,
+"para": 2
+},
+{
+"text": "mot56",
+"start": 18.1,
+"end": 18.34,
+"para": 2
+},
+{
+"text": "mot57",
+"start": 18.4,
+"end": 18.64,
+"para": 2
+},
+{
+"text": "mot58",
+"start": 18.7,
+"end": 18.94,
+"para": 2
+},
+{
+"text": "mot59.",
+"start": 19.0,
+"end": 19.24,
+"para": 2
+},
+{
+"text": "mot60",
+"start": 19.8,
+"end": 20.04,
+"para": 3
+},
+{
+"text": "mot61",
+"start": 20.1,
+"end": 20.34,
+"para": 3
+},
+{
+"text": "mot62",
+"start": 20.4,
+"end": 20.64,
+"para": 3
+},
+{
+"text": "mot63",
+"start": 20.7,
+"end": 20.94,
+"para": 3
+},
+{
+"text": "mot64",
+"start": 21.0,
+"end": 21.24,
+"para": 3
+},
+{
+"text": "mot65",
+"start": 21.3,
+"end": 21.54,
+"para": 3
+},
+{
+"text": "mot66",
+"start": 21.6,
+"end": 21.84,
+"para": 3
+},
+{
+"text": "mot67",
+"start": 21.9,
+"end": 22.14,
+"para": 3
+},
+{
+"text": "mot68",
+"start": 22.2,
+"end": 22.44,
+"para": 3
+},
+{
+"text": "mot69",
+"start": 22.5,
+"end": 22.74,
+"para": 3
+},
+{
+"text": "mot70",
+"start": 22.8,
+"end": 23.04,
+"para": 3
+},
+{
+"text": "mot71",
+"start": 23.1,
+"end": 23.34,
+"para": 3
+},
+{
+"text": "mot72",
+"start": 23.4,
+"end": 23.64,
+"para": 3
+},
+{
+"text": "mot73",
+"start": 23.7,
+"end": 23.94,
+"para": 3
+},
+{
+"text": "mot74",
+"start": 24.0,
+"end": 24.24,
+"para": 3
+},
+{
+"text": "mot75",
+"start": 24.3,
+"end": 24.54,
+"para": 3
+},
+{
+"text": "mot76",
+"start": 24.6,
+"end": 24.84,
+"para": 3
+},
+{
+"text": "mot77",
+"start": 24.9,
+"end": 25.14,
+"para": 3
+},
+{
+"text": "mot78",
+"start": 25.2,
+"end": 25.44,
+"para": 3
+},
+{
+"text": "mot79.",
+"start": 25.5,
+"end": 25.74,
+"para": 3
+},
+{
+"text": "mot80",
+"start": 26.3,
+"end": 26.54,
+"para": 4
+},
+{
+"text": "mot81",
+"start": 26.6,
+"end": 26.84,
+"para": 4
+},
+{
+"text": "mot82",
+"start": 26.9,
+"end": 27.14,
+"para": 4
+},
+{
+"text": "mot83",
+"start": 27.2,
+"end": 27.44,
+"para": 4
+},
+{
+"text": "mot84",
+"start": 27.5,
+"end": 27.74,
+"para": 4
+},
+{
+"text": "mot85",
+"start": 27.8,
+"end": 28.04,
+"para": 4
+},
+{
+"text": "mot86",
+"start": 28.1,
+"end": 28.34,
+"para": 4
+},
+{
+"text": "mot87",
+"start": 28.4,
+"end": 28.64,
+"para": 4
+},
+{
+"text": "mot88",
+"start": 28.7,
+"end": 28.94,
+"para": 4
+},
+{
+"text": "mot89",
+"start": 29.0,
+"end": 29.24,
+"para": 4
+},
+{
+"text": "mot90",
+"start": 29.3,
+"end": 29.54,
+"para": 4
+},
+{
+"text": "mot91",
+"start": 29.6,
+"end": 29.84,
+"para": 4
+},
+{
+"text": "mot92",
+"start": 29.9,
+"end": 30.14,
+"para": 4
+},
+{
+"text": "mot93",
+"start": 30.2,
+"end": 30.44,
+"para": 4
+},
+{
+"text": "mot94",
+"start": 30.5,
+"end": 30.74,
+"para": 4
+},
+{
+"text": "mot95",
+"start": 30.8,
+"end": 31.04,
+"para": 4
+},
+{
+"text": "mot96",
+"start": 31.1,
+"end": 31.34,
+"para": 4
+},
+{
+"text": "mot97",
+"start": 31.4,
+"end": 31.64,
+"para": 4
+},
+{
+"text": "mot98",
+"start": 31.7,
+"end": 31.94,
+"para": 4
+},
+{
+"text": "mot99.",
+"start": 32.0,
+"end": 32.24,
+"para": 4
+},
+{
+"text": "mot100",
+"start": 32.8,
+"end": 33.04,
+"para": 5
+},
+{
+"text": "mot101",
+"start": 33.1,
+"end": 33.34,
+"para": 5
+},
+{
+"text": "mot102",
+"start": 33.4,
+"end": 33.64,
+"para": 5
+},
+{
+"text": "mot103",
+"start": 33.7,
+"end": 33.94,
+"para": 5
+},
+{
+"text": "mot104",
+"start": 34.0,
+"end": 34.24,
+"para": 5
+},
+{
+"text": "mot105",
+"start": 34.3,
+"end": 34.54,
+"para": 5
+},
+{
+"text": "mot106",
+"start": 34.6,
+"end": 34.84,
+"para": 5
+},
+{
+"text": "mot107",
+"start": 34.9,
+"end": 35.14,
+"para": 5
+},
+{
+"text": "mot108",
+"start": 35.2,
+"end": 35.44,
+"para": 5
+},
+{
+"text": "mot109",
+"start": 35.5,
+"end": 35.74,
+"para": 5
+},
+{
+"text": "mot110",
+"start": 35.8,
+"end": 36.04,
+"para": 5
+},
+{
+"text": "mot111",
+"start": 36.1,
+"end": 36.34,
+"para": 5
+},
+{
+"text": "mot112",
+"start": 36.4,
+"end": 36.64,
+"para": 5
+},
+{
+"text": "mot113",
+"start": 36.7,
+"end": 36.94,
+"para": 5
+},
+{
+"text": "mot114",
+"start": 37.0,
+"end": 37.24,
+"para": 5
+},
+{
+"text": "mot115",
+"start": 37.3,
+"end": 37.54,
+"para": 5
+},
+{
+"text": "mot116",
+"start": 37.6,
+"end": 37.84,
+"para": 5
+},
+{
+"text": "mot117",
+"start": 37.9,
+"end": 38.14,
+"para": 5
+},
+{
+"text": "mot118",
+"start": 38.2,
+"end": 38.44,
+"para": 5
+},
+{
+"text": "mot119.",
+"start": 38.5,
+"end": 38.74,
+"para": 5
+},
+{
+"text": "mot120",
+"start": 39.3,
+"end": 39.54,
+"para": 6
+},
+{
+"text": "mot121",
+"start": 39.6,
+"end": 39.84,
+"para": 6
+},
+{
+"text": "mot122",
+"start": 39.9,
+"end": 40.14,
+"para": 6
+},
+{
+"text": "mot123",
+"start": 40.2,
+"end": 40.44,
+"para": 6
+},
+{
+"text": "mot124",
+"start": 40.5,
+"end": 40.74,
+"para": 6
+},
+{
+"text": "mot125",
+"start": 40.8,
+"end": 41.04,
+"para": 6
+},
+{
+"text": "mot126",
+"start": 41.1,
+"end": 41.34,
+"para": 6
+},
+{
+"text": "mot127",
+"start": 41.4,
+"end": 41.64,
+"para": 6
+},
+{
+"text": "mot128",
+"start": 41.7,
+"end": 41.94,
+"para": 6
+},
+{
+"text": "mot129",
+"start": 42.0,
+"end": 42.24,
+"para": 6
+},
+{
+"text": "mot130",
+"start": 42.3,
+"end": 42.54,
+"para": 6
+},
+{
+"text": "mot131",
+"start": 42.6,
+"end": 42.84,
+"para": 6
+},
+{
+"text": "mot132",
+"start": 42.9,
+"end": 43.14,
+"para": 6
+},
+{
+"text": "mot133",
+"start": 43.2,
+"end": 43.44,
+"para": 6
+},
+{
+"text": "mot134",
+"start": 43.5,
+"end": 43.74,
+"para": 6
+},
+{
+"text": "mot135",
+"start": 43.8,
+"end": 44.04,
+"para": 6
+},
+{
+"text": "mot136",
+"start": 44.1,
+"end": 44.34,
+"para": 6
+},
+{
+"text": "mot137",
+"start": 44.4,
+"end": 44.64,
+"para": 6
+},
+{
+"text": "mot138",
+"start": 44.7,
+"end": 44.94,
+"para": 6
+},
+{
+"text": "mot139.",
+"start": 45.0,
+"end": 45.24,
+"para": 6
+},
+{
+"text": "mot140",
+"start": 45.8,
+"end": 46.04,
+"para": 7
+},
+{
+"text": "mot141",
+"start": 46.1,
+"end": 46.34,
+"para": 7
+},
+{
+"text": "mot142",
+"start": 46.4,
+"end": 46.64,
+"para": 7
+},
+{
+"text": "mot143",
+"start": 46.7,
+"end": 46.94,
+"para": 7
+},
+{
+"text": "mot144",
+"start": 47.0,
+"end": 47.24,
+"para": 7
+},
+{
+"text": "mot145",
+"start": 47.3,
+"end": 47.54,
+"para": 7
+},
+{
+"text": "mot146",
+"start": 47.6,
+"end": 47.84,
+"para": 7
+},
+{
+"text": "mot147",
+"start": 47.9,
+"end": 48.14,
+"para": 7
+},
+{
+"text": "mot148",
+"start": 48.2,
+"end": 48.44,
+"para": 7
+},
+{
+"text": "mot149",
+"start": 48.5,
+"end": 48.74,
+"para": 7
+},
+{
+"text": "mot150",
+"start": 48.8,
+"end": 49.04,
+"para": 7
+},
+{
+"text": "mot151",
+"start": 49.1,
+"end": 49.34,
+"para": 7
+},
+{
+"text": "mot152",
+"start": 49.4,
+"end": 49.64,
+"para": 7
+},
+{
+"text": "mot153",
+"start": 49.7,
+"end": 49.94,
+"para": 7
+},
+{
+"text": "mot154",
+"start": 50.0,
+"end": 50.24,
+"para": 7
+},
+{
+"text": "mot155",
+"start": 50.3,
+"end": 50.54,
+"para": 7
+},
+{
+"text": "mot156",
+"start": 50.6,
+"end": 50.84,
+"para": 7
+},
+{
+"text": "mot157",
+"start": 50.9,
+"end": 51.14,
+"para": 7
+},
+{
+"text": "mot158",
+"start": 51.2,
+"end": 51.44,
+"para": 7
+},
+{
+"text": "mot159.",
+"start": 51.5,
+"end": 51.74,
+"para": 7
+},
+{
+"text": "mot160",
+"start": 52.3,
+"end": 52.54,
+"para": 8
+},
+{
+"text": "mot161",
+"start": 52.6,
+"end": 52.84,
+"para": 8
+},
+{
+"text": "mot162",
+"start": 52.9,
+"end": 53.14,
+"para": 8
+},
+{
+"text": "mot163",
+"start": 53.2,
+"end": 53.44,
+"para": 8
+},
+{
+"text": "mot164",
+"start": 53.5,
+"end": 53.74,
+"para": 8
+},
+{
+"text": "mot165",
+"start": 53.8,
+"end": 54.04,
+"para": 8
+},
+{
+"text": "mot166",
+"start": 54.1,
+"end": 54.34,
+"para": 8
+},
+{
+"text": "mot167",
+"start": 54.4,
+"end": 54.64,
+"para": 8
+},
+{
+"text": "mot168",
+"start": 54.7,
+"end": 54.94,
+"para": 8
+},
+{
+"text": "mot169",
+"start": 55.0,
+"end": 55.24,
+"para": 8
+},
+{
+"text": "mot170",
+"start": 55.3,
+"end": 55.54,
+"para": 8
+},
+{
+"text": "mot171",
+"start": 55.6,
+"end": 55.84,
+"para": 8
+},
+{
+"text": "mot172",
+"start": 55.9,
+"end": 56.14,
+"para": 8
+},
+{
+"text": "mot173",
+"start": 56.2,
+"end": 56.44,
+"para": 8
+},
+{
+"text": "mot174",
+"start": 56.5,
+"end": 56.74,
+"para": 8
+},
+{
+"text": "mot175",
+"start": 56.8,
+"end": 57.04,
+"para": 8
+},
+{
+"text": "mot176",
+"start": 57.1,
+"end": 57.34,
+"para": 8
+},
+{
+"text": "mot177",
+"start": 57.4,
+"end": 57.64,
+"para": 8
+},
+{
+"text": "mot178",
+"start": 57.7,
+"end": 57.94,
+"para": 8
+},
+{
+"text": "mot179.",
+"start": 58.0,
+"end": 58.24,
+"para": 8
+},
+{
+"text": "mot180",
+"start": 58.8,
+"end": 59.04,
+"para": 9
+},
+{
+"text": "mot181",
+"start": 59.1,
+"end": 59.34,
+"para": 9
+},
+{
+"text": "mot182",
+"start": 59.4,
+"end": 59.64,
+"para": 9
+},
+{
+"text": "mot183",
+"start": 59.7,
+"end": 59.94,
+"para": 9
+},
+{
+"text": "mot184",
+"start": 60.0,
+"end": 60.24,
+"para": 9
+},
+{
+"text": "mot185",
+"start": 60.3,
+"end": 60.54,
+"para": 9
+},
+{
+"text": "mot186",
+"start": 60.6,
+"end": 60.84,
+"para": 9
+},
+{
+"text": "mot187",
+"start": 60.9,
+"end": 61.14,
+"para": 9
+},
+{
+"text": "mot188",
+"start": 61.2,
+"end": 61.44,
+"para": 9
+},
+{
+"text": "mot189",
+"start": 61.5,
+"end": 61.74,
+"para": 9
+},
+{
+"text": "mot190",
+"start": 61.8,
+"end": 62.04,
+"para": 9
+},
+{
+"text": "mot191",
+"start": 62.1,
+"end": 62.34,
+"para": 9
+},
+{
+"text": "mot192",
+"start": 62.4,
+"end": 62.64,
+"para": 9
+},
+{
+"text": "mot193",
+"start": 62.7,
+"end": 62.94,
+"para": 9
+},
+{
+"text": "mot194",
+"start": 63.0,
+"end": 63.24,
+"para": 9
+},
+{
+"text": "mot195",
+"start": 63.3,
+"end": 63.54,
+"para": 9
+},
+{
+"text": "mot196",
+"start": 63.6,
+"end": 63.84,
+"para": 9
+},
+{
+"text": "mot197",
+"start": 63.9,
+"end": 64.14,
+"para": 9
+},
+{
+"text": "mot198",
+"start": 64.2,
+"end": 64.44,
+"para": 9
+},
+{
+"text": "mot199.",
+"start": 64.5,
+"end": 64.74,
+"para": 9
+},
+{
+"text": "mot200",
+"start": 65.3,
+"end": 65.54,
+"para": 10
+},
+{
+"text": "mot201",
+"start": 65.6,
+"end": 65.84,
+"para": 10
+},
+{
+"text": "mot202",
+"start": 65.9,
+"end": 66.14,
+"para": 10
+},
+{
+"text": "mot203",
+"start": 66.2,
+"end": 66.44,
+"para": 10
+},
+{
+"text": "mot204",
+"start": 66.5,
+"end": 66.74,
+"para": 10
+},
+{
+"text": "mot205",
+"start": 66.8,
+"end": 67.04,
+"para": 10
+},
+{
+"text": "mot206",
+"start": 67.1,
+"end": 67.34,
+"para": 10
+},
+{
+"text": "mot207",
+"start": 67.4,
+"end": 67.64,
+"para": 10
+},
+{
+"text": "mot208",
+"start": 67.7,
+"end": 67.94,
+"para": 10
+},
+{
+"text": "mot209",
+"start": 68.0,
+"end": 68.24,
+"para": 10
+},
+{
+"text": "mot210",
+"start": 68.3,
+"end": 68.54,
+"para": 10
+},
+{
+"text": "mot211",
+"start": 68.6,
+"end": 68.84,
+"para": 10
+},
+{
+"text": "mot212",
+"start": 68.9,
+"end": 69.14,
+"para": 10
+},
+{
+"text": "mot213",
+"start": 69.2,
+"end": 69.44,
+"para": 10
+},
+{
+"text": "mot214",
+"start": 69.5,
+"end": 69.74,
+"para": 10
+},
+{
+"text": "mot215",
+"start": 69.8,
+"end": 70.04,
+"para": 10
+},
+{
+"text": "mot216",
+"start": 70.1,
+"end": 70.34,
+"para": 10
+},
+{
+"text": "mot217",
+"start": 70.4,
+"end": 70.64,
+"para": 10
+},
+{
+"text": "mot218",
+"start": 70.7,
+"end": 70.94,
+"para": 10
+},
+{
+"text": "mot219.",
+"start": 71.0,
+"end": 71.24,
+"para": 10
+},
+{
+"text": "mot220",
+"start": 71.8,
+"end": 72.04,
+"para": 11
+},
+{
+"text": "mot221",
+"start": 72.1,
+"end": 72.34,
+"para": 11
+},
+{
+"text": "mot222",
+"start": 72.4,
+"end": 72.64,
+"para": 11
+},
+{
+"text": "mot223",
+"start": 72.7,
+"end": 72.94,
+"para": 11
+},
+{
+"text": "mot224",
+"start": 73.0,
+"end": 73.24,
+"para": 11
+},
+{
+"text": "mot225",
+"start": 73.3,
+"end": 73.54,
+"para": 11
+},
+{
+"text": "mot226",
+"start": 73.6,
+"end": 73.84,
+"para": 11
+},
+{
+"text": "mot227",
+"start": 73.9,
+"end": 74.14,
+"para": 11
+},
+{
+"text": "mot228",
+"start": 74.2,
+"end": 74.44,
+"para": 11
+},
+{
+"text": "mot229",
+"start": 74.5,
+"end": 74.74,
+"para": 11
+},
+{
+"text": "mot230",
+"start": 74.8,
+"end": 75.04,
+"para": 11
+},
+{
+"text": "mot231",
+"start": 75.1,
+"end": 75.34,
+"para": 11
+},
+{
+"text": "mot232",
+"start": 75.4,
+"end": 75.64,
+"para": 11
+},
+{
+"text": "mot233",
+"start": 75.7,
+"end": 75.94,
+"para": 11
+},
+{
+"text": "mot234",
+"start": 76.0,
+"end": 76.24,
+"para": 11
+},
+{
+"text": "mot235",
+"start": 76.3,
+"end": 76.54,
+"para": 11
+},
+{
+"text": "mot236",
+"start": 76.6,
+"end": 76.84,
+"para": 11
+},
+{
+"text": "mot237",
+"start": 76.9,
+"end": 77.14,
+"para": 11
+},
+{
+"text": "mot238",
+"start": 77.2,
+"end": 77.44,
+"para": 11
+},
+{
+"text": "mot239.",
+"start": 77.5,
+"end": 77.74,
+"para": 11
+},
+{
+"text": "mot240",
+"start": 78.3,
+"end": 78.54,
+"para": 12
+},
+{
+"text": "mot241",
+"start": 78.6,
+"end": 78.84,
+"para": 12
+},
+{
+"text": "mot242",
+"start": 78.9,
+"end": 79.14,
+"para": 12
+},
+{
+"text": "mot243",
+"start": 79.2,
+"end": 79.44,
+"para": 12
+},
+{
+"text": "mot244",
+"start": 79.5,
+"end": 79.74,
+"para": 12
+},
+{
+"text": "mot245",
+"start": 79.8,
+"end": 80.04,
+"para": 12
+},
+{
+"text": "mot246",
+"start": 80.1,
+"end": 80.34,
+"para": 12
+},
+{
+"text": "mot247",
+"start": 80.4,
+"end": 80.64,
+"para": 12
+},
+{
+"text": "mot248",
+"start": 80.7,
+"end": 80.94,
+"para": 12
+},
+{
+"text": "mot249",
+"start": 81.0,
+"end": 81.24,
+"para": 12
+},
+{
+"text": "mot250",
+"start": 81.3,
+"end": 81.54,
+"para": 12
+},
+{
+"text": "mot251",
+"start": 81.6,
+"end": 81.84,
+"para": 12
+},
+{
+"text": "mot252",
+"start": 81.9,
+"end": 82.14,
+"para": 12
+},
+{
+"text": "mot253",
+"start": 82.2,
+"end": 82.44,
+"para": 12
+},
+{
+"text": "mot254",
+"start": 82.5,
+"end": 82.74,
+"para": 12
+},
+{
+"text": "mot255",
+"start": 82.8,
+"end": 83.04,
+"para": 12
+},
+{
+"text": "mot256",
+"start": 83.1,
+"end": 83.34,
+"para": 12
+},
+{
+"text": "mot257",
+"start": 83.4,
+"end": 83.64,
+"para": 12
+},
+{
+"text": "mot258",
+"start": 83.7,
+"end": 83.94,
+"para": 12
+},
+{
+"text": "mot259.",
+"start": 84.0,
+"end": 84.24,
+"para": 12
+},
+{
+"text": "mot260",
+"start": 84.8,
+"end": 85.04,
+"para": 13
+},
+{
+"text": "mot261",
+"start": 85.1,
+"end": 85.34,
+"para": 13
+},
+{
+"text": "mot262",
+"start": 85.4,
+"end": 85.64,
+"para": 13
+},
+{
+"text": "mot263",
+"start": 85.7,
+"end": 85.94,
+"para": 13
+},
+{
+"text": "mot264",
+"start": 86.0,
+"end": 86.24,
+"para": 13
+},
+{
+"text": "mot265",
+"start": 86.3,
+"end": 86.54,
+"para": 13
+},
+{
+"text": "mot266",
+"start": 86.6,
+"end": 86.84,
+"para": 13
+},
+{
+"text": "mot267",
+"start": 86.9,
+"end": 87.14,
+"para": 13
+},
+{
+"text": "mot268",
+"start": 87.2,
+"end": 87.44,
+"para": 13
+},
+{
+"text": "mot269",
+"start": 87.5,
+"end": 87.74,
+"para": 13
+},
+{
+"text": "mot270",
+"start": 87.8,
+"end": 88.04,
+"para": 13
+},
+{
+"text": "mot271",
+"start": 88.1,
+"end": 88.34,
+"para": 13
+},
+{
+"text": "mot272",
+"start": 88.4,
+"end": 88.64,
+"para": 13
+},
+{
+"text": "mot273",
+"start": 88.7,
+"end": 88.94,
+"para": 13
+},
+{
+"text": "mot274",
+"start": 89.0,
+"end": 89.24,
+"para": 13
+},
+{
+"text": "mot275",
+"start": 89.3,
+"end": 89.54,
+"para": 13
+},
+{
+"text": "mot276",
+"start": 89.6,
+"end": 89.84,
+"para": 13
+},
+{
+"text": "mot277",
+"start": 89.9,
+"end": 90.14,
+"para": 13
+},
+{
+"text": "mot278",
+"start": 90.2,
+"end": 90.44,
+"para": 13
+},
+{
+"text": "mot279.",
+"start": 90.5,
+"end": 90.74,
+"para": 13
+},
+{
+"text": "mot280",
+"start": 91.3,
+"end": 91.54,
+"para": 14
+},
+{
+"text": "mot281",
+"start": 91.6,
+"end": 91.84,
+"para": 14
+},
+{
+"text": "mot282",
+"start": 91.9,
+"end": 92.14,
+"para": 14
+},
+{
+"text": "mot283",
+"start": 92.2,
+"end": 92.44,
+"para": 14
+},
+{
+"text": "mot284",
+"start": 92.5,
+"end": 92.74,
+"para": 14
+},
+{
+"text": "mot285",
+"start": 92.8,
+"end": 93.04,
+"para": 14
+},
+{
+"text": "mot286",
+"start": 93.1,
+"end": 93.34,
+"para": 14
+},
+{
+"text": "mot287",
+"start": 93.4,
+"end": 93.64,
+"para": 14
+},
+{
+"text": "mot288",
+"start": 93.7,
+"end": 93.94,
+"para": 14
+},
+{
+"text": "mot289",
+"start": 94.0,
+"end": 94.24,
+"para": 14
+},
+{
+"text": "mot290",
+"start": 94.3,
+"end": 94.54,
+"para": 14
+},
+{
+"text": "mot291",
+"start": 94.6,
+"end": 94.84,
+"para": 14
+},
+{
+"text": "mot292",
+"start": 94.9,
+"end": 95.14,
+"para": 14
+},
+{
+"text": "mot293",
+"start": 95.2,
+"end": 95.44,
+"para": 14
+},
+{
+"text": "mot294",
+"start": 95.5,
+"end": 95.74,
+"para": 14
+},
+{
+"text": "mot295",
+"start": 95.8,
+"end": 96.04,
+"para": 14
+},
+{
+"text": "mot296",
+"start": 96.1,
+"end": 96.34,
+"para": 14
+},
+{
+"text": "mot297",
+"start": 96.4,
+"end": 96.64,
+"para": 14
+},
+{
+"text": "mot298",
+"start": 96.7,
+"end": 96.94,
+"para": 14
+},
+{
+"text": "mot299.",
+"start": 97.0,
+"end": 97.24,
+"para": 14
+}
+]
+}

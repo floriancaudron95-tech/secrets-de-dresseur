@@ -4,7 +4,7 @@
   - produit les timings mot à mot (pour les sous-titres et la synchro des animations),
   - vérifie la diction avec la transcription ElevenLabs Scribe.
 
-Usage : python3 scripts/voice.py ep001-mew [--seed 151] [--takes 3] [--target 85] [--reuse]
+Usage : python3 scripts/voice.py ep002-pikachu-illustrator [--seed 151] [--takes 3] [--target 85] [--reuse]
         [--model eleven_v4] [--stability 0.3] [--similarity 1.0]
 La clé API est lue dans ELEVENLABS_API_KEY (dans le cloud, le proxy l'injecte).
 """
@@ -209,7 +209,10 @@ def main():
     meta = {"duration": dur, "model": MODEL, "voice": "Florian", "settings": SETTINGS, "seed": saved.get("seed", args.seed),
             "pauses_added": shift_total,
             "words": [{"text": w["text"], "start": round(w["start"], 3), "end": round(w["end"], 3), "para": w["para"]} for w in words]}
-    json.dump(meta, open(os.path.join(ROOT, "src", "episodes", "ep001", "words.json"), "w"), ensure_ascii=False, indent=1)
+    # ep001 garde son ancien emplacement ; les épisodes du moteur générique ont tout dans episodes/<slug>/
+    words_path = os.path.join(ROOT, "src", "episodes", "ep001", "words.json") if args.episode == "ep001-mew" \
+        else os.path.join(ep_dir, "words.json")
+    json.dump(meta, open(words_path, "w"), ensure_ascii=False, indent=1)
     print(f"voix : {dur:.2f} s (dont {shift_total:.2f} s de silences ajoutés) -> {wav_path}")
 
     # Contrôle qualité : transcription Scribe et comparaison mot à mot.

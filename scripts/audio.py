@@ -289,11 +289,12 @@ STYLES = {
     'outro':   dict(ch=['Bb', 'A', 'Dm'], kick='x...............', snare='', hat='', bass='x...............', arp='x...x...x...x...', arpOct=1, pad=0.4, lead=None, vol=0.5),
 }
 
-def render_section(buf, style, t0, t1, bpm=120, seed=0):
+def render_section(buf, style, t0, t1, bpm=120, key=0):
+    """key : transposition en demi-tons (chaque épisode a sa tonalité, la série garde ses thèmes)."""
     st = STYLES[style]
     s16 = 60 / bpm / 4 * (2 if st.get('half') else 1)
     nsteps = int(round((t1 - t0) / s16))
-    det = st.get('detune', 0)
+    det = st.get('detune', 0) + key
     for k in range(nsteps):
         t = t0 + k * s16; bar = k // 16; step = k % 16
         root, iv = chord(st['ch'][bar % len(st['ch'])])
@@ -328,13 +329,26 @@ def render_section(buf, style, t0, t1, bpm=120, seed=0):
                 t = t0 + k * s16
                 place(buf, i_lead(m + det, ln * s16 * 0.95, ln > 2, st.get('leadDuty', 0.25)), t, 0.2 * st['vol'], 0.15)
 
+def episode_paths(ep):
+    """« ep001 » : ancien épisode écrit à la main (src/episodes/ep001). Sinon un slug du moteur générique
+    (episodes/<slug>/episode.json + words.json + sfx_cues.json), audio rendu dans public/<epXXX>/."""
+    gen = os.path.join(ROOT, 'episodes', ep, 'episode.json')
+    if os.path.exists(gen):
+        d = os.path.join(ROOT, 'episodes', ep)
+        return dict(generic=True, spec=gen, words=os.path.join(d, 'words.json'), cues=os.path.join(d, 'sfx_cues.json'),
+                    pub=os.path.join(ROOT, 'public', ep.split('-')[0]))
+    d = os.path.join(ROOT, 'src', 'episodes', ep)
+    return dict(generic=False, spec=os.path.join(d, 'storyboard.json'), words=os.path.join(d, 'words.json'),
+                cues=os.path.join(d, 'sfx_cues.json'), pub=os.path.join(ROOT, 'public', ep))
+
 def build_music(ep):
-    epdir = os.path.join(ROOT, 'src', 'episodes', ep)
-    board = json.load(open(os.path.join(epdir, 'storyboard.json')))
-    words = json.load(open(os.path.join(epdir, 'words.json')))
+    P = episode_paths(ep)
+    board = json.load(open(P['spec']))
+    words = json.load(open(P['words']))
     W = words['words']; fps = board['fps']; lead = board['lead']
     total = words['duration'] + board['tail']
-    starts = [0.0] + [round((W[s['word']]['start'] - lead) * fps) / fps for s in board['scenes'][1:]]
+    ws = lambda i: W[max(0, min(len(W) - 1, i))]
+    starts = [0.0] + [round((ws(s['word'])['start'] - lead) * fps) / fps for s in board['scenes'][1:]]
     # fusion des scènes consécutives de même style
     sections = []
     for k, s in enumerate(board['scenes']):
@@ -342,19 +356,34 @@ def build_music(ep):
         if sections and sections[-1][0] == s['music']: sections[-1][2] = t1
         else: sections.append([s['music'], t0, t1])
     buf = np.zeros((int((total + 2) * SR), 2))
+    # tonalité et tempo propres à chaque épisode du moteur générique (ep001 : ré mineur, 120 BPM)
+    key = board.get('key', (board.get('num', 1) * 5) % 7 - 3) if P['generic'] else 0
+    bpm = board.get('bpm', 120)
     for name, t0, t1 in sections:
-        render_section(buf, name, t0, t1 + 0.05)
+        render_section(buf, name, t0, t1 + 0.05, bpm, key)
     # accents ponctuels (temps forts de la narration)
-    hit = lambda i: W[i]['start']
-    for i, g in ((89, 1.0), (151, 1.0), (169, 0.8), (182, 0.8)):  # « Mew ! », « 78 000 », « basculé », « fabuleux »
+    hit = lambda i: ws(i)['start']
+    if P['generic']:
+        hits = [(i, 1.0) for i in board.get('hits', [])]
+        hook_end = board['hookEnd']
+        outro = board['scenes'][-1]
+        out_from = round(ws(outro['word'])['start'] * fps) - round(lead * fps)
+        endcard = (round(ws(outro['card'])['start'] * fps) if 'card' in outro else out_from + 36) / fps
+        resume = round(ws(hook_end + 1)['start'] * fps) / fps - lead
+    else:
+        hits = ((89, 1.0), (151, 1.0), (169, 0.8), (182, 0.8))  # « Mew ! », « 78 000 », « basculé », « fabuleux »
+        hook_end = 19
+        outro = [s for s in board['scenes'] if s['id'] == 'outro'][0]
+        endcard = (round(W[outro['word']]['start'] * fps) - round(lead * fps) + 36) / fps
+        resume = starts[1]
+    for i, g in hits:
         place(buf, d_crash(), hit(i), 0.5 * g); place(buf, d_kick(0.5), hit(i), 0.8 * g)
     # respirations : la musique s'efface sous le jingle d'épisode et sous la carte de fin
-    stamp = (round(W[19]['end'] * fps) + 4) / fps
-    outro = [s for s in board['scenes'] if s['id'] == 'outro'][0]
-    endcard = (round(W[outro['word']]['start'] * fps) - round(lead * fps) + 36) / fps
-    for a_, b_ in ((stamp - 0.05, starts[1] - 0.02), (endcard - 0.1, total + 1)):
+    stamp = (round(ws(hook_end)['end'] * fps) + 4) / fps
+    for a_, b_ in ((stamp - 0.05, resume - 0.02), (endcard - 0.1, total + 1)):
+        if b_ - a_ < 0.3: continue
         ia, ib = int(a_ * SR), min(int(b_ * SR), len(buf)); fo = int(0.12 * SR)
-        buf[ia:ib] *= 0.0 if b_ - a_ > 0.3 else 1.0
+        buf[ia:ib] *= 0.0
         buf[ia - fo:ia] *= np.linspace(1, 0, fo)[:, None]
         if ib < int(total * SR): buf[ib:ib + fo] *= np.linspace(0, 1, fo)[:, None]
     # fondu de fin
@@ -363,7 +392,7 @@ def build_music(ep):
     buf = reverb(buf, 0.16, 1.6, 0.4)
     buf = hp(buf.T, 35).T
     # ── ducking sous la voix (compression « sidechain ») ──
-    sr_v, v = wavfile.read(os.path.join(ROOT, 'public', ep, 'voice.wav'))
+    sr_v, v = wavfile.read(os.path.join(P['pub'], 'voice.wav'))
     v = v.astype(float) / 32768
     if v.ndim > 1: v = v.mean(1)
     if sr_v != SR: raise SystemExit('fréquence voix inattendue')
@@ -389,18 +418,18 @@ def build_music(ep):
     g = np.ones(len(buf)); g[:len(gain)] = gain
     buf *= g[:, None]
     buf = norm(buf, MIX['music_peak'])
-    write(os.path.join(ROOT, 'public', ep, 'music.wav'), buf[:int((total + 0.2) * SR)])
-    print('musique :', [(n, round(a, 2), round(b, 2)) for n, a, b in sections])
+    write(os.path.join(P['pub'], 'music.wav'), buf[:int((total + 0.2) * SR)])
+    print('musique :', f'tonalité {key:+d}, {bpm} BPM,', [(n, round(a, 2), round(b, 2)) for n, a, b in sections])
 
 def mix_sfx(ep):
     """Pré-mixe tous les bruitages calés (sfx_cues.json) en une seule piste public/<ep>/sfx.wav."""
-    epdir = os.path.join(ROOT, 'src', 'episodes', ep)
-    d = json.load(open(os.path.join(epdir, 'sfx_cues.json')))
+    P = episode_paths(ep)
+    d = json.load(open(P['cues']))
     fps, total = d['fps'], d['totalFrames'] / d['fps']
     buf = np.zeros((int((total + 0.1) * SR), 2))
     cache = {}
     # niveau de la voix dans la bande d'intelligibilité (300 Hz – 4 kHz), pour que chaque bruitage reste sous elle
-    _, v = wavfile.read(os.path.join(ROOT, 'public', ep, 'voice.wav'))
+    _, v = wavfile.read(os.path.join(P['pub'], 'voice.wav'))
     v = v.astype(float) / 32768
     v = bp(v.mean(1) if v.ndim > 1 else v, 300, 4000)
     rms = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)
@@ -434,7 +463,7 @@ def mix_sfx(ep):
     fo = int(0.45 * SR); buf[-fo:] *= np.linspace(1, 0, fo)[:, None]
     pk = np.max(np.abs(buf))
     if pk > 0.98: buf *= 0.98 / pk
-    write(os.path.join(ROOT, 'public', ep, 'sfx.wav'), buf)
+    write(os.path.join(P['pub'], 'sfx.wav'), buf)
     print('sfx mixés :', len(d['cues']), 'repères,', tamed, 'atténués sous la voix, crête', round(float(pk), 3))
 
 if __name__ == '__main__':

@@ -1,0 +1,97 @@
+{
+ "total": 3036,
+ "stampFrom": 128,
+ "endCard": 2793,
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "from": 0,
+   "dur": 199
+  },
+  {
+   "id": "place",
+   "type": "place",
+   "from": 199,
+   "dur": 195
+  },
+  {
+   "id": "pkmn",
+   "type": "pokemon",
+   "from": 394,
+   "dur": 195
+  },
+  {
+   "id": "card",
+   "type": "card",
+   "from": 589,
+   "dur": 195
+  },
+  {
+   "id": "booster",
+   "type": "booster",
+   "from": 784,
+   "dur": 195
+  },
+  {
+   "id": "counter",
+   "type": "counter",
+   "from": 979,
+   "dur": 195
+  },
+  {
+   "id": "chart",
+   "type": "chart",
+   "from": 1174,
+   "dur": 195
+  },
+  {
+   "id": "quote",
+   "type": "quote",
+   "from": 1369,
+   "dur": 195
+  },
+  {
+   "id": "console",
+   "type": "console",
+   "from": 1564,
+   "dur": 195
+  },
+  {
+   "id": "battle",
+   "type": "battle",
+   "from": 1759,
+   "dur": 195
+  },
+  {
+   "id": "myth",
+   "type": "myth",
+   "from": 1954,
+   "dur": 195
+  },
+  {
+   "id": "compare",
+   "type": "compare",
+   "from": 2149,
+   "dur": 195
+  },
+  {
+   "id": "grid",
+   "type": "grid",
+   "from": 2344,
+   "dur": 195
+  },
+  {
+   "id": "tv",
+   "type": "tv",
+   "from": 2539,
+   "dur": 195
+  },
+  {
+   "id": "outro",
+   "type": "outro",
+   "from": 2734,
+   "dur": 302
+  }
+ ]
+}

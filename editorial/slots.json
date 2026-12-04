@@ -1,0 +1,17 @@
+{
+ "_doc": "Créneaux d'audience par réseau (heure de Paris). 4 publications par semaine et par réseau. max_queue : plafond de publications programmées par réseau (Buffer gratuit : 10).",
+ "timezone": "Europe/Paris",
+ "min_lead_hours": 6,
+ "max_queue": 7,
+ "slots": {
+  "youtube": [{"day": "mer", "time": "18:00"}, {"day": "jeu", "time": "18:00"}, {"day": "ven", "time": "19:00"}, {"day": "sam", "time": "16:00"}],
+  "tiktok": [{"day": "lun", "time": "13:00"}, {"day": "jeu", "time": "17:00"}, {"day": "sam", "time": "17:00"}, {"day": "dim", "time": "09:00"}],
+  "facebook": [{"day": "mer", "time": "09:00"}, {"day": "jeu", "time": "09:00"}, {"day": "ven", "time": "09:00"}, {"day": "dim", "time": "09:00"}]
+ },
+ "channels": {
+  "youtube": "6b12d8b08541f09ecb4479d0",
+  "tiktok": "6b12d8cb8541f09ecb447b7b",
+  "facebook": "6b12d9708541f09ecb44850b"
+ },
+ "organizationId": "6b12d86a9bd43637a290c142"
+}
