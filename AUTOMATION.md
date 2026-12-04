@@ -102,6 +102,8 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 - La première scène commence au mot 0 et la dernière est un `outro`.
 - Les repères (`reveal`, `at`, `flip`…) sont des index de mots situés **dans** la scène.
 - Le style musical est l'un de : hook, context, secret, build, playful, slow, glitch, hype, triumph, dream, outro.
+- Champs réservés par le moteur, à ne jamais mettre dans une scène : `from`, `dur`. Pour un compteur, la valeur de départ s'appelle `start`.
+- Carte : `focus` permet un gros plan sur un détail (nom, coin, illustration) et `stamps` affiche des tampons. Ces deux champs sont documentés dans `templates.tsx`.
 - Un champ `source` (+ `sourceAt`) affiche la source à l'écran pour les chiffres clés.
 - Vérification : `npx tsx scripts/cues.ts <slug>` contrôle tout cela et refuse un storyboard incohérent.
 

@@ -1,0 +1,1147 @@
+{
+ "duration": 80.02,
+ "model": "eleven_v4",
+ "voice": "Florian",
+ "settings": {
+  "stability": 0.3,
+  "similarity_boost": 1.0
+ },
+ "seed": 152,
+ "pauses_added": 3.9499999999999993,
+ "words": [
+  {
+   "text": "Cette",
+   "start": 0.12,
+   "end": 0.28,
+   "para": 0
+  },
+  {
+   "text": "carte",
+   "start": 0.36,
+   "end": 0.6,
+   "para": 0
+  },
+  {
+   "text": "Pikachu",
+   "start": 0.68,
+   "end": 1.12,
+   "para": 0
+  },
+  {
+   "text": "s'est",
+   "start": 1.2,
+   "end": 1.3,
+   "para": 0
+  },
+  {
+   "text": "vendue",
+   "start": 1.34,
+   "end": 1.58,
+   "para": 0
+  },
+  {
+   "text": "plus",
+   "start": 1.66,
+   "end": 1.76,
+   "para": 0
+  },
+  {
+   "text": "de",
+   "start": 1.8,
+   "end": 1.94,
+   "para": 0
+  },
+  {
+   "text": "16",
+   "start": 2.12,
+   "end": 2.36,
+   "para": 0
+  },
+  {
+   "text": "millions",
+   "start": 2.42,
+   "end": 2.7,
+   "para": 0
+  },
+  {
+   "text": "de",
+   "start": 2.72,
+   "end": 2.78,
+   "para": 0
+  },
+  {
+   "text": "dollars.",
+   "start": 2.8,
+   "end": 3.22,
+   "para": 0
+  },
+  {
+   "text": "Et",
+   "start": 3.8,
+   "end": 3.88,
+   "para": 0
+  },
+  {
+   "text": "pourtant,",
+   "start": 3.92,
+   "end": 4.3,
+   "para": 0
+  },
+  {
+   "text": "au",
+   "start": 4.5,
+   "end": 4.56,
+   "para": 0
+  },
+  {
+   "text": "départ,",
+   "start": 4.62,
+   "end": 5.02,
+   "para": 0
+  },
+  {
+   "text": "impossible",
+   "start": 5.34,
+   "end": 5.92,
+   "para": 0
+  },
+  {
+   "text": "de",
+   "start": 5.96,
+   "end": 6.02,
+   "para": 0
+  },
+  {
+   "text": "l'acheter...",
+   "start": 6.06,
+   "end": 6.4,
+   "para": 0
+  },
+  {
+   "text": "Il",
+   "start": 7.13,
+   "end": 7.19,
+   "para": 0
+  },
+  {
+   "text": "fallait",
+   "start": 7.27,
+   "end": 7.45,
+   "para": 0
+  },
+  {
+   "text": "savoir",
+   "start": 7.51,
+   "end": 7.75,
+   "para": 0
+  },
+  {
+   "text": "dessiner.",
+   "start": 7.81,
+   "end": 8.19,
+   "para": 0
+  },
+  {
+   "text": "Japon,",
+   "start": 9.34,
+   "end": 9.7,
+   "para": 1
+  },
+  {
+   "text": "fin",
+   "start": 10.12,
+   "end": 10.28,
+   "para": 1
+  },
+  {
+   "text": "1997.",
+   "start": 10.34,
+   "end": 11.58,
+   "para": 1
+  },
+  {
+   "text": "Le",
+   "start": 12.12,
+   "end": 12.18,
+   "para": 1
+  },
+  {
+   "text": "magazine",
+   "start": 12.22,
+   "end": 12.62,
+   "para": 1
+  },
+  {
+   "text": "CoroCoro",
+   "start": 12.72,
+   "end": 13.36,
+   "para": 1
+  },
+  {
+   "text": "lance",
+   "start": 13.56,
+   "end": 13.74,
+   "para": 1
+  },
+  {
+   "text": "un",
+   "start": 13.8,
+   "end": 13.88,
+   "para": 1
+  },
+  {
+   "text": "concours",
+   "start": 13.96,
+   "end": 14.28,
+   "para": 1
+  },
+  {
+   "text": "d'illustration",
+   "start": 14.32,
+   "end": 14.98,
+   "para": 1
+  },
+  {
+   "text": "pour",
+   "start": 15.08,
+   "end": 15.16,
+   "para": 1
+  },
+  {
+   "text": "le",
+   "start": 15.2,
+   "end": 15.26,
+   "para": 1
+  },
+  {
+   "text": "jeu",
+   "start": 15.32,
+   "end": 15.4,
+   "para": 1
+  },
+  {
+   "text": "de",
+   "start": 15.44,
+   "end": 15.54,
+   "para": 1
+  },
+  {
+   "text": "cartes",
+   "start": 15.58,
+   "end": 15.84,
+   "para": 1
+  },
+  {
+   "text": "Pokémon.",
+   "start": 15.94,
+   "end": 16.48,
+   "para": 1
+  },
+  {
+   "text": "Le",
+   "start": 16.92,
+   "end": 16.98,
+   "para": 1
+  },
+  {
+   "text": "prix ?",
+   "start": 17.039,
+   "end": 17.62,
+   "para": 1
+  },
+  {
+   "text": "Une",
+   "start": 17.88,
+   "end": 17.98,
+   "para": 1
+  },
+  {
+   "text": "carte",
+   "start": 18.08,
+   "end": 18.36,
+   "para": 1
+  },
+  {
+   "text": "réservée",
+   "start": 18.58,
+   "end": 18.92,
+   "para": 1
+  },
+  {
+   "text": "aux",
+   "start": 18.96,
+   "end": 19.02,
+   "para": 1
+  },
+  {
+   "text": "gagnants.",
+   "start": 19.06,
+   "end": 19.36,
+   "para": 1
+  },
+  {
+   "text": "Son",
+   "start": 20.03,
+   "end": 20.15,
+   "para": 2
+  },
+  {
+   "text": "dessin",
+   "start": 20.19,
+   "end": 20.47,
+   "para": 2
+  },
+  {
+   "text": "est",
+   "start": 20.49,
+   "end": 20.59,
+   "para": 2
+  },
+  {
+   "text": "signé",
+   "start": 20.65,
+   "end": 20.91,
+   "para": 2
+  },
+  {
+   "text": "Atsuko",
+   "start": 21.13,
+   "end": 21.57,
+   "para": 2
+  },
+  {
+   "text": "Nishida,",
+   "start": 21.61,
+   "end": 22.35,
+   "para": 2
+  },
+  {
+   "text": "la",
+   "start": 22.41,
+   "end": 22.47,
+   "para": 2
+  },
+  {
+   "text": "créatrice",
+   "start": 22.53,
+   "end": 22.97,
+   "para": 2
+  },
+  {
+   "text": "de",
+   "start": 22.99,
+   "end": 23.05,
+   "para": 2
+  },
+  {
+   "text": "Pikachu.",
+   "start": 23.11,
+   "end": 23.55,
+   "para": 2
+  },
+  {
+   "text": "Et",
+   "start": 24.01,
+   "end": 24.07,
+   "para": 2
+  },
+  {
+   "text": "elle",
+   "start": 24.09,
+   "end": 24.21,
+   "para": 2
+  },
+  {
+   "text": "cache",
+   "start": 24.29,
+   "end": 24.51,
+   "para": 2
+  },
+  {
+   "text": "un",
+   "start": 24.55,
+   "end": 24.61,
+   "para": 2
+  },
+  {
+   "text": "détail",
+   "start": 24.65,
+   "end": 24.97,
+   "para": 2
+  },
+  {
+   "text": "unique :",
+   "start": 25.19,
+   "end": 25.59,
+   "para": 2
+  },
+  {
+   "text": "en",
+   "start": 26.03,
+   "end": 26.11,
+   "para": 2
+  },
+  {
+   "text": "haut,",
+   "start": 26.15,
+   "end": 26.29,
+   "para": 2
+  },
+  {
+   "text": "au",
+   "start": 26.59,
+   "end": 26.63,
+   "para": 2
+  },
+  {
+   "text": "lieu",
+   "start": 26.69,
+   "end": 26.81,
+   "para": 2
+  },
+  {
+   "text": "de",
+   "start": 26.85,
+   "end": 26.99,
+   "para": 2
+  },
+  {
+   "text": "« Dresseur »,",
+   "start": 27.03,
+   "end": 27.61,
+   "para": 2
+  },
+  {
+   "text": "il",
+   "start": 27.87,
+   "end": 27.93,
+   "para": 2
+  },
+  {
+   "text": "est",
+   "start": 27.97,
+   "end": 28.09,
+   "para": 2
+  },
+  {
+   "text": "écrit…",
+   "start": 28.13,
+   "end": 28.79,
+   "para": 2
+  },
+  {
+   "text": "« Illustrateur ».",
+   "start": 29.05,
+   "end": 29.95,
+   "para": 2
+  },
+  {
+   "text": "Avec,",
+   "start": 30.43,
+   "end": 30.73,
+   "para": 2
+  },
+  {
+   "text": "dans",
+   "start": 30.91,
+   "end": 31.01,
+   "para": 2
+  },
+  {
+   "text": "le",
+   "start": 31.05,
+   "end": 31.11,
+   "para": 2
+  },
+  {
+   "text": "coin,",
+   "start": 31.19,
+   "end": 31.39,
+   "para": 2
+  },
+  {
+   "text": "un",
+   "start": 31.69,
+   "end": 31.73,
+   "para": 2
+  },
+  {
+   "text": "petit",
+   "start": 31.91,
+   "end": 32.17,
+   "para": 2
+  },
+  {
+   "text": "symbole",
+   "start": 32.25,
+   "end": 32.55,
+   "para": 2
+  },
+  {
+   "text": "de",
+   "start": 32.59,
+   "end": 32.65,
+   "para": 2
+  },
+  {
+   "text": "stylo.",
+   "start": 32.71,
+   "end": 33.03,
+   "para": 2
+  },
+  {
+   "text": "Combien",
+   "start": 33.85,
+   "end": 34.07,
+   "para": 3
+  },
+  {
+   "text": "d'exemplaires ?",
+   "start": 34.11,
+   "end": 35.07,
+   "para": 3
+  },
+  {
+   "text": "Environ",
+   "start": 35.26,
+   "end": 35.58,
+   "para": 3
+  },
+  {
+   "text": "39,",
+   "start": 35.66,
+   "end": 36.22,
+   "para": 3
+  },
+  {
+   "text": "remis",
+   "start": 36.58,
+   "end": 36.8,
+   "para": 3
+  },
+  {
+   "text": "aux",
+   "start": 36.82,
+   "end": 36.9,
+   "para": 3
+  },
+  {
+   "text": "gagnants",
+   "start": 36.94,
+   "end": 37.22,
+   "para": 3
+  },
+  {
+   "text": "de",
+   "start": 37.26,
+   "end": 37.36,
+   "para": 3
+  },
+  {
+   "text": "trois",
+   "start": 37.4,
+   "end": 37.58,
+   "para": 3
+  },
+  {
+   "text": "concours,",
+   "start": 37.64,
+   "end": 38.1,
+   "para": 3
+  },
+  {
+   "text": "en",
+   "start": 38.34,
+   "end": 38.4,
+   "para": 3
+  },
+  {
+   "text": "1998.",
+   "start": 38.46,
+   "end": 39.64,
+   "para": 3
+  },
+  {
+   "text": "Aucune",
+   "start": 40.12,
+   "end": 40.56,
+   "para": 3
+  },
+  {
+   "text": "n'a",
+   "start": 40.72,
+   "end": 40.84,
+   "para": 3
+  },
+  {
+   "text": "jamais",
+   "start": 40.98,
+   "end": 41.24,
+   "para": 3
+  },
+  {
+   "text": "été",
+   "start": 41.3,
+   "end": 41.46,
+   "para": 3
+  },
+  {
+   "text": "vendue",
+   "start": 41.5,
+   "end": 41.74,
+   "para": 3
+  },
+  {
+   "text": "en",
+   "start": 41.76,
+   "end": 41.84,
+   "para": 3
+  },
+  {
+   "text": "boutique.",
+   "start": 41.88,
+   "end": 42.26,
+   "para": 3
+  },
+  {
+   "text": "Vingt",
+   "start": 43.04,
+   "end": 43.2,
+   "para": 4
+  },
+  {
+   "text": "ans",
+   "start": 43.22,
+   "end": 43.3,
+   "para": 4
+  },
+  {
+   "text": "plus",
+   "start": 43.34,
+   "end": 43.46,
+   "para": 4
+  },
+  {
+   "text": "tard,",
+   "start": 43.52,
+   "end": 43.78,
+   "para": 4
+  },
+  {
+   "text": "les",
+   "start": 44.04,
+   "end": 44.18,
+   "para": 4
+  },
+  {
+   "text": "collectionneurs",
+   "start": 44.22,
+   "end": 44.78,
+   "para": 4
+  },
+  {
+   "text": "se",
+   "start": 44.84,
+   "end": 44.9,
+   "para": 4
+  },
+  {
+   "text": "l'arrachent.",
+   "start": 44.94,
+   "end": 45.4,
+   "para": 4
+  },
+  {
+   "text": "En",
+   "start": 45.86,
+   "end": 45.92,
+   "para": 4
+  },
+  {
+   "text": "2022,",
+   "start": 45.96,
+   "end": 46.88,
+   "para": 4
+  },
+  {
+   "text": "un",
+   "start": 46.92,
+   "end": 47.0,
+   "para": 4
+  },
+  {
+   "text": "exemplaire",
+   "start": 47.04,
+   "end": 47.5,
+   "para": 4
+  },
+  {
+   "text": "noté",
+   "start": 47.56,
+   "end": 47.8,
+   "para": 4
+  },
+  {
+   "text": "7",
+   "start": 47.94,
+   "end": 48.1,
+   "para": 4
+  },
+  {
+   "text": "sur",
+   "start": 48.16,
+   "end": 48.3,
+   "para": 4
+  },
+  {
+   "text": "10",
+   "start": 48.36,
+   "end": 48.64,
+   "para": 4
+  },
+  {
+   "text": "part",
+   "start": 48.82,
+   "end": 49.1,
+   "para": 4
+  },
+  {
+   "text": "à",
+   "start": 49.16,
+   "end": 49.22,
+   "para": 4
+  },
+  {
+   "text": "900 000",
+   "start": 49.38,
+   "end": 49.96,
+   "para": 4
+  },
+  {
+   "text": "dollars.",
+   "start": 50.0,
+   "end": 50.4,
+   "para": 4
+  },
+  {
+   "text": "Mais",
+   "start": 51.03,
+   "end": 51.27,
+   "para": 5
+  },
+  {
+   "text": "un",
+   "start": 51.31,
+   "end": 51.43,
+   "para": 5
+  },
+  {
+   "text": "seul",
+   "start": 51.51,
+   "end": 51.65,
+   "para": 5
+  },
+  {
+   "text": "exemplaire",
+   "start": 51.69,
+   "end": 52.11,
+   "para": 5
+  },
+  {
+   "text": "au",
+   "start": 52.13,
+   "end": 52.19,
+   "para": 5
+  },
+  {
+   "text": "monde",
+   "start": 52.25,
+   "end": 52.55,
+   "para": 5
+  },
+  {
+   "text": "a",
+   "start": 52.59,
+   "end": 52.65,
+   "para": 5
+  },
+  {
+   "text": "reçu",
+   "start": 52.69,
+   "end": 52.91,
+   "para": 5
+  },
+  {
+   "text": "la",
+   "start": 52.97,
+   "end": 53.03,
+   "para": 5
+  },
+  {
+   "text": "note",
+   "start": 53.07,
+   "end": 53.25,
+   "para": 5
+  },
+  {
+   "text": "parfaite :",
+   "start": 53.33,
+   "end": 53.79,
+   "para": 5
+  },
+  {
+   "text": "10",
+   "start": 54.25,
+   "end": 54.45,
+   "para": 5
+  },
+  {
+   "text": "sur",
+   "start": 54.51,
+   "end": 54.67,
+   "para": 5
+  },
+  {
+   "text": "10.",
+   "start": 54.75,
+   "end": 55.05,
+   "para": 5
+  },
+  {
+   "text": "En",
+   "start": 55.62,
+   "end": 55.66,
+   "para": 5
+  },
+  {
+   "text": "2021,",
+   "start": 55.72,
+   "end": 56.74,
+   "para": 5
+  },
+  {
+   "text": "le",
+   "start": 56.78,
+   "end": 56.84,
+   "para": 5
+  },
+  {
+   "text": "youtubeur",
+   "start": 56.92,
+   "end": 57.34,
+   "para": 5
+  },
+  {
+   "text": "Logan",
+   "start": 57.42,
+   "end": 57.7,
+   "para": 5
+  },
+  {
+   "text": "Paul",
+   "start": 57.78,
+   "end": 58.0,
+   "para": 5
+  },
+  {
+   "text": "l'achète",
+   "start": 58.14,
+   "end": 58.52,
+   "para": 5
+  },
+  {
+   "text": "5,3",
+   "start": 58.78,
+   "end": 59.6,
+   "para": 5
+  },
+  {
+   "text": "millions",
+   "start": 59.74,
+   "end": 60.08,
+   "para": 5
+  },
+  {
+   "text": "de",
+   "start": 60.12,
+   "end": 60.18,
+   "para": 5
+  },
+  {
+   "text": "dollars.",
+   "start": 60.2,
+   "end": 60.6,
+   "para": 5
+  },
+  {
+   "text": "Puis,",
+   "start": 61.2,
+   "end": 61.42,
+   "para": 6
+  },
+  {
+   "text": "en",
+   "start": 61.66,
+   "end": 61.72,
+   "para": 6
+  },
+  {
+   "text": "février",
+   "start": 61.82,
+   "end": 62.2,
+   "para": 6
+  },
+  {
+   "text": "2026,",
+   "start": 62.22,
+   "end": 63.14,
+   "para": 6
+  },
+  {
+   "text": "il",
+   "start": 63.18,
+   "end": 63.24,
+   "para": 6
+  },
+  {
+   "text": "la",
+   "start": 63.34,
+   "end": 63.42,
+   "para": 6
+  },
+  {
+   "text": "revend",
+   "start": 63.54,
+   "end": 63.8,
+   "para": 6
+  },
+  {
+   "text": "aux",
+   "start": 63.82,
+   "end": 63.92,
+   "para": 6
+  },
+  {
+   "text": "enchères :",
+   "start": 63.96,
+   "end": 64.4,
+   "para": 6
+  },
+  {
+   "text": "16 492 000",
+   "start": 65.18,
+   "end": 67.22,
+   "para": 6
+  },
+  {
+   "text": "dollars !",
+   "start": 67.26,
+   "end": 67.66,
+   "para": 6
+  },
+  {
+   "text": "Record",
+   "start": 68.46,
+   "end": 68.76,
+   "para": 6
+  },
+  {
+   "text": "du",
+   "start": 68.8,
+   "end": 68.88,
+   "para": 6
+  },
+  {
+   "text": "monde",
+   "start": 68.94,
+   "end": 69.18,
+   "para": 6
+  },
+  {
+   "text": "homologué",
+   "start": 69.22,
+   "end": 69.64,
+   "para": 6
+  },
+  {
+   "text": "par",
+   "start": 69.7,
+   "end": 69.8,
+   "para": 6
+  },
+  {
+   "text": "le",
+   "start": 69.84,
+   "end": 69.9,
+   "para": 6
+  },
+  {
+   "text": "Guinness :",
+   "start": 69.96,
+   "end": 70.64,
+   "para": 6
+  },
+  {
+   "text": "la",
+   "start": 70.72,
+   "end": 70.78,
+   "para": 6
+  },
+  {
+   "text": "carte",
+   "start": 70.86,
+   "end": 71.08,
+   "para": 6
+  },
+  {
+   "text": "à",
+   "start": 71.12,
+   "end": 71.18,
+   "para": 6
+  },
+  {
+   "text": "collectionner",
+   "start": 71.22,
+   "end": 71.7,
+   "para": 6
+  },
+  {
+   "text": "la",
+   "start": 71.76,
+   "end": 71.82,
+   "para": 6
+  },
+  {
+   "text": "plus",
+   "start": 71.9,
+   "end": 72.06,
+   "para": 6
+  },
+  {
+   "text": "chère",
+   "start": 72.18,
+   "end": 72.48,
+   "para": 6
+  },
+  {
+   "text": "jamais",
+   "start": 72.62,
+   "end": 72.86,
+   "para": 6
+  },
+  {
+   "text": "vendue",
+   "start": 72.9,
+   "end": 73.16,
+   "para": 6
+  },
+  {
+   "text": "aux",
+   "start": 73.18,
+   "end": 73.28,
+   "para": 6
+  },
+  {
+   "text": "enchères.",
+   "start": 73.32,
+   "end": 73.76,
+   "para": 6
+  },
+  {
+   "text": "Un",
+   "start": 74.38,
+   "end": 74.46,
+   "para": 7
+  },
+  {
+   "text": "dessin",
+   "start": 74.52,
+   "end": 74.78,
+   "para": 7
+  },
+  {
+   "text": "de",
+   "start": 74.82,
+   "end": 74.88,
+   "para": 7
+  },
+  {
+   "text": "Pikachu,",
+   "start": 74.96,
+   "end": 75.46,
+   "para": 7
+  },
+  {
+   "text": "devenu",
+   "start": 75.88,
+   "end": 76.24,
+   "para": 7
+  },
+  {
+   "text": "un",
+   "start": 76.3,
+   "end": 76.38,
+   "para": 7
+  },
+  {
+   "text": "trésor.",
+   "start": 76.42,
+   "end": 76.94,
+   "para": 7
+  },
+  {
+   "text": "Et",
+   "start": 77.53,
+   "end": 77.59,
+   "para": 7
+  },
+  {
+   "text": "toi,",
+   "start": 77.65,
+   "end": 77.83,
+   "para": 7
+  },
+  {
+   "text": "si",
+   "start": 78.11,
+   "end": 78.17,
+   "para": 7
+  },
+  {
+   "text": "tu",
+   "start": 78.23,
+   "end": 78.29,
+   "para": 7
+  },
+  {
+   "text": "l'avais",
+   "start": 78.33,
+   "end": 78.53,
+   "para": 7
+  },
+  {
+   "text": "gagnée,",
+   "start": 78.57,
+   "end": 78.85,
+   "para": 7
+  },
+  {
+   "text": "tu",
+   "start": 79.11,
+   "end": 79.19,
+   "para": 7
+  },
+  {
+   "text": "l'aurais",
+   "start": 79.21,
+   "end": 79.39,
+   "para": 7
+  },
+  {
+   "text": "gardée ?",
+   "start": 79.43,
+   "end": 79.71,
+   "para": 7
+  }
+ ]
+}

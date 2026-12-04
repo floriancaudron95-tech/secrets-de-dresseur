@@ -28,6 +28,7 @@ def parse(script_path):
     lines = [l.strip() for l in open(script_path, encoding="utf-8") if l.strip() and not l.startswith("#")]
     tts, words, pauses = "", [], []
     spk = ""  # texte prononcé sans balises (pour l'alignement forcé)
+    opener = ""
     for li, line in enumerate(lines):
         if tts:
             tts += " "
@@ -51,13 +52,16 @@ def parse(script_path):
             a, sa = len(tts), len(spk)
             tts += spoken
             spk += spoken
-            if PUNCT_ONLY.match(disp) and words:
-                sep = "\u202f" if disp[0] in ":;!?" else ""
+            if disp == "«":
+                opener = "«\u00a0"  # guillemet ouvrant : collé au mot suivant
+            elif PUNCT_ONLY.match(disp) and words:
+                sep = "\u202f" if disp[0] in ":;!?" else "\u00a0" if disp[0] == "»" else ""
                 words[-1]["text"] += sep + disp
                 words[-1]["b"], words[-1]["sb"] = len(tts), len(spk)
             else:
-                words.append({"text": disp.replace(" ", "\u00a0"), "a": a, "b": len(tts),
+                words.append({"text": opener + disp.replace(" ", "\u00a0"), "a": a, "b": len(tts),
                               "sa": sa, "sb": len(spk), "para": li})
+                opener = ""
     return tts, spk, words, pauses
 
 
@@ -102,7 +106,9 @@ def forced_alignment(audio, text):
 
 
 def norm(s):
-    s = s.lower().replace(" ", "").replace(" ", "").replace("’", "'")
+    s = s.lower().replace("\u2019", "'")
+    s = re.sub(r"(?<=\d)[\s\u00a0\u202f.,](?=\d{3}\b)", "", s)  # « 16 492 000 » = « 16492000 »
+    s = s.replace("\u00a0", " ").replace("\u202f", "")
     return re.findall(r"[\w']+", s)
 
 

@@ -1,0 +1,745 @@
+{
+ "fps": 30,
+ "totalFrames": 2497,
+ "cues": [
+  {
+   "at": 1,
+   "name": "beep",
+   "vol": 0.35
+  },
+  {
+   "at": 62,
+   "name": "appear",
+   "vol": 0.5
+  },
+  {
+   "at": 103,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 113,
+   "name": "bubble",
+   "vol": 0.3
+  },
+  {
+   "at": 160,
+   "name": "stamp",
+   "vol": 0.55
+  },
+  {
+   "at": 163,
+   "name": "error",
+   "vol": 0.3
+  },
+  {
+   "at": 250,
+   "name": "jingle",
+   "vol": 0.62,
+   "len": 3.4
+  },
+  {
+   "at": 269,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 278,
+   "name": "whoosh",
+   "vol": 0.35
+  },
+  {
+   "at": 353,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 361,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 414,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 417,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 420,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 423,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 426,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 429,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 432,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 435,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 438,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 441,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 444,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 447,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 450,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 453,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 497,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 505,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 530,
+   "name": "wipe",
+   "vol": 0.25,
+   "len": 0.5
+  },
+  {
+   "at": 540,
+   "name": "sparkle",
+   "vol": 0.45
+  },
+  {
+   "at": 590,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 604,
+   "name": "appear",
+   "vol": 0.4
+  },
+  {
+   "at": 610,
+   "name": "select",
+   "vol": 0.35
+  },
+  {
+   "at": 709,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 717,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 777,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 811,
+   "name": "stamp",
+   "vol": 0.5
+  },
+  {
+   "at": 872,
+   "name": "stamp",
+   "vol": 0.5
+  },
+  {
+   "at": 909,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 932,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 1005,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1070,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1073,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1076,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1079,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1082,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1085,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1088,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1091,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1094,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1097,
+   "name": "coin",
+   "vol": 0.45
+  },
+  {
+   "at": 1193,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1199,
+   "name": "tick",
+   "vol": 0.1,
+   "len": 0.2
+  },
+  {
+   "at": 1201,
+   "name": "tick",
+   "vol": 0.1,
+   "len": 0.2
+  },
+  {
+   "at": 1203,
+   "name": "tick",
+   "vol": 0.1,
+   "len": 0.2
+  },
+  {
+   "at": 1205,
+   "name": "tick",
+   "vol": 0.1,
+   "len": 0.2
+  },
+  {
+   "at": 1207,
+   "name": "tick",
+   "vol": 0.1,
+   "len": 0.2
+  },
+  {
+   "at": 1209,
+   "name": "tick",
+   "vol": 0.1,
+   "len": 0.2
+  },
+  {
+   "at": 1211,
+   "name": "tick",
+   "vol": 0.1,
+   "len": 0.2
+  },
+  {
+   "at": 1213,
+   "name": "tick",
+   "vol": 0.1,
+   "len": 0.2
+  },
+  {
+   "at": 1215,
+   "name": "tick",
+   "vol": 0.1,
+   "len": 0.2
+  },
+  {
+   "at": 1217,
+   "name": "tick",
+   "vol": 0.1,
+   "len": 0.2
+  },
+  {
+   "at": 1219,
+   "name": "tick",
+   "vol": 0.1,
+   "len": 0.2
+  },
+  {
+   "at": 1221,
+   "name": "tick",
+   "vol": 0.1,
+   "len": 0.2
+  },
+  {
+   "at": 1239,
+   "name": "select",
+   "vol": 0.45
+  },
+  {
+   "at": 1280,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1288,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 1294,
+   "name": "wipe",
+   "vol": 0.25,
+   "len": 0.5
+  },
+  {
+   "at": 1304,
+   "name": "sparkle",
+   "vol": 0.45
+  },
+  {
+   "at": 1427,
+   "name": "stamp",
+   "vol": 0.45
+  },
+  {
+   "at": 1481,
+   "name": "coin",
+   "vol": 0.5
+  },
+  {
+   "at": 1487,
+   "name": "coin",
+   "vol": 0.35
+  },
+  {
+   "at": 1493,
+   "name": "coin",
+   "vol": 0.3
+  },
+  {
+   "at": 1520,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1528,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 1564,
+   "name": "stamp",
+   "vol": 0.5
+  },
+  {
+   "at": 1628,
+   "name": "stamp",
+   "vol": 0.45
+  },
+  {
+   "at": 1658,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1744,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1747,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1750,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1750,
+   "name": "coin",
+   "vol": 0.18
+  },
+  {
+   "at": 1753,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1756,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1759,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1759,
+   "name": "coin",
+   "vol": 0.18
+  },
+  {
+   "at": 1762,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1765,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1768,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1768,
+   "name": "coin",
+   "vol": 0.18
+  },
+  {
+   "at": 1771,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1774,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1777,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1777,
+   "name": "coin",
+   "vol": 0.18
+  },
+  {
+   "at": 1780,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1783,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1786,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1789,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1792,
+   "name": "coin",
+   "vol": 0.45
+  },
+  {
+   "at": 1825,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1895,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1898,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1901,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1901,
+   "name": "coin",
+   "vol": 0.18
+  },
+  {
+   "at": 1904,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1907,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1910,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1910,
+   "name": "coin",
+   "vol": 0.18
+  },
+  {
+   "at": 1913,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1916,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1919,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1919,
+   "name": "coin",
+   "vol": 0.18
+  },
+  {
+   "at": 1922,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1925,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1928,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1928,
+   "name": "coin",
+   "vol": 0.18
+  },
+  {
+   "at": 1931,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1934,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1937,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1940,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1943,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1946,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1949,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1952,
+   "name": "tick",
+   "vol": 0.15,
+   "len": 0.2
+  },
+  {
+   "at": 1955,
+   "name": "coin",
+   "vol": 0.45
+  },
+  {
+   "at": 2043,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 2054,
+   "name": "pop",
+   "vol": 0.4
+  },
+  {
+   "at": 2077,
+   "name": "pop",
+   "vol": 0.4
+  },
+  {
+   "at": 2122,
+   "name": "pop",
+   "vol": 0.4
+  },
+  {
+   "at": 2220,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 2326,
+   "name": "jingle_end",
+   "vol": 0.62,
+   "len": 4.2
+  }
+ ]
+}

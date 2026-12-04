@@ -1,0 +1,17 @@
+{
+ "transcript": "Cette carte Pikachu s'est vendue plus de 16 millions de dollars. Et pourtant, au départ, impossible de l'acheter. Il fallait savoir dessiner. Japon, fin 1997. Le magazine « CoroCoro » lance un concours d'illustration pour le jeu de cartes Pokémon. Le prix ? Une carte réservée au gagnant. Son dessin est signé Atsuko Nishida, la créatrice de Pikachu, et elle cache un détail unique. En haut, au lieu de « dresseur », il est écrit « illustrateur », avec dans le coin, un petit symbole de stylo. Combien d'exemplaires ? Environ 39, remis aux gagnants de trois concours en 1998. Aucune n'a jamais été vendue en boutique. Vingt ans plus tard, les collectionneurs se l'arrachent. En 2022, un exemplaire noté 7 sur 10 part à 900 000 dollars. Mais un seul exemplaire au monde a reçu la note parfaite, 10 sur 10. En 2021, le youtubeur Logan Paul l'achète 5,3 millions de dollars. Puis, en février 2026, il la revend aux enchères : 16 492 000 dollars. Record du monde homologué par le Guinness, la carte à collectionner la plus chère jamais vendue aux enchères. Un dessin de Pikachu devenu un trésor. Et toi, si tu l'avais gagnée, tu l'aurais gardée ?",
+ "ratio": 0.9894736842105263,
+ "diffs": [
+  [
+   "replace",
+   [
+    "aux",
+    "gagnants"
+   ],
+   [
+    "au",
+    "gagnant"
+   ]
+  ]
+ ]
+}

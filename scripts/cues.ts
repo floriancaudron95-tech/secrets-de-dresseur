@@ -17,7 +17,9 @@ const TYPES = ['hook', 'place', 'pokemon', 'card', 'booster', 'counter', 'chart'
 const errors: string[] = [];
 const n = words.words.length;
 const WORD_KEYS = ['word', 'reveal', 'glitch', 'textAt', 'at', 'flip', 'slabAt', 'priceAt', 'open', 'until', 'hit', 'faint', 'card', 'sourceAt'];
+const RESERVED = ['from', 'dur'];
 spec.scenes.forEach((s, k) => {
+  RESERVED.forEach((r) => { if (r in s) errors.push(`scène ${s.id} : champ « ${r} » réservé par le moteur`); });
   if (!TYPES.includes(s.type)) errors.push(`scène ${s.id} : gabarit inconnu « ${s.type} »`);
   for (const key of WORD_KEYS) {
     const v = s[key];
@@ -29,6 +31,11 @@ spec.scenes.forEach((s, k) => {
     const next = spec.scenes[k + 1]?.word ?? n;
     if (typeof v === 'number' && (v < s.word || v >= next)) errors.push(`scène ${s.id} : ${key}=${v} hors de la scène (${s.word}…${next - 1})`);
   }
+});
+spec.scenes.forEach((s, k) => {
+  const next = spec.scenes[k + 1]?.word ?? n;
+  const nested = [...(s.focus ?? []), ...(s.stamps ?? []), ...(s.items ?? [])] as {at?: number}[];
+  nested.forEach((q) => { if (typeof q.at === 'number' && (q.at < s.word || q.at >= next)) errors.push(`scène ${s.id} : repère ${q.at} hors de la scène`); });
 });
 if (spec.scenes[spec.scenes.length - 1]?.type !== 'outro') errors.push('la dernière scène doit être « outro »');
 if (spec.scenes[0]?.word !== 0) errors.push('la première scène doit commencer au mot 0');

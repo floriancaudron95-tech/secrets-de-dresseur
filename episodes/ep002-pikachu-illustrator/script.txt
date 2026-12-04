@@ -1,0 +1,11 @@
+# Secrets de Dresseur — Dossier #002 — Pikachu Illustrator
+# Balisage : {affiché|prononcé} · [tag] = direction de jeu (non affichée)
+# <0.6> = silence ajouté (secondes) · une ligne = un paragraphe
+[curious] Cette carte Pikachu s'est vendue plus de {16|seize} millions de dollars. <0.2> Et pourtant, au départ, impossible de l'acheter... <0.15> Il fallait savoir dessiner. <0.45>
+Japon, fin {1997|mille neuf cent quatre-vingt-dix-sept}. Le magazine CoroCoro lance un concours d'illustration pour le jeu de cartes Pokémon. Le prix ? <0.2> Une carte réservée aux gagnants. <0.25>
+Son dessin est signé Atsuko {Nishida|Nichida}, la créatrice de Pikachu. [mischievously] Et elle cache un détail unique : en haut, au lieu de « Dresseur », il est écrit… <0.2> « Illustrateur ». Avec, dans le coin, un petit symbole de stylo. <0.3>
+Combien d'exemplaires ? <0.15> Environ {39|trente-neuf}, remis aux gagnants de trois concours, en {1998|mille neuf cent quatre-vingt-dix-huit}. Aucune n'a jamais été vendue en boutique. <0.3>
+Vingt ans plus tard, les collectionneurs se l'arrachent. En {2022|deux mille vingt-deux}, un exemplaire noté {7|sept} sur {10|dix} part à {900 000|neuf cent mille} dollars. <0.25>
+Mais un seul exemplaire au monde a reçu la note parfaite : {10|dix} sur {10|dix}. <0.15> En {2021|deux mille vingt-et-un}, le youtubeur Logan Paul l'achète {5,3|cinq virgule trois} millions de dollars. <0.2>
+[excited] Puis, en février {2026|deux mille vingt-six}, il la revend aux enchères : <0.3> {16 492 000|seize millions quatre cent quatre-vingt-douze mille} dollars ! <0.3> Record du monde homologué par le Guinness : la carte à collectionner la plus chère jamais vendue aux enchères. <0.3>
+Un dessin de Pikachu, <0.1> devenu un trésor. <0.15> [playfully] Et toi, si tu l'avais gagnée, tu l'aurais gardée ?

@@ -18,7 +18,7 @@ const TYPE_COL: Record<CardType, [string, string, string]> = {
 };
 export const typeColors = (t?: string) => TYPE_COL[(t as CardType) ?? 'normal'] ?? TYPE_COL.normal;
 
-export type CardOpts = {pokemon: number; name?: string; hp?: number; type?: string; holo?: boolean; f: number; rarity?: 'star' | 'circle' | 'diamond'; noTrainer?: boolean};
+export type CardOpts = {pokemon: number; name?: string; hp?: number; type?: string; holo?: boolean; f: number; rarity?: 'star' | 'circle' | 'diamond' | 'pen'; noTrainer?: boolean};
 
 /** Face d'une carte (84×116) dessinée dans un canevas hors écran (pour pouvoir la retourner / zoomer). */
 export function cardCanvas(o: CardOpts): HTMLCanvasElement {
@@ -69,7 +69,10 @@ export function cardCanvas(o: CardOpts): HTMLCanvasElement {
   // symbole de rareté
   const rx = CARD_W - 11, ry = CARD_H - 11;
   if (o.rarity === 'circle') circle(c, rx, ry, 2, C.nuit);
-  else if (o.rarity === 'diamond') { rect(c, rx - 1, ry - 2, 3, 5, C.nuit); rect(c, rx - 2, ry - 1, 5, 3, C.nuit); }
+  else if (o.rarity === 'pen') { // plume en diagonale (pointe en bas à gauche)
+    for (let k = 0; k < 5; k++) rect(c, rx - 2 + k, ry + 2 - k, 2, 1, C.nuit);
+    rect(c, rx - 3, ry + 3, 1, 1, C.nuit); rect(c, rx + 2, ry - 3, 2, 2, C.rougeFonce);
+  } else if (o.rarity === 'diamond') { rect(c, rx - 1, ry - 2, 3, 5, C.nuit); rect(c, rx - 2, ry - 1, 5, 3, C.nuit); }
   else { rect(c, rx, ry - 3, 1, 7, C.nuit); rect(c, rx - 3, ry, 7, 1, C.nuit); rect(c, rx - 1, ry - 1, 3, 3, C.nuit); }
   return cv;
 }

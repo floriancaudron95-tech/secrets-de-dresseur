@@ -35,6 +35,8 @@ const BY_TYPE: Record<string, (b: B) => void> = {
     if (s.flip !== false) { const tF = beat(s.flip, 0.18); add(tF - 6, 'wipe', 0.25, 0.5); add(tF + 4, 'sparkle', 0.45); }
     if (s.slab) add(beat(s.slabAt, 0.55), 'stamp', 0.45);
     if (s.price) { const tP = beat(s.priceAt, 0.6); add(tP, 'coin', 0.5); add(tP + 6, 'coin', 0.35); add(tP + 12, 'coin', 0.3); }
+    ((s.focus ?? []) as {at?: number}[]).forEach((q) => add(beat(q.at, 0.5) - 4, 'whoosh', 0.3));
+    ((s.stamps ?? []) as {at?: number}[]).forEach((q) => add(beat(q.at, 0.5), 'stamp', 0.5));
   },
   booster: ({s, beat, add}) => {
     const tO = beat(s.open, 0.3), tR = beat(s.reveal, 0.62);

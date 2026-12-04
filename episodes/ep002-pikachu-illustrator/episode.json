@@ -1,0 +1,335 @@
+{
+ "episode": "ep002",
+ "num": 2,
+ "slug": "ep002-pikachu-illustrator",
+ "title": "La carte Pokémon à 16 millions de dollars (Pikachu Illustrator)",
+ "stamp": "LA CARTE À 16 MILLIONS",
+ "accent": "ocean",
+ "category": "cartes",
+ "fps": 30,
+ "tail": 3.2,
+ "lead": 0.15,
+ "hookEnd": 21,
+ "hits": [
+  7,
+  70,
+  153
+ ],
+ "keywords": {
+  "pikachu": "nom",
+  "corocoro": "nom",
+  "nishida": "nom",
+  "atsuko": "nom",
+  "logan": "nom",
+  "paul": "nom",
+  "guinness": "nom",
+  "pokémon": "nom",
+  "illustrateur": "vedette",
+  "dresseur": "alerte",
+  "record": "vedette",
+  "jamais": "alerte",
+  "impossible": "alerte",
+  "parfaite": "vedette",
+  "unique": "vedette",
+  "16": "nombre",
+  "millions": "nombre",
+  "1997": "nombre",
+  "39": "nombre",
+  "1998": "nombre",
+  "2022": "nombre",
+  "7": "nombre",
+  "10": "nombre",
+  "900000": "nombre",
+  "2021": "nombre",
+  "53": "nombre",
+  "2026": "nombre",
+  "16492000": "nombre",
+  "trois": "nombre"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "word": 0,
+   "music": "hook",
+   "type": "hook",
+   "object": "card",
+   "card": {
+    "pokemon": 25,
+    "element": "electrik",
+    "name": "ILLUSTRATEUR"
+   },
+   "reveal": 7,
+   "text": "16 492 000 $",
+   "textAt": 8
+  },
+  {
+   "id": "pasavendre",
+   "word": 11,
+   "music": "secret",
+   "type": "myth",
+   "bg": "shop",
+   "claim": "Je voudrais la carte Pikachu…",
+   "verdict": "PAS À VENDRE",
+   "at": 15,
+   "pokemon": 25
+  },
+  {
+   "id": "japon",
+   "word": 22,
+   "music": "context",
+   "type": "place",
+   "bg": "city",
+   "title": "JAPON · FIN 1997",
+   "sub": "Magazine CoroCoro",
+   "pokemons": [
+    25,
+    4,
+    1,
+    7,
+    39
+   ]
+  },
+  {
+   "id": "concours",
+   "word": 25,
+   "music": "context",
+   "type": "console",
+   "screen": "text",
+   "lines": [
+    "CONCOURS",
+    "DESSINE",
+    "TA CARTE",
+    "POKEMON !"
+   ],
+   "at": 29
+  },
+  {
+   "id": "prix",
+   "word": 38,
+   "music": "build",
+   "type": "card",
+   "pokemon": 25,
+   "element": "electrik",
+   "name": "ILLUSTRATEUR",
+   "rarity": "pen",
+   "flip": 40
+  },
+  {
+   "id": "nishida",
+   "word": 45,
+   "music": "playful",
+   "type": "pokemon",
+   "pokemon": 25,
+   "label": "PIKACHU",
+   "role": "Dessiné par Atsuko Nishida",
+   "reveal": 46
+  },
+  {
+   "id": "detail",
+   "word": 55,
+   "music": "secret",
+   "type": "card",
+   "pokemon": 25,
+   "element": "electrik",
+   "name": "ILLUSTRATEUR",
+   "rarity": "pen",
+   "flip": false,
+   "focus": [
+    {
+     "at": 61,
+     "on": "top"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "DRESSEUR ?",
+     "at": 66,
+     "until": 69
+    },
+    {
+     "text": "ILLUSTRATEUR",
+     "at": 70,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "stylo",
+   "word": 71,
+   "music": "secret",
+   "type": "card",
+   "wipe": false,
+   "pokemon": 25,
+   "element": "electrik",
+   "name": "ILLUSTRATEUR",
+   "rarity": "pen",
+   "flip": false,
+   "focus": [
+    {
+     "at": 71,
+     "on": "card"
+    },
+    {
+     "at": 74,
+     "on": "corner"
+    }
+   ],
+   "source": "Source : Bulbapedia",
+   "sourceAt": 72
+  },
+  {
+   "id": "exemplaires",
+   "word": 80,
+   "music": "build",
+   "type": "counter",
+   "value": 39,
+   "label": "Exemplaires remis aux gagnants",
+   "at": 83,
+   "until": 84,
+   "pokemon": 25,
+   "source": "Sources : Bulbapedia, PSA",
+   "sourceAt": 86
+  },
+  {
+   "id": "boutique",
+   "word": 92,
+   "music": "playful",
+   "type": "grid",
+   "pokemons": [
+    1,
+    4,
+    7,
+    39,
+    25,
+    52,
+    54,
+    133,
+    143
+   ],
+   "highlight": 25,
+   "at": 95,
+   "title": "EN BOUTIQUE ? JAMAIS"
+  },
+  {
+   "id": "psa7",
+   "word": 99,
+   "music": "build",
+   "type": "card",
+   "pokemon": 25,
+   "element": "electrik",
+   "name": "ILLUSTRATEUR",
+   "rarity": "pen",
+   "flip": 101,
+   "slab": {
+    "label": "PSA",
+    "grade": "7"
+   },
+   "slabAt": 111,
+   "price": "900 000 $",
+   "priceAt": 117,
+   "source": "Goldin, février 2022",
+   "sourceAt": 108
+  },
+  {
+   "id": "psa10",
+   "word": 119,
+   "music": "hype",
+   "type": "card",
+   "pokemon": 25,
+   "element": "electrik",
+   "name": "ILLUSTRATEUR",
+   "rarity": "pen",
+   "flip": false,
+   "slab": {
+    "label": "PSA",
+    "grade": "10"
+   },
+   "slabAt": 130,
+   "stamps": [
+    {
+     "text": "UN SEUL AU MONDE",
+     "at": 123,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "achat",
+   "word": 133,
+   "music": "hype",
+   "type": "counter",
+   "value": 5.3,
+   "decimals": 1,
+   "suffix": " M$",
+   "label": "Achat de Logan Paul (2021)",
+   "at": 139,
+   "until": 141,
+   "coins": true,
+   "source": "Source : Guinness World Records",
+   "sourceAt": 137
+  },
+  {
+   "id": "enchere",
+   "word": 144,
+   "music": "hype",
+   "type": "counter",
+   "value": 16492000,
+   "suffix": " $",
+   "label": "Vente aux enchères (février 2026)",
+   "at": 148,
+   "until": 153,
+   "coins": true,
+   "source": "Goldin, 16 février 2026",
+   "sourceAt": 150,
+   "start": 5300000
+  },
+  {
+   "id": "record",
+   "word": 155,
+   "music": "triumph",
+   "type": "compare",
+   "title": "RECORD DU MONDE",
+   "items": [
+    {
+     "pokemon": 25,
+     "label": "NM 7 · 2022",
+     "value": "900 000 $",
+     "at": 155
+    },
+    {
+     "pokemon": 25,
+     "label": "10 · 2021",
+     "value": "5,3 M$",
+     "at": 158
+    },
+    {
+     "pokemon": 25,
+     "label": "10 · 2026",
+     "value": "16,5 M$",
+     "at": 162
+    }
+   ],
+   "source": "Guinness World Records, Goldin",
+   "sourceAt": 165
+  },
+  {
+   "id": "outro",
+   "word": 173,
+   "music": "outro",
+   "type": "outro",
+   "question": "Et toi, tu l'aurais gardée ?",
+   "card": 180,
+   "pokemon": 25
+  }
+ ],
+ "thumbnail": {
+  "pokemon": 25,
+  "lines": [
+   "LA CARTE",
+   "À 16 MILLIONS",
+   "DE DOLLARS"
+  ],
+  "banner": "Le secret du PIKACHU Illustrator",
+  "bannerHighlight": "PIKACHU"
+ }
+}

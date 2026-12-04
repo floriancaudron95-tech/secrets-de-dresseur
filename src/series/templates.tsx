@@ -206,7 +206,10 @@ export const Pokemon: T = ({x}) => {
 
 // ═════════════════════════════════════════════════════════════
 // card — carte redessinée qui se retourne
-// { pokemon, type?, hp?, holo?, name?, rarity?, flip?: mot | false, bg?, slab?: {label, grade}, slabAt?: mot, price?: '5 275 000 $', priceAt?: mot }
+// { pokemon, element?: 'electrik'|'feu'|…, hp?, holo?, name?, rarity?: 'star'|'circle'|'diamond'|'pen', flip?: mot | false, bg?,
+//   slab?: {label, grade}, slabAt?: mot, price?: '5 275 000 $', priceAt?: mot,
+//   focus?: [{at: mot, on: 'top'|'corner'|'art'|'card'}]  (gros plan sur un détail de la carte),
+//   stamps?: [{text, at: mot, until?: mot, ok?: bool}] }
 // ═════════════════════════════════════════════════════════════
 export const Card: T = ({x}) => {
   const {s, a, dur} = x;
@@ -214,6 +217,10 @@ export const Card: T = ({x}) => {
   const tS = s.slab ? x.beat(s.slabAt, 0.55) : 99999;
   const tP = s.price ? x.beat(s.priceAt, 0.6) : 99999;
   const opts = {pokemon: s.pokemon, type: s.element, hp: s.hp, holo: s.holo ?? true, name: s.name, rarity: s.rarity};
+  // gros plans : points de la carte (centre 90, 114 ; 84×116) et zoom associé
+  const SPOTS: Record<string, [number, number, number]> = {card: [90, 160, 1], top: [90, 80, 3], corner: [118, 177, 3.2], art: [90, 119, 2.2]}; // détail vers y ≈ 650 px
+  const focus: {t: number; spot: [number, number, number]}[] = (s.focus ?? []).map((q: {at?: number; on: string}) => ({t: x.beat(q.at, 0.5), spot: SPOTS[q.on] ?? SPOTS.card}));
+  const stamps: {text: string; at?: number; until?: number; ok?: boolean}[] = s.stamps ?? [];
   const draw = (c: Ctx, f: number) => {
     if (s.bg) { backdrop(c, s.bg, f, a, {scroll: 100}); dim(c, 0.5); }
     else { gridBg(c, 180, 320, f, C.nuit, '#1b1c3a', 0.2); stars(c, 180, 320, f, 9, 60); }
@@ -233,11 +240,20 @@ export const Card: T = ({x}) => {
   };
   const camera = (f: number) => {
     const punch = f >= tF ? 0.08 * Math.max(0, 1 - (f - tF) / 10) : 0;
-    return {zoom: 1 + 0.06 * easeInOut(lin(f, 0, dur)) + punch, cx: 90, cy: 160};
+    let [cx, cy, z] = [90, 160, 1 + 0.06 * easeInOut(lin(f, 0, dur))];
+    for (const q of focus) {
+      const k = easeInOut(lin(f, q.t - 4, q.t + 10));
+      if (k > 0) [cx, cy, z] = [mix(cx, q.spot[0], k), mix(cy, q.spot[1], k), mix(z, q.spot[2], k)];
+    }
+    return {zoom: z + punch, cx, cy};
   };
   return (
     <Wrap x={x} draw={draw} camera={camera} sourceUntil={s.price ? tP - 2 : undefined}>
       {s.price ? <BigText text={s.price} x={540} y={1162} size={fitSize(s.price, 80)} color={C.or} from={tP} /> : null}
+      {stamps.map((st, k) => (
+        <Stamp key={k} from={x.beat(st.at, 0.5)} to={typeof st.until === 'number' ? x.w(st.until) : dur - 2} text={st.text} x={540} y={k % 2 ? 1120 : 330}
+          size={fitSize(st.text, 60, 760)} color={st.ok ? C.foret : C.rouge} rot={k % 2 ? 5 : -6} />
+      ))}
     </Wrap>
   );
 };
@@ -282,14 +298,16 @@ export const Booster: T = ({x}) => {
 };
 
 // ═════════════════════════════════════════════════════════════
-// counter — chiffre clé qui défile : { value, from?, prefix?, suffix?, decimals?, at?: mot, until?: mot, label?, coins?: bool, pokemon? }
+// counter — chiffre clé qui défile : { value, start? (valeur de départ), prefix?, suffix?, decimals?, at?: mot, until?: mot, label?, coins?: bool, pokemon? }
+// (champs réservés par le moteur, à ne pas utiliser dans une scène : id, word, type, music, wipe, sfx, from, dur)
 // ═════════════════════════════════════════════════════════════
 export const Counter: T = ({x}) => {
   const {s, a, dur} = x;
   const tA = x.beat(s.at, 0.08);
   const tB = typeof s.until === 'number' ? Math.max(tA + 8, x.w(s.until)) : Math.min(dur - 12, tA + 40);
   const f = useCurrentFrame();
-  const v = (s.from ?? 0) + (s.value - (s.from ?? 0)) * easeOut(lin(f, tA, tB));
+  const v0 = s.start ?? 0;
+  const v = v0 + (s.value - v0) * easeOut(lin(f, tA, tB));
   const text = `${s.prefix ?? ''}${frNum(f >= tB ? s.value : v, s.decimals ?? 0)}${s.suffix ?? ''}`;
   const finalText = `${s.prefix ?? ''}${frNum(s.value, s.decimals ?? 0)}${s.suffix ?? ''}`;
   const draw = (c: Ctx, fr: number) => {
@@ -306,8 +324,8 @@ export const Counter: T = ({x}) => {
   const camera = (fr: number) => ({zoom: 1.05 + 0.05 * easeInOut(lin(fr, 0, dur)) + (fr >= tB ? 0.08 * Math.max(0, 1 - (fr - tB) / 8) : 0), shake: fr >= tB && fr < tB + 5 ? 1 : 0});
   return (
     <Wrap x={x} draw={draw} camera={camera}>
-      {s.label ? <div style={{position: 'absolute', left: 60, right: 60, top: s.pokemon ? 640 : 520, textAlign: 'center', fontFamily: FONT.jeu, fontWeight: 700, fontSize: 58, color: C.craie, textShadow: pixelOutline(C.nuit, 5, 4), opacity: lin(f, tA - 4, tA + 4)}}>{s.label}</div> : null}
-      {f >= tA - 2 ? <BigText text={text} x={540} y={s.pokemon ? 830 : 800} size={fitSize(finalText, 110)} color={f >= tB ? C.or : C.lagon} from={tA - 2} pop={false} /> : null}
+      {s.label ? <div style={{position: 'absolute', left: 60, right: 60, top: s.pokemon ? 640 : 520, textAlign: 'center', fontFamily: FONT.jeu, fontWeight: 700, fontSize: 58, color: C.craie, textShadow: pixelOutline(C.nuit, 5, 4), opacity: lin(f, 2, 8)}}>{s.label}</div> : null}
+      {f >= 4 ? <BigText text={text} x={540} y={s.pokemon ? 830 : 800} size={fitSize(finalText, 110)} color={f >= tB ? C.or : C.lagon} from={4} /> : null}
       <Flash at={tB} dur={6} color={C.or} peak={0.35} />
     </Wrap>
   );
