@@ -11,8 +11,12 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 
 1. **Ne rien inventer.**
    - Chaque affirmation du script doit être recoupée par au moins 2 sources fiables. Fiables : interviews officielles, Bulbapedia, Poképédia, presse spécialisée, Guinness, PSA.
-   - Un fait invérifiable est retiré du script.
-   - Si le cœur du sujet est invérifiable, le sujet est « rejeté » (raison dans `editorial/backlog.json`) et on prend le suivant.
+   - Un fait invérifiable est retiré du script, sauf s'il est présenté comme une rumeur (voir ci-dessous).
+   - Les rumeurs sont bienvenues, à condition de le dire clairement :
+     - à l'oral (« selon une rumeur », « on raconte que », « rien ne l'a jamais confirmé ») et à l'écran (gabarit `myth`, verdict RUMEUR, FAUX ou NON CONFIRMÉ) ;
+     - ce qui est sourcé (≥ 2 sources), c'est que la rumeur existe ou a circulé, et ce qu'on sait réellement à son sujet ;
+     - jamais de rumeur présentée comme un fait, ni dans le titre ni dans les textes des réseaux.
+   - Un sujet dont le cœur est une rumeur peut être traité comme tel (épisode « rumeur ») au lieu d'être rejeté. Il n'est « rejeté » (raison dans `editorial/backlog.json`) que si même l'existence de la rumeur est invérifiable.
    - Pour un chiffre qui évolue (prix, records), utiliser la donnée la plus récente et la dater dans le script.
 2. **Droits.**
    - Musique et bruitages : uniquement nos synthés (`scripts/audio.py`).
@@ -31,7 +35,7 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 | 0 | Mise à jour + dépendances | `git pull` puis `bash scripts/bootstrap.sh` |
 | 1 | Place dans les files Buffer | `list_posts` (statut programmé) sur les 3 canaux de `editorial/slots.json`. Si un canal a déjà ≥ 7 publications programmées, arrêter sans rien produire (pas de notification). |
 | 2 | Sujet | `python3 scripts/next_topic.py` (catégorie la plus en retard sur 40/30/15/10/5). S'il reste moins de 6 sujets « idée », ou aucun dans la catégorie demandée : chercher de nouvelles anecdotes vérifiables (WebSearch) et les ajouter à `editorial/backlog.json` (même format, statut « idée ») avant de continuer. |
-| 3 | Recherche | WebSearch / WebFetch : établir 5 à 10 faits, chacun avec ≥ 2 sources. Écarter les rumeurs, ou les présenter comme telles (gabarit `myth`). |
+| 3 | Recherche | WebSearch / WebFetch : établir 5 à 10 faits, chacun avec ≥ 2 sources. Les rumeurs sont gardées si elles sont présentées comme telles (voir les règles), sinon écartées. |
 | 4 | Script | `episodes/<slug>/script.txt` (voir plus bas) |
 | 5 | Voix | `python3 scripts/voice.py <slug> --takes 2 --target 82`. Scribe doit être ≥ 0,97. Sinon corriger la prononciation `{affiché\|prononcé}` et relancer une fois. |
 | 6 | Storyboard | `python3 scripts/words.py <slug>` puis écrire `episodes/<slug>/episode.json` |
