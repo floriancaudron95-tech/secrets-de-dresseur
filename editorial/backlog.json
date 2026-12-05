@@ -1,9 +1,9 @@
 {
  "_doc": "Réserve de sujets. Rien ici n'est encore vérifié : chaque fait est recherché et recoupé (≥ 2 sources fiables) au moment de la production. Sujet invérifiable → statut « rejeté » avec la raison. Statuts : idée | produit | rejeté.",
  "mix": {
-  "cartes": 0.4,
-  "jeux": 0.3,
-  "origines": 0.15,
+  "cartes": 0.5,
+  "jeux": 0.25,
+  "origines": 0.1,
   "anime": 0.1,
   "pop": 0.05
  },
@@ -168,6 +168,131 @@
    "leads": [
     "Guinness World Records 2016",
     "Niantic"
+   ]
+  },
+  {
+   "id": "logan-paul-fake-box",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Le carton « Édition 1 » acheté 3,5 M$ par Logan Paul… rempli de cartes G.I. Joe (2022).",
+   "leads": [
+    "Kotaku",
+    "Polygon",
+    "BBC"
+   ]
+  },
+  {
+   "id": "van-gogh-pikachu",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Le Pikachu au chapeau gris du musée Van Gogh : bousculades, revente et carte retirée de la boutique (2023).",
+   "leads": [
+    "Musée Van Gogh (communiqué)",
+    "The Pokémon Company",
+    "Polygon"
+   ]
+  },
+  {
+   "id": "koga-ninja-trick",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "La carte japonaise retirée à cause d'un symbole manji (Ninja Trick de Koga) : histoire et rumeurs associées.",
+   "leads": [
+    "Bulbapedia",
+    "presse spécialisée"
+   ]
+  },
+  {
+   "id": "no1-trainer",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Les trophées « No. 1 Trainer » des championnats japonais : cartes remises aux vainqueurs, quasi introuvables.",
+   "leads": [
+    "Bulbapedia",
+    "PSA",
+    "ventes aux enchères"
+   ]
+  },
+  {
+   "id": "blastoise-presale",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Le Tortank « presale » commandé par Wizards of the Coast pour convaincre Nintendo, vendu 360 000 $ (2021).",
+   "leads": [
+    "Heritage Auctions",
+    "PSA/CGC",
+    "presse spécialisée"
+   ]
+  },
+  {
+   "id": "gold-star",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Les cartes « Étoile d'or » (Gold Star) : pourquoi elles sont si rares et chères.",
+   "leads": [
+    "Bulbapedia",
+    "PSA population report"
+   ]
+  },
+  {
+   "id": "mcdonalds-25th",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Les cartes McDonald's des 25 ans (2021) : razzia, revente et ruptures de stock.",
+   "leads": [
+    "presse",
+    "McDonald's (communiqué)"
+   ]
+  },
+  {
+   "id": "shadowless",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "« Shadowless », Édition 1, Unlimited : comment reconnaître les trois tirages du Set de Base.",
+   "leads": [
+    "Bulbapedia",
+    "PSA"
+   ]
+  },
+  {
+   "id": "error-cards",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Les cartes à erreurs d'impression les plus célèbres (et ce qu'elles valent vraiment).",
+   "leads": [
+    "Bulbapedia",
+    "PSA",
+    "ventes aux enchères"
+   ]
+  },
+  {
+   "id": "psa-boom-2020",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Le boom des cartes Pokémon pendant la pandémie : PSA submerge et suspend ses services (2021).",
+   "leads": [
+    "PSA (communiqué)",
+    "presse économique"
+   ]
+  },
+  {
+   "id": "tropical-mega-battle",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Les cartes du tournoi Tropical Mega Battle (Hawaï, 1999-2001) remises aux seuls participants.",
+   "leads": [
+    "Bulbapedia",
+    "PSA"
+   ]
+  },
+  {
+   "id": "magikarp-promo",
+   "category": "cartes",
+   "status": "idée",
+   "angle": "Le Magicarpe de la « Tamamushi University » : la carte qu'il fallait gagner en passant un examen (1998).",
+   "leads": [
+    "Bulbapedia",
+    "PSA"
    ]
   }
  ]

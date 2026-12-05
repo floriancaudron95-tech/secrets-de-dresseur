@@ -123,9 +123,9 @@ Code de couleur des sous-titres : noms → or · chiffres et dates → lagon · 
 
 | Thème | Part |
 |---|---|
-| Cartes | 40 % |
-| Jeux vidéo | 30 % |
-| Origines et création | 15 % |
+| Cartes | 50 % |
+| Jeux vidéo | 25 % |
+| Origines et création | 10 % |
 | Anime | 10 % |
 | Pop culture | 5 % |
 

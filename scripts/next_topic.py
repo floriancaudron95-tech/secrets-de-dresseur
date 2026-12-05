@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Choisit le prochain sujet : la catégorie la plus en retard sur le mix cible (40/30/15/10/5), puis le premier sujet
+"""Choisit le prochain sujet : la catégorie la plus en retard sur le mix cible (50/25/10/10/5), puis le premier sujet
 « idée » de cette catégorie dans editorial/backlog.json. Affiche aussi le numéro et le slug proposés.
   python3 scripts/next_topic.py"""
 import json, os

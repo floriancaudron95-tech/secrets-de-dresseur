@@ -34,7 +34,7 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 |---|---|---|
 | 0 | Mise à jour + dépendances | `git pull` puis `bash scripts/bootstrap.sh` |
 | 1 | Place dans les files Buffer | `list_posts` (statut programmé) sur les 3 canaux de `editorial/slots.json`. Si un canal a déjà ≥ 7 publications programmées, arrêter sans rien produire (pas de notification). |
-| 2 | Sujet | `python3 scripts/next_topic.py` (catégorie la plus en retard sur 40/30/15/10/5). S'il reste moins de 6 sujets « idée », ou aucun dans la catégorie demandée : chercher de nouvelles anecdotes vérifiables (WebSearch) et les ajouter à `editorial/backlog.json` (même format, statut « idée ») avant de continuer. |
+| 2 | Sujet | `python3 scripts/next_topic.py` (catégorie la plus en retard sur 50/25/10/10/5). S'il reste moins de 6 sujets « idée », ou aucun dans la catégorie demandée : chercher de nouvelles anecdotes vérifiables (WebSearch) et les ajouter à `editorial/backlog.json` (même format, statut « idée ») avant de continuer. |
 | 3 | Recherche | WebSearch / WebFetch : établir 5 à 10 faits, chacun avec ≥ 2 sources. Les rumeurs sont gardées si elles sont présentées comme telles (voir les règles), sinon écartées. |
 | 4 | Script | `episodes/<slug>/script.txt` (voir plus bas) |
 | 5 | Voix | `python3 scripts/voice.py <slug> --takes 2 --target 82`. Scribe doit être ≥ 0,97. Sinon corriger la prononciation `{affiché\|prononcé}` et relancer une fois. |
