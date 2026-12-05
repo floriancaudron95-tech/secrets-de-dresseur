@@ -1,0 +1,127 @@
+{
+ "total": 2479,
+ "stampFrom": 162,
+ "endCard": 2335,
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "from": 0,
+   "dur": 109
+  },
+  {
+   "id": "abandon",
+   "type": "myth",
+   "from": 109,
+   "dur": 76
+  },
+  {
+   "id": "machida",
+   "type": "place",
+   "from": 185,
+   "dur": 82
+  },
+  {
+   "id": "tajiri",
+   "type": "quote",
+   "from": 267,
+   "dur": 127
+  },
+  {
+   "id": "drbug",
+   "type": "pokemon",
+   "from": 394,
+   "dur": 103
+  },
+  {
+   "id": "ville",
+   "type": "place",
+   "from": 497,
+   "dur": 151
+  },
+  {
+   "id": "arcade",
+   "type": "console",
+   "from": 648,
+   "dur": 131
+  },
+  {
+   "id": "magazine",
+   "type": "place",
+   "from": 779,
+   "dur": 133
+  },
+  {
+   "id": "cable",
+   "type": "console",
+   "from": 912,
+   "dur": 98
+  },
+  {
+   "id": "creatures",
+   "type": "compare",
+   "from": 1010,
+   "dur": 173
+  },
+  {
+   "id": "collection",
+   "type": "grid",
+   "from": 1183,
+   "dur": 172
+  },
+  {
+   "id": "nintendo",
+   "type": "place",
+   "from": 1355,
+   "dur": 103
+  },
+  {
+   "id": "capsule",
+   "type": "console",
+   "from": 1458,
+   "dur": 155
+  },
+  {
+   "id": "depot",
+   "type": "myth",
+   "from": 1613,
+   "dur": 88
+  },
+  {
+   "id": "noms",
+   "type": "compare",
+   "from": 1701,
+   "dur": 120
+  },
+  {
+   "id": "miyamoto",
+   "type": "quote",
+   "from": 1821,
+   "dur": 134
+  },
+  {
+   "id": "sixans",
+   "type": "counter",
+   "from": 1955,
+   "dur": 67
+  },
+  {
+   "id": "sortie",
+   "type": "place",
+   "from": 2022,
+   "dur": 72
+  },
+  {
+   "id": "pocket",
+   "type": "console",
+   "from": 2094,
+   "dur": 101
+  },
+  {
+   "id": "outro",
+   "type": "outro",
+   "from": 2195,
+   "dur": 284
+  }
+ ]
+}

@@ -1,0 +1,1195 @@
+{
+ "duration": 79.4,
+ "model": "eleven_v4",
+ "voice": "Florian",
+ "settings": {
+  "stability": 0.3,
+  "similarity_boost": 1.0
+ },
+ "seed": 151,
+ "pauses_added": 4.45,
+ "words": [
+  {
+   "text": "Avant",
+   "start": 0.1,
+   "end": 0.28,
+   "para": 0
+  },
+  {
+   "text": "de",
+   "start": 0.32,
+   "end": 0.4,
+   "para": 0
+  },
+  {
+   "text": "s'appeler",
+   "start": 0.46,
+   "end": 0.74,
+   "para": 0
+  },
+  {
+   "text": "Pokémon,",
+   "start": 0.78,
+   "end": 1.38,
+   "para": 0
+  },
+  {
+   "text": "ce",
+   "start": 1.72,
+   "end": 1.82,
+   "para": 0
+  },
+  {
+   "text": "jeu",
+   "start": 1.88,
+   "end": 2.02,
+   "para": 0
+  },
+  {
+   "text": "portait",
+   "start": 2.06,
+   "end": 2.34,
+   "para": 0
+  },
+  {
+   "text": "un",
+   "start": 2.4,
+   "end": 2.48,
+   "para": 0
+  },
+  {
+   "text": "autre",
+   "start": 2.56,
+   "end": 2.84,
+   "para": 0
+  },
+  {
+   "text": "nom.",
+   "start": 2.9,
+   "end": 3.14,
+   "para": 0
+  },
+  {
+   "text": "Un",
+   "start": 3.8,
+   "end": 3.86,
+   "para": 0
+  },
+  {
+   "text": "nom",
+   "start": 3.9,
+   "end": 4.0,
+   "para": 0
+  },
+  {
+   "text": "qu'il",
+   "start": 4.08,
+   "end": 4.2,
+   "para": 0
+  },
+  {
+   "text": "a",
+   "start": 4.24,
+   "end": 4.32,
+   "para": 0
+  },
+  {
+   "text": "fallu",
+   "start": 4.38,
+   "end": 4.6,
+   "para": 0
+  },
+  {
+   "text": "abandonner...",
+   "start": 4.68,
+   "end": 5.28,
+   "para": 0
+  },
+  {
+   "text": "Tout",
+   "start": 6.33,
+   "end": 6.43,
+   "para": 1
+  },
+  {
+   "text": "commence",
+   "start": 6.47,
+   "end": 6.87,
+   "para": 1
+  },
+  {
+   "text": "à",
+   "start": 6.93,
+   "end": 6.99,
+   "para": 1
+  },
+  {
+   "text": "Machida,",
+   "start": 7.05,
+   "end": 7.47,
+   "para": 1
+  },
+  {
+   "text": "en",
+   "start": 7.75,
+   "end": 7.83,
+   "para": 1
+  },
+  {
+   "text": "banlieue",
+   "start": 7.87,
+   "end": 8.11,
+   "para": 1
+  },
+  {
+   "text": "de",
+   "start": 8.13,
+   "end": 8.19,
+   "para": 1
+  },
+  {
+   "text": "Tokyo.",
+   "start": 8.23,
+   "end": 8.57,
+   "para": 1
+  },
+  {
+   "text": "Le",
+   "start": 9.05,
+   "end": 9.15,
+   "para": 1
+  },
+  {
+   "text": "petit",
+   "start": 9.19,
+   "end": 9.41,
+   "para": 1
+  },
+  {
+   "text": "Satoshi",
+   "start": 9.49,
+   "end": 9.91,
+   "para": 1
+  },
+  {
+   "text": "Tajiri",
+   "start": 9.97,
+   "end": 10.47,
+   "para": 1
+  },
+  {
+   "text": "y",
+   "start": 10.63,
+   "end": 10.67,
+   "para": 1
+  },
+  {
+   "text": "passe",
+   "start": 10.77,
+   "end": 10.93,
+   "para": 1
+  },
+  {
+   "text": "son",
+   "start": 10.99,
+   "end": 11.11,
+   "para": 1
+  },
+  {
+   "text": "enfance",
+   "start": 11.15,
+   "end": 11.53,
+   "para": 1
+  },
+  {
+   "text": "à",
+   "start": 11.59,
+   "end": 11.63,
+   "para": 1
+  },
+  {
+   "text": "attraper",
+   "start": 11.67,
+   "end": 12.03,
+   "para": 1
+  },
+  {
+   "text": "des",
+   "start": 12.07,
+   "end": 12.19,
+   "para": 1
+  },
+  {
+   "text": "insectes.",
+   "start": 12.23,
+   "end": 12.67,
+   "para": 1
+  },
+  {
+   "text": "Tellement,",
+   "start": 13.31,
+   "end": 13.69,
+   "para": 1
+  },
+  {
+   "text": "qu'on",
+   "start": 14.03,
+   "end": 14.15,
+   "para": 1
+  },
+  {
+   "text": "le",
+   "start": 14.19,
+   "end": 14.27,
+   "para": 1
+  },
+  {
+   "text": "surnomme",
+   "start": 14.31,
+   "end": 14.71,
+   "para": 1
+  },
+  {
+   "text": "« Docteur",
+   "start": 15.01,
+   "end": 15.35,
+   "para": 1
+  },
+  {
+   "text": "Insecte ».",
+   "start": 15.41,
+   "end": 15.85,
+   "para": 1
+  },
+  {
+   "text": "Mais",
+   "start": 16.73,
+   "end": 16.81,
+   "para": 2
+  },
+  {
+   "text": "la",
+   "start": 16.83,
+   "end": 16.91,
+   "para": 2
+  },
+  {
+   "text": "ville",
+   "start": 16.95,
+   "end": 17.09,
+   "para": 2
+  },
+  {
+   "text": "grandit.",
+   "start": 17.13,
+   "end": 17.529,
+   "para": 2
+  },
+  {
+   "text": "Selon",
+   "start": 18.05,
+   "end": 18.29,
+   "para": 2
+  },
+  {
+   "text": "lui,",
+   "start": 18.33,
+   "end": 18.49,
+   "para": 2
+  },
+  {
+   "text": "les",
+   "start": 18.91,
+   "end": 19.03,
+   "para": 2
+  },
+  {
+   "text": "coins",
+   "start": 19.07,
+   "end": 19.25,
+   "para": 2
+  },
+  {
+   "text": "à",
+   "start": 19.29,
+   "end": 19.33,
+   "para": 2
+  },
+  {
+   "text": "insectes",
+   "start": 19.37,
+   "end": 19.81,
+   "para": 2
+  },
+  {
+   "text": "disparaissent",
+   "start": 19.85,
+   "end": 20.37,
+   "para": 2
+  },
+  {
+   "text": "peu",
+   "start": 20.41,
+   "end": 20.49,
+   "para": 2
+  },
+  {
+   "text": "à",
+   "start": 20.55,
+   "end": 20.57,
+   "para": 2
+  },
+  {
+   "text": "peu.",
+   "start": 20.65,
+   "end": 20.81,
+   "para": 2
+  },
+  {
+   "text": "Plus",
+   "start": 21.75,
+   "end": 21.87,
+   "para": 3
+  },
+  {
+   "text": "tard,",
+   "start": 21.93,
+   "end": 22.17,
+   "para": 3
+  },
+  {
+   "text": "il",
+   "start": 22.55,
+   "end": 22.63,
+   "para": 3
+  },
+  {
+   "text": "se",
+   "start": 22.67,
+   "end": 22.75,
+   "para": 3
+  },
+  {
+   "text": "passionne",
+   "start": 22.85,
+   "end": 23.17,
+   "para": 3
+  },
+  {
+   "text": "pour",
+   "start": 23.23,
+   "end": 23.33,
+   "para": 3
+  },
+  {
+   "text": "les",
+   "start": 23.35,
+   "end": 23.43,
+   "para": 3
+  },
+  {
+   "text": "jeux",
+   "start": 23.47,
+   "end": 23.55,
+   "para": 3
+  },
+  {
+   "text": "d'arcade,",
+   "start": 23.59,
+   "end": 24.05,
+   "para": 3
+  },
+  {
+   "text": "et",
+   "start": 24.31,
+   "end": 24.37,
+   "para": 3
+  },
+  {
+   "text": "écrit",
+   "start": 24.41,
+   "end": 24.65,
+   "para": 3
+  },
+  {
+   "text": "son",
+   "start": 24.71,
+   "end": 24.85,
+   "para": 3
+  },
+  {
+   "text": "propre",
+   "start": 24.89,
+   "end": 25.19,
+   "para": 3
+  },
+  {
+   "text": "magazine :",
+   "start": 25.23,
+   "end": 26.09,
+   "para": 3
+  },
+  {
+   "text": "Game",
+   "start": 26.13,
+   "end": 26.29,
+   "para": 3
+  },
+  {
+   "text": "Freak.",
+   "start": 26.37,
+   "end": 26.69,
+   "para": 3
+  },
+  {
+   "text": "Un",
+   "start": 27.27,
+   "end": 27.33,
+   "para": 3
+  },
+  {
+   "text": "jeune",
+   "start": 27.39,
+   "end": 27.53,
+   "para": 3
+  },
+  {
+   "text": "dessinateur",
+   "start": 27.57,
+   "end": 28.05,
+   "para": 3
+  },
+  {
+   "text": "le",
+   "start": 28.09,
+   "end": 28.15,
+   "para": 3
+  },
+  {
+   "text": "rejoint :",
+   "start": 28.21,
+   "end": 28.91,
+   "para": 3
+  },
+  {
+   "text": "Ken",
+   "start": 28.95,
+   "end": 29.15,
+   "para": 3
+  },
+  {
+   "text": "Sugimori.",
+   "start": 29.27,
+   "end": 30.21,
+   "para": 3
+  },
+  {
+   "text": "Puis",
+   "start": 30.57,
+   "end": 30.81,
+   "para": 4
+  },
+  {
+   "text": "il",
+   "start": 30.87,
+   "end": 30.97,
+   "para": 4
+  },
+  {
+   "text": "découvre",
+   "start": 31.07,
+   "end": 31.51,
+   "para": 4
+  },
+  {
+   "text": "le",
+   "start": 31.55,
+   "end": 31.63,
+   "para": 4
+  },
+  {
+   "text": "câble",
+   "start": 31.75,
+   "end": 32.05,
+   "para": 4
+  },
+  {
+   "text": "qui",
+   "start": 32.11,
+   "end": 32.21,
+   "para": 4
+  },
+  {
+   "text": "relie",
+   "start": 32.29,
+   "end": 32.53,
+   "para": 4
+  },
+  {
+   "text": "deux",
+   "start": 32.67,
+   "end": 32.79,
+   "para": 4
+  },
+  {
+   "text": "Game",
+   "start": 32.83,
+   "end": 32.99,
+   "para": 4
+  },
+  {
+   "text": "Boy.",
+   "start": 33.07,
+   "end": 33.37,
+   "para": 4
+  },
+  {
+   "text": "Et",
+   "start": 33.83,
+   "end": 33.909,
+   "para": 4
+  },
+  {
+   "text": "il",
+   "start": 33.95,
+   "end": 34.009,
+   "para": 4
+  },
+  {
+   "text": "imagine…",
+   "start": 34.07,
+   "end": 34.65,
+   "para": 4
+  },
+  {
+   "text": "des",
+   "start": 35.29,
+   "end": 35.45,
+   "para": 4
+  },
+  {
+   "text": "petites",
+   "start": 35.51,
+   "end": 35.83,
+   "para": 4
+  },
+  {
+   "text": "créatures",
+   "start": 35.89,
+   "end": 36.45,
+   "para": 4
+  },
+  {
+   "text": "qui",
+   "start": 36.51,
+   "end": 36.59,
+   "para": 4
+  },
+  {
+   "text": "passent",
+   "start": 36.71,
+   "end": 36.87,
+   "para": 4
+  },
+  {
+   "text": "d'une",
+   "start": 36.91,
+   "end": 37.07,
+   "para": 4
+  },
+  {
+   "text": "console",
+   "start": 37.13,
+   "end": 37.45,
+   "para": 4
+  },
+  {
+   "text": "à",
+   "start": 37.51,
+   "end": 37.55,
+   "para": 4
+  },
+  {
+   "text": "l'autre,",
+   "start": 37.57,
+   "end": 37.89,
+   "para": 4
+  },
+  {
+   "text": "le",
+   "start": 38.05,
+   "end": 38.13,
+   "para": 4
+  },
+  {
+   "text": "long",
+   "start": 38.19,
+   "end": 38.31,
+   "para": 4
+  },
+  {
+   "text": "du",
+   "start": 38.35,
+   "end": 38.43,
+   "para": 4
+  },
+  {
+   "text": "câble.",
+   "start": 38.51,
+   "end": 38.85,
+   "para": 4
+  },
+  {
+   "text": "Attraper,",
+   "start": 39.59,
+   "end": 40.07,
+   "para": 4
+  },
+  {
+   "text": "collectionner,",
+   "start": 40.45,
+   "end": 41.07,
+   "para": 4
+  },
+  {
+   "text": "échanger :",
+   "start": 41.43,
+   "end": 42.37,
+   "para": 4
+  },
+  {
+   "text": "comme",
+   "start": 42.56,
+   "end": 42.7,
+   "para": 4
+  },
+  {
+   "text": "avec",
+   "start": 42.74,
+   "end": 42.9,
+   "para": 4
+  },
+  {
+   "text": "ses",
+   "start": 42.94,
+   "end": 43.08,
+   "para": 4
+  },
+  {
+   "text": "insectes,",
+   "start": 43.1,
+   "end": 43.5,
+   "para": 4
+  },
+  {
+   "text": "quand",
+   "start": 43.62,
+   "end": 43.74,
+   "para": 4
+  },
+  {
+   "text": "il",
+   "start": 43.78,
+   "end": 43.86,
+   "para": 4
+  },
+  {
+   "text": "était",
+   "start": 43.9,
+   "end": 44.06,
+   "para": 4
+  },
+  {
+   "text": "enfant.",
+   "start": 44.1,
+   "end": 44.4,
+   "para": 4
+  },
+  {
+   "text": "Vers",
+   "start": 45.32,
+   "end": 45.44,
+   "para": 5
+  },
+  {
+   "text": "1990,",
+   "start": 45.48,
+   "end": 46.7,
+   "para": 5
+  },
+  {
+   "text": "il",
+   "start": 46.74,
+   "end": 46.82,
+   "para": 5
+  },
+  {
+   "text": "propose",
+   "start": 46.9,
+   "end": 47.26,
+   "para": 5
+  },
+  {
+   "text": "son",
+   "start": 47.3,
+   "end": 47.42,
+   "para": 5
+  },
+  {
+   "text": "idée",
+   "start": 47.48,
+   "end": 47.66,
+   "para": 5
+  },
+  {
+   "text": "à",
+   "start": 47.7,
+   "end": 47.74,
+   "para": 5
+  },
+  {
+   "text": "Nintendo.",
+   "start": 47.78,
+   "end": 48.32,
+   "para": 5
+  },
+  {
+   "text": "Son",
+   "start": 48.78,
+   "end": 48.92,
+   "para": 5
+  },
+  {
+   "text": "nom :",
+   "start": 48.96,
+   "end": 49.52,
+   "para": 5
+  },
+  {
+   "text": "Capsule",
+   "start": 49.76,
+   "end": 50.12,
+   "para": 5
+  },
+  {
+   "text": "Monsters.",
+   "start": 50.18,
+   "end": 50.72,
+   "para": 5
+  },
+  {
+   "text": "Comme",
+   "start": 51.14,
+   "end": 51.28,
+   "para": 5
+  },
+  {
+   "text": "les",
+   "start": 51.32,
+   "end": 51.42,
+   "para": 5
+  },
+  {
+   "text": "jouets",
+   "start": 51.44,
+   "end": 51.62,
+   "para": 5
+  },
+  {
+   "text": "en",
+   "start": 51.64,
+   "end": 51.7,
+   "para": 5
+  },
+  {
+   "text": "capsule",
+   "start": 51.74,
+   "end": 52.1,
+   "para": 5
+  },
+  {
+   "text": "des",
+   "start": 52.14,
+   "end": 52.22,
+   "para": 5
+  },
+  {
+   "text": "distributeurs",
+   "start": 52.26,
+   "end": 52.76,
+   "para": 5
+  },
+  {
+   "text": "japonais.",
+   "start": 52.82,
+   "end": 53.22,
+   "para": 5
+  },
+  {
+   "text": "Problème :",
+   "start": 53.92,
+   "end": 54.7,
+   "para": 6
+  },
+  {
+   "text": "impossible",
+   "start": 54.76,
+   "end": 55.32,
+   "para": 6
+  },
+  {
+   "text": "de",
+   "start": 55.38,
+   "end": 55.44,
+   "para": 6
+  },
+  {
+   "text": "déposer",
+   "start": 55.48,
+   "end": 55.84,
+   "para": 6
+  },
+  {
+   "text": "ce",
+   "start": 55.9,
+   "end": 56.0,
+   "para": 6
+  },
+  {
+   "text": "nom.",
+   "start": 56.06,
+   "end": 56.2,
+   "para": 6
+  },
+  {
+   "text": "Le",
+   "start": 56.88,
+   "end": 56.98,
+   "para": 6
+  },
+  {
+   "text": "projet",
+   "start": 57.02,
+   "end": 57.28,
+   "para": 6
+  },
+  {
+   "text": "devient",
+   "start": 57.34,
+   "end": 57.76,
+   "para": 6
+  },
+  {
+   "text": "CapuMon...",
+   "start": 57.82,
+   "end": 58.7,
+   "para": 6
+  },
+  {
+   "text": "puis",
+   "start": 58.74,
+   "end": 58.92,
+   "para": 6
+  },
+  {
+   "text": "Pocket",
+   "start": 59.18,
+   "end": 59.46,
+   "para": 6
+  },
+  {
+   "text": "Monsters.",
+   "start": 59.52,
+   "end": 60.02,
+   "para": 6
+  },
+  {
+   "text": "Shigeru",
+   "start": 60.88,
+   "end": 61.26,
+   "para": 7
+  },
+  {
+   "text": "Miyamoto,",
+   "start": 61.32,
+   "end": 61.84,
+   "para": 7
+  },
+  {
+   "text": "le",
+   "start": 62.12,
+   "end": 62.18,
+   "para": 7
+  },
+  {
+   "text": "papa",
+   "start": 62.26,
+   "end": 62.46,
+   "para": 7
+  },
+  {
+   "text": "de",
+   "start": 62.5,
+   "end": 62.56,
+   "para": 7
+  },
+  {
+   "text": "Mario,",
+   "start": 62.6,
+   "end": 62.9,
+   "para": 7
+  },
+  {
+   "text": "conseille",
+   "start": 63.34,
+   "end": 63.66,
+   "para": 7
+  },
+  {
+   "text": "Tajiri",
+   "start": 63.72,
+   "end": 64.12,
+   "para": 7
+  },
+  {
+   "text": "pendant",
+   "start": 64.18,
+   "end": 64.38,
+   "para": 7
+  },
+  {
+   "text": "le",
+   "start": 64.4,
+   "end": 64.46,
+   "para": 7
+  },
+  {
+   "text": "développement.",
+   "start": 64.48,
+   "end": 65.0,
+   "para": 7
+  },
+  {
+   "text": "Un",
+   "start": 65.34,
+   "end": 65.42,
+   "para": 7
+  },
+  {
+   "text": "chantier",
+   "start": 65.44,
+   "end": 65.76,
+   "para": 7
+  },
+  {
+   "text": "d'environ",
+   "start": 65.8,
+   "end": 66.18,
+   "para": 7
+  },
+  {
+   "text": "six",
+   "start": 66.32,
+   "end": 66.52,
+   "para": 7
+  },
+  {
+   "text": "ans.",
+   "start": 66.54,
+   "end": 66.66,
+   "para": 7
+  },
+  {
+   "text": "Et",
+   "start": 67.28,
+   "end": 67.34,
+   "para": 8
+  },
+  {
+   "text": "le",
+   "start": 67.38,
+   "end": 67.46,
+   "para": 8
+  },
+  {
+   "text": "27",
+   "start": 67.58,
+   "end": 67.96,
+   "para": 8
+  },
+  {
+   "text": "février",
+   "start": 67.999,
+   "end": 68.4,
+   "para": 8
+  },
+  {
+   "text": "1996,",
+   "start": 68.46,
+   "end": 69.92,
+   "para": 8
+  },
+  {
+   "text": "Pocket",
+   "start": 69.96,
+   "end": 70.24,
+   "para": 8
+  },
+  {
+   "text": "Monsters",
+   "start": 70.3,
+   "end": 70.68,
+   "para": 8
+  },
+  {
+   "text": "Rouge",
+   "start": 70.8,
+   "end": 70.98,
+   "para": 8
+  },
+  {
+   "text": "et",
+   "start": 71.0,
+   "end": 71.08,
+   "para": 8
+  },
+  {
+   "text": "Vert",
+   "start": 71.12,
+   "end": 71.36,
+   "para": 8
+  },
+  {
+   "text": "sortent",
+   "start": 71.44,
+   "end": 71.74,
+   "para": 8
+  },
+  {
+   "text": "enfin",
+   "start": 71.8,
+   "end": 72.1,
+   "para": 8
+  },
+  {
+   "text": "au",
+   "start": 72.14,
+   "end": 72.2,
+   "para": 8
+  },
+  {
+   "text": "Japon !",
+   "start": 72.24,
+   "end": 72.98,
+   "para": 8
+  },
+  {
+   "text": "Des",
+   "start": 73.32,
+   "end": 73.44,
+   "para": 9
+  },
+  {
+   "text": "insectes",
+   "start": 73.5,
+   "end": 73.9,
+   "para": 9
+  },
+  {
+   "text": "de",
+   "start": 73.94,
+   "end": 74.0,
+   "para": 9
+  },
+  {
+   "text": "Machida,",
+   "start": 74.06,
+   "end": 74.52,
+   "para": 9
+  },
+  {
+   "text": "aux",
+   "start": 74.82,
+   "end": 74.98,
+   "para": 9
+  },
+  {
+   "text": "Pokémon",
+   "start": 75.02,
+   "end": 75.5,
+   "para": 9
+  },
+  {
+   "text": "du",
+   "start": 75.56,
+   "end": 75.66,
+   "para": 9
+  },
+  {
+   "text": "monde",
+   "start": 75.74,
+   "end": 75.9,
+   "para": 9
+  },
+  {
+   "text": "entier.",
+   "start": 75.94,
+   "end": 76.26,
+   "para": 9
+  },
+  {
+   "text": "Et",
+   "start": 76.85,
+   "end": 76.93,
+   "para": 9
+  },
+  {
+   "text": "toi,",
+   "start": 76.97,
+   "end": 77.13,
+   "para": 9
+  },
+  {
+   "text": "quand",
+   "start": 77.39,
+   "end": 77.49,
+   "para": 9
+  },
+  {
+   "text": "tu",
+   "start": 77.53,
+   "end": 77.59,
+   "para": 9
+  },
+  {
+   "text": "étais",
+   "start": 77.65,
+   "end": 77.81,
+   "para": 9
+  },
+  {
+   "text": "petit,",
+   "start": 77.83,
+   "end": 78.07,
+   "para": 9
+  },
+  {
+   "text": "tu",
+   "start": 78.31,
+   "end": 78.39,
+   "para": 9
+  },
+  {
+   "text": "collectionnais",
+   "start": 78.43,
+   "end": 78.87,
+   "para": 9
+  },
+  {
+   "text": "quoi ?",
+   "start": 78.91,
+   "end": 79.07,
+   "para": 9
+  }
+ ]
+}

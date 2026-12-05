@@ -1,0 +1,339 @@
+{
+ "episode": "ep003",
+ "num": 3,
+ "slug": "ep003-capsule-monsters",
+ "title": "Avant Pokémon, il y avait Capsule Monsters",
+ "stamp": "LE NOM PERDU",
+ "accent": "herbe",
+ "category": "origines",
+ "fps": 30,
+ "tail": 3.2,
+ "lead": 0.15,
+ "hookEnd": 15,
+ "hits": [
+  9,
+  127,
+  178
+ ],
+ "keywords": {
+  "pokémon": "nom",
+  "machida": "nom",
+  "tokyo": "nom",
+  "satoshi": "nom",
+  "tajiri": "nom",
+  "game": "nom",
+  "freak": "nom",
+  "ken": "nom",
+  "sugimori": "nom",
+  "boy": "nom",
+  "nintendo": "nom",
+  "shigeru": "nom",
+  "miyamoto": "nom",
+  "mario": "nom",
+  "japon": "nom",
+  "capsule": "vedette",
+  "monsters": "vedette",
+  "capumon": "vedette",
+  "pocket": "vedette",
+  "insectes": "vedette",
+  "insecte": "vedette",
+  "abandonner": "alerte",
+  "impossible": "alerte",
+  "problème": "alerte",
+  "disparaissent": "alerte",
+  "1990": "nombre",
+  "six": "nombre",
+  "27": "nombre",
+  "1996": "nombre",
+  "deux": "nombre"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "word": 0,
+   "music": "hook",
+   "type": "hook",
+   "pokemon": 10,
+   "reveal": 5,
+   "text": "CAPSULE MONSTERS",
+   "textAt": 8
+  },
+  {
+   "id": "abandon",
+   "word": 10,
+   "music": "secret",
+   "type": "myth",
+   "bg": "night",
+   "claim": "Le tout premier nom de Pokémon…",
+   "verdict": "ABANDONNÉ",
+   "at": 15,
+   "pokemon": 10
+  },
+  {
+   "id": "machida",
+   "word": 16,
+   "music": "context",
+   "type": "place",
+   "bg": "route",
+   "title": "MACHIDA",
+   "sub": "Banlieue de Tokyo",
+   "pokemons": [
+    10,
+    13,
+    46,
+    48,
+    123
+   ]
+  },
+  {
+   "id": "tajiri",
+   "word": 24,
+   "music": "context",
+   "type": "quote",
+   "name": "Satoshi Tajiri",
+   "role": "Futur créateur de Pokémon",
+   "bg": "route",
+   "at": 26
+  },
+  {
+   "id": "drbug",
+   "word": 36,
+   "music": "playful",
+   "type": "pokemon",
+   "pokemon": 10,
+   "bg": "route",
+   "label": "DOCTEUR INSECTE",
+   "role": "Le surnom du petit Satoshi",
+   "reveal": 40,
+   "source": "Source : TIME (1999)",
+   "sourceAt": 40
+  },
+  {
+   "id": "ville",
+   "word": 42,
+   "music": "slow",
+   "type": "place",
+   "bg": "city",
+   "title": "LA VILLE GRANDIT",
+   "sub": "Les coins à insectes disparaissent",
+   "at": 48
+  },
+  {
+   "id": "arcade",
+   "word": 56,
+   "music": "build",
+   "type": "console",
+   "screen": "text",
+   "lines": [
+    "JEUX",
+    "D'ARCADE",
+    "HIGH",
+    "SCORE"
+   ],
+   "at": 63
+  },
+  {
+   "id": "magazine",
+   "word": 70,
+   "music": "build",
+   "type": "place",
+   "bg": "office",
+   "title": "GAME FREAK",
+   "sub": "Le magazine · avec Ken Sugimori",
+   "at": 77
+  },
+  {
+   "id": "cable",
+   "word": 79,
+   "music": "secret",
+   "type": "console",
+   "screen": "text",
+   "lines": [
+    "2 GAME",
+    "BOY",
+    "1 CABLE"
+   ],
+   "cart": [
+    "#5cc94e",
+    "#2e8a4f"
+   ],
+   "at": 83
+  },
+  {
+   "id": "creatures",
+   "word": 89,
+   "music": "dream",
+   "type": "compare",
+   "title": "LE LONG DU CÂBLE",
+   "items": [
+    {
+     "pokemon": 10,
+     "label": "CONSOLE 1",
+     "at": 92
+    },
+    {
+     "pokemon": 13,
+     "label": "CONSOLE 2",
+     "at": 97
+    }
+   ]
+  },
+  {
+   "id": "collection",
+   "word": 105,
+   "music": "playful",
+   "type": "grid",
+   "pokemons": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    46,
+    48,
+    123
+   ],
+   "highlight": 123,
+   "at": 107,
+   "title": "ATTRAPER · ÉCHANGER"
+  },
+  {
+   "id": "nintendo",
+   "word": 116,
+   "music": "context",
+   "type": "place",
+   "bg": "office",
+   "title": "VERS 1990",
+   "sub": "Le projet est proposé à Nintendo",
+   "at": 117
+  },
+  {
+   "id": "capsule",
+   "word": 124,
+   "music": "hype",
+   "type": "console",
+   "screen": "text",
+   "lines": [
+    "CAPSULE",
+    "MONSTERS"
+   ],
+   "cart": [
+    "#ffd23f",
+    "#e83f3f"
+   ],
+   "at": 126,
+   "source": "Source : Bulbapedia",
+   "sourceAt": 128
+  },
+  {
+   "id": "depot",
+   "word": 136,
+   "music": "glitch",
+   "type": "myth",
+   "bg": "office",
+   "claim": "Déposer le nom « Capsule Monsters »",
+   "verdict": "IMPOSSIBLE",
+   "at": 137
+  },
+  {
+   "id": "noms",
+   "word": 142,
+   "music": "build",
+   "type": "compare",
+   "title": "NOUVEAU NOM",
+   "items": [
+    {
+     "label": "CAPSULE MONSTERS",
+     "at": 142
+    },
+    {
+     "label": "CAPUMON",
+     "at": 145
+    },
+    {
+     "label": "POCKET MONSTERS",
+     "at": 147
+    }
+   ],
+   "source": "Source : Bulbapedia",
+   "sourceAt": 145
+  },
+  {
+   "id": "miyamoto",
+   "word": 149,
+   "music": "context",
+   "type": "quote",
+   "name": "Shigeru Miyamoto",
+   "role": "Créateur de Mario · mentor de Tajiri",
+   "bg": "office",
+   "at": 155,
+   "source": "Source : TIME (1999)",
+   "sourceAt": 155,
+   "look": {
+    "hair": "#12122a",
+    "shirt": "#2e64cc"
+   }
+  },
+  {
+   "id": "sixans",
+   "word": 160,
+   "music": "build",
+   "type": "counter",
+   "value": 6,
+   "start": 0,
+   "suffix": " ANS",
+   "label": "De développement (environ)",
+   "at": 161,
+   "until": 164,
+   "pokemon": 10
+  },
+  {
+   "id": "sortie",
+   "word": 167,
+   "music": "triumph",
+   "type": "place",
+   "bg": "city",
+   "title": "27 FÉVRIER 1996",
+   "sub": "Japon",
+   "at": 167
+  },
+  {
+   "id": "pocket",
+   "word": 170,
+   "music": "triumph",
+   "type": "console",
+   "screen": "text",
+   "lines": [
+    "POCKET",
+    "MONSTERS",
+    "ROUGE",
+    "VERT"
+   ],
+   "cart": [
+    "#e83f3f",
+    "#5cc94e"
+   ],
+   "at": 172
+  },
+  {
+   "id": "outro",
+   "word": 179,
+   "music": "outro",
+   "type": "outro",
+   "question": "Et toi, petit, tu collectionnais quoi ?",
+   "card": 193,
+   "pokemon": 10
+  }
+ ],
+ "thumbnail": {
+  "pokemon": 10,
+  "lines": [
+   "AVANT",
+   "POKÉMON",
+   "IL Y AVAIT…"
+  ],
+  "banner": "Le secret de CAPSULE MONSTERS",
+  "bannerHighlight": "CAPSULE MONSTERS"
+ }
+}

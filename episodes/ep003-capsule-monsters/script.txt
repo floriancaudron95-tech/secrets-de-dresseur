@@ -1,0 +1,13 @@
+# Secrets de Dresseur — Dossier #003 — Capsule Monsters
+# Balisage : {affiché|prononcé} · [tag] = direction de jeu (non affichée)
+# <0.6> = silence ajouté (secondes) · une ligne = un paragraphe
+[curious] Avant de s'appeler Pokémon, ce jeu portait un autre nom. <0.2> Un nom qu'il a fallu abandonner... <0.45>
+Tout commence à Machida, en banlieue de Tokyo. Le petit Satoshi {Tajiri|Tadjiri} y passe son enfance à attraper des insectes. <0.2> Tellement, qu'on le surnomme « Docteur Insecte ». <0.3>
+Mais la ville grandit. Selon lui, les coins à insectes disparaissent peu à peu. <0.3>
+Plus tard, il se passionne pour les jeux d'arcade, et écrit son propre magazine : Game Freak. Un jeune dessinateur le rejoint : Ken {Sugimori|Sougimori}. <0.3>
+[mischievously] Puis il découvre le câble qui relie deux Game Boy. Et il imagine… <0.2> des petites créatures qui passent d'une console à l'autre, le long du câble. <0.2> Attraper, collectionner, échanger : <0.15> comme avec ses insectes, quand il était enfant. <0.3>
+Vers {1990|mille neuf cent quatre-vingt-dix}, il propose son idée à Nintendo. Son nom : <0.2> Capsule Monsters. Comme les jouets en capsule des distributeurs japonais. <0.3>
+[whispers] Problème : impossible de déposer ce nom. <0.2> Le projet devient {CapuMon|Kapoumon}... puis Pocket Monsters. <0.3>
+Shigeru Miyamoto, le papa de Mario, conseille {Tajiri|Tadjiri} pendant le développement. Un chantier d'environ six ans. <0.3>
+[excited] Et le {27|vingt-sept} février {1996|mille neuf cent quatre-vingt-seize}, Pocket Monsters Rouge et Vert sortent enfin au Japon ! <0.3>
+Des insectes de Machida, <0.1> aux Pokémon du monde entier. <0.15> [playfully] Et toi, quand tu étais petit, tu collectionnais quoi ?
