@@ -195,11 +195,6 @@
    "vol": 0.3
   },
   {
-   "at": 777,
-   "name": "whoosh",
-   "vol": 0.3
-  },
-  {
    "at": 811,
    "name": "stamp",
    "vol": 0.5
@@ -210,12 +205,7 @@
    "vol": 0.5
   },
   {
-   "at": 909,
-   "name": "whoosh",
-   "vol": 0.3
-  },
-  {
-   "at": 932,
+   "at": 910,
    "name": "whoosh",
    "vol": 0.3
   },

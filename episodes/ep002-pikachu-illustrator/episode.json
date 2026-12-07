@@ -56,7 +56,8 @@
    "card": {
     "pokemon": 25,
     "element": "electrik",
-    "name": "ILLUSTRATEUR"
+    "name": "ILLUSTRATEUR",
+    "tcg": "illustrator"
    },
    "reveal": 7,
    "text": "16 492 000 $",
@@ -112,7 +113,8 @@
    "element": "electrik",
    "name": "ILLUSTRATEUR",
    "rarity": "pen",
-   "flip": 40
+   "flip": 40,
+   "tcg": "illustrator"
   },
   {
    "id": "nishida",
@@ -134,12 +136,6 @@
    "name": "ILLUSTRATEUR",
    "rarity": "pen",
    "flip": false,
-   "focus": [
-    {
-     "at": 61,
-     "on": "top"
-    }
-   ],
    "stamps": [
     {
      "text": "DRESSEUR ?",
@@ -151,7 +147,8 @@
      "at": 70,
      "ok": true
     }
-   ]
+   ],
+   "tcg": "illustrator"
   },
   {
    "id": "stylo",
@@ -164,18 +161,9 @@
    "name": "ILLUSTRATEUR",
    "rarity": "pen",
    "flip": false,
-   "focus": [
-    {
-     "at": 71,
-     "on": "card"
-    },
-    {
-     "at": 74,
-     "on": "corner"
-    }
-   ],
    "source": "Source : Bulbapedia",
-   "sourceAt": 72
+   "sourceAt": 72,
+   "tcg": "illustrator"
   },
   {
    "id": "exemplaires",
@@ -228,7 +216,8 @@
    "price": "900 000 $",
    "priceAt": 117,
    "source": "Goldin, février 2022",
-   "sourceAt": 108
+   "sourceAt": 108,
+   "tcg": "illustrator"
   },
   {
    "id": "psa10",
@@ -251,7 +240,8 @@
      "at": 123,
      "ok": true
     }
-   ]
+   ],
+   "tcg": "illustrator"
   },
   {
    "id": "achat",
