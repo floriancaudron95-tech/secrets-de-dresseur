@@ -9,7 +9,7 @@ SLUG="$1"; EP="${SLUG%%-*}"; DIR="episodes/$SLUG"; OUT="out/$SLUG"
 mkdir -p "$OUT"
 for f in episode.json words.json publish.json; do [ -f "$DIR/$f" ] || { echo "manque $DIR/$f"; exit 1; }; done
 [ -f "public/$EP/voice.wav" ] || python3 scripts/voice.py "$SLUG" --reuse   # voix reconstruite depuis voice_raw.mp3
-echo "── 1/6 sprites"; python3 scripts/sprites.py --episode "$SLUG"
+echo "── 1/6 sprites et cartes"; python3 scripts/sprites.py --episode "$SLUG"; python3 scripts/fetch_cards.py "$SLUG"
 echo "── 2/6 storyboard + bruitages"; npx tsx scripts/cues.ts "$SLUG"
 echo "── 3/6 musique"; python3 scripts/audio.py music "$SLUG"
 echo "── 4/6 mixage des bruitages"; python3 scripts/audio.py sfxmix "$SLUG"

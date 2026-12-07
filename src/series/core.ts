@@ -62,11 +62,20 @@ export function collectPokemon(o: unknown, out = new Set<number>()): Set<number>
   }
   return out;
 }
+/** Image réelle d'une carte (scripts/fetch_cards.py), d'après son identifiant pokemontcg.io (ex. « base1-4 »). */
+export const cardPath = (tcg: string) => `cards/${tcg}.png`;
+/** Tous les identifiants de cartes réelles cités par l'épisode (clé « tcg », à toute profondeur). */
+export function collectTcg(o: unknown, out = new Set<string>()): Set<string> {
+  if (Array.isArray(o)) o.forEach((v) => collectTcg(v, out));
+  else if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) { if (k === 'tcg' && typeof v === 'string') out.add(v); else collectTcg(v, out); }
+  return out;
+}
 export function episodeImages(spec: EpisodeSpec): string[] {
   const ids = [...collectPokemon({scenes: spec.scenes, thumbnail: spec.thumbnail})];
+  const cards = [...collectTcg(spec.scenes)].map(cardPath);
   const backs = new Set<number>();
   spec.scenes.forEach((s) => { if (s.type === 'battle' && typeof s.ally === 'number') backs.add(s.ally); });
-  return [...ids.flatMap((id) => [frontPath(id), iconPath(id)]), ...[...backs].map(backPath)];
+  return [...ids.flatMap((id) => [frontPath(id), iconPath(id)]), ...[...backs].map(backPath), ...cards];
 }
 
 /** Nombre au format français : 78 000, 5,3 M. */

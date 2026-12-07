@@ -10,6 +10,6 @@ Série vidéo verticale d'anecdotes Pokémon (Remotion, pixel art GBC/GBA, voix 
 
 Règles :
 - ne jamais inventer un fait ;
-- aucune musique ni aucun visuel officiel hors sprites de Pokémon ;
+- aucune musique officielle ; visuels officiels limités aux sprites de Pokémon et aux images réelles des cartes dont parle l'épisode ;
 - ne jamais toucher `.claude/settings.json` ;
 - ne jamais écrire de clé d'API.

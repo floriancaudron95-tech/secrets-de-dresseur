@@ -47,7 +47,7 @@ Code de couleur des sous-titres : noms → or · chiffres et dates → lagon · 
 - Scène virtuelle de **180 × 320** pixels, agrandie **×6** au plus proche voisin, sans aucun flou → 1080 × 1920.
 - Caméra (cadrage, zoom, tremblement) gérée par le moteur. Elle ne sort jamais du décor : zoom minimal et bords prolongés.
 - Léger voile LCD (6 %) sur toute la vidéo.
-- Sprites des Pokémon : sprites officiels. Décors, personnages, interfaces et objets : pixel art original.
+- Sprites des Pokémon : sprites officiels. Cartes citées : image réelle de la carte (pokemontcg.io). Décors, personnages, interfaces et objets : pixel art original.
 
 ## 5. Zones de sécurité (TikTok, Reels, Shorts, Facebook)
 
@@ -129,7 +129,7 @@ Code de couleur des sous-titres : noms → or · chiffres et dates → lagon · 
 | Anime | 10 % |
 | Pop culture | 5 % |
 
-L'identité pixel art est conservée même pour les sujets « cartes » : une carte est redessinée en pixel art dans un décor de jeu, jamais montrée en scan brut.
+Sujets « cartes » : quand l'épisode parle d'une carte précise, on montre la vraie carte (image officielle en haute définition), posée dans un décor pixel art. La carte redessinée en pixel art ne sert plus que pour une carte générique ou introuvable.
 
 Règles éditoriales :
 - Chaque fait est sourcé avant l'écriture.

@@ -3,15 +3,16 @@
 //  et s'ancre sur les mots de la voix off (indices de words.json). Champs : voir TEMPLATES.md.
 // ─────────────────────────────────────────────────────────────
 import React from 'react';
-import {AbsoluteFill, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Img, staticFile, useCurrentFrame} from 'remotion';
 import {C, FONT, PX} from '../brand/theme';
 import {BALL, cartridge, EMOTE, handheld, MIC, person, pixText, pixTextC, rays, sparkle, stars, gridBg, textWidth, Look} from '../engine/art';
 import {PixelStage} from '../engine/PixelStage';
 import {backOut, bounce, circle, clamp, Ctx, dither, easeIn, easeInOut, easeOut, ellipse, hash, lin, mix, rbox, rect, sprite, variant, vgrad} from '../engine/pixel';
 import {Banner, BigText, DialogBox, Flash, NamePlate, pixelOutline, SeriesLogo, SourceTag, Stamp} from '../ui/kit';
 import {backdrop, tv} from './backdrops';
-import {back, front, frNum, icon, nameFr, SceneCtx} from './core';
-import {booster, CARD_H, cardBackCanvas, cardCanvas, coin, drawCard, lineChart, slab} from './props';
+import {back, cardPath, front, frNum, icon, nameFr, SceneCtx} from './core';
+import {img} from '../engine/assets';
+import {booster, CARD_H, CARD_W, cardBackCanvas, cardCanvas, coin, drawCard, lineChart, slab} from './props';
 
 export type T = React.FC<{x: SceneCtx}>;
 
@@ -76,6 +77,39 @@ const cardBack = (accent: string) => {
   return cv;
 };
 
+
+// ── Carte réelle (image officielle, champ « tcg ») ───────────
+type Cam = {cx?: number; cy?: number; zoom?: number};
+/** Carte réelle en haute définition, posée au-dessus de la scène pixel à l'endroit exact de la carte dessinée.
+ *  Reprend le calcul de caméra de PixelStage (sans le tremblement) pour rester calée. */
+const RealCard: React.FC<{tcg: string; at: (f: number) => {cx: number; cy: number; flip: number}; camera?: (f: number) => Cam}> = ({tcg, at, camera}) => {
+  const f = useCurrentFrame();
+  const p = at(f);
+  if (p.flip < 0.5) return null;
+  const cam = {cx: 90, cy: 160, zoom: 1, ...(camera ? camera(f) : {})};
+  const sc = PX * Math.max(cam.zoom ?? 1, 1);
+  const hw = 540 / sc, hh = 960 / sc;
+  const cx = Math.min(Math.max(cam.cx ?? 90, hw), 180 - hw), cy = Math.min(Math.max(cam.cy ?? 160, hh), 320 - hh);
+  const X = 540 + Math.round(-cx * sc) + p.cx * sc, Y = 960 + Math.round(-cy * sc) + p.cy * sc;
+  const w = CARD_W * sc, h = CARD_H * sc;
+  const sx = Math.abs(Math.cos(p.flip * Math.PI));
+  return (
+    <Img src={staticFile(cardPath(tcg))} style={{position: 'absolute', left: X - w / 2, top: Y - h / 2, width: w, height: h, borderRadius: 0.045 * w,
+      transform: `scaleX(${sx})`, boxShadow: '0 18px 0 rgba(0,0,0,0.35)', imageRendering: 'auto'}} />
+  );
+};
+/** Face « réelle » réduite pour la version pixel (retournement, ombre, boîtier). */
+const realFaceCache = new Map<string, HTMLCanvasElement>();
+function realFace(tcg: string) {
+  let cv = realFaceCache.get(tcg);
+  if (!cv) {
+    cv = document.createElement('canvas'); cv.width = CARD_W; cv.height = CARD_H;
+    const c = cv.getContext('2d')!; c.imageSmoothingEnabled = true; c.drawImage(img(cardPath(tcg)), 0, 0, CARD_W, CARD_H);
+    realFaceCache.set(tcg, cv);
+  }
+  return cv;
+}
+
 /** Mention de source optionnelle commune à tous les gabarits : champ « source » (+ « sourceAt »). */
 const Source: React.FC<{x: SceneCtx; until?: number}> = ({x, until}) => (x.s.source ? <SourceTag from={x.beat(x.s.sourceAt, 0.25)} to={Math.min(x.dur - 2, until ?? 1e9)} text={x.s.source} y={x.s.sourceY ?? 1150} /> : null);
 
@@ -89,7 +123,7 @@ const Wrap: React.FC<{x: SceneCtx; draw: (c: Ctx, f: number) => void; camera?: (
 
 // ═════════════════════════════════════════════════════════════
 // hook — accroche : objet mystère (Pokémon, carte ou console), révélation sur un mot
-// { pokemon? | card?: {pokemon,type,hp,holo}, object?: 'pokemon'|'card'|'console', reveal?: mot, glitch?: mot, text?, textAt?: mot }
+// { pokemon? | card?: {pokemon,type,hp,holo, tcg?}, object?: 'pokemon'|'card'|'console', reveal?: mot, glitch?: mot, text?, textAt?: mot }
 // ═════════════════════════════════════════════════════════════
 export const Hook: T = ({x}) => {
   const {s, a, dur} = x;
@@ -98,6 +132,7 @@ export const Hook: T = ({x}) => {
   const mode: string = s.object ?? (s.card ? 'card' : s.pokemon ? 'pokemon' : 'console');
   const id: number = s.pokemon ?? s.card?.pokemon ?? 151;
   const zoomOut = Math.min(70, Math.round(dur * 0.5));
+  const hookCard = (f: number) => ({cx: 90, cy: 112 + Math.round(Math.sin(f / 9) * 2), flip: easeInOut(lin(f, tR - 8, tR + 6))});
   const draw = (c: Ctx, f: number) => {
     gridBg(c, 180, 320, f, C.nuit, '#1b1c3a', 0.2);
     stars(c, 180, 320, f, 4, 70);
@@ -110,9 +145,9 @@ export const Hook: T = ({x}) => {
     const glitch = f >= tG && f < tG + 7;
     const jx = glitch || f < 10 ? Math.round((hash(f) - 0.5) * 6) : 0;
     if (mode === 'card') {
-      const face = cardFace({type: s.card?.element ?? 'psy', holo: true, hp: s.card?.hp, name: s.card?.name, pokemon: id}, f);
-      const flip = easeInOut(lin(f, tR - 8, tR + 6));
-      drawCard(c, face, cardBack(a.main), 90 + jx, 112 + Math.round(Math.sin(f / 9) * 2), flip, 1);
+      const face = s.card?.tcg ? realFace(s.card.tcg) : cardFace({type: s.card?.element ?? 'psy', holo: true, hp: s.card?.hp, name: s.card?.name, pokemon: id}, f);
+      const p = hookCard(f);
+      drawCard(c, face, cardBack(a.main), p.cx + jx, p.cy, p.flip, 1);
     } else if (mode === 'console') {
       handheld(c, 60, 62 + Math.round((1 - easeOut(lin(f, 0, 6))) * 6), (cc, sx, sy, sw, sh) => {
         rect(cc, sx, sy, sw, sh, glitch && f % 2 ? C.gb0 : C.gb3);
@@ -139,6 +174,7 @@ export const Hook: T = ({x}) => {
   };
   return (
     <Wrap x={x} draw={draw} camera={camera}>
+      {mode === 'card' && s.card?.tcg ? <RealCard tcg={s.card.tcg} at={hookCard} camera={camera} /> : null}
       <Flash at={tR} dur={9} color={a.glow} peak={0.65} />
       {s.text ? <BigText text={s.text} x={540} y={1172} size={fitSize(s.text, 76)} color={C.or} from={x.beat(s.textAt, 0.7)} /> : null}
     </Wrap>
@@ -205,8 +241,8 @@ export const Pokemon: T = ({x}) => {
 };
 
 // ═════════════════════════════════════════════════════════════
-// card — carte redessinée qui se retourne
-// { pokemon, element?: 'electrik'|'feu'|…, hp?, holo?, name?, rarity?: 'star'|'circle'|'diamond'|'pen', flip?: mot | false, bg?,
+// card — carte qui se retourne : vraie carte si « tcg » (id pokemontcg.io, ex. 'base1-4', image via scripts/fetch_cards.py), sinon redessinée
+// { tcg?, pokemon, element?: 'electrik'|'feu'|…, hp?, holo?, name?, rarity?: 'star'|'circle'|'diamond'|'pen', flip?: mot | false, bg?,
 //   slab?: {label, grade}, slabAt?: mot, price?: '5 275 000 $', priceAt?: mot,
 //   focus?: [{at: mot, on: 'top'|'corner'|'art'|'card'}]  (gros plan sur un détail de la carte),
 //   stamps?: [{text, at: mot, until?: mot, ok?: bool}] }
@@ -221,16 +257,16 @@ export const Card: T = ({x}) => {
   const SPOTS: Record<string, [number, number, number]> = {card: [90, 160, 1], top: [90, 80, 3], corner: [118, 177, 3.2], art: [90, 119, 2.2]}; // détail vers y ≈ 650 px
   const focus: {t: number; spot: [number, number, number]}[] = (s.focus ?? []).map((q: {at?: number; on: string}) => ({t: x.beat(q.at, 0.5), spot: SPOTS[q.on] ?? SPOTS.card}));
   const stamps: {text: string; at?: number; until?: number; ok?: boolean}[] = s.stamps ?? [];
+  const cardAt = (f: number) => ({cx: 90, cy: 114 + Math.round((1 - backOut(lin(f, 0, 12))) * 200) + Math.round(Math.sin(f / 14) * 2),
+    flip: s.flip === false ? 1 : easeInOut(lin(f, tF - 8, tF + 8))});
   const draw = (c: Ctx, f: number) => {
     if (s.bg) { backdrop(c, s.bg, f, a, {scroll: 100}); dim(c, 0.5); }
     else { gridBg(c, 180, 320, f, C.nuit, '#1b1c3a', 0.2); stars(c, 180, 320, f, 9, 60); }
     const k = easeOut(lin(f, tF, tF + 14));
     rays(c, 90, 112, 260, f, a.main, 14, 0.12 + 0.2 * k);
     halo(c, 90, 112, 64, a.main, a.glow, 0.25 + 0.3 * k);
-    const enter = backOut(lin(f, 0, 12));
-    const cy = 114 + Math.round((1 - enter) * 200) + Math.round(Math.sin(f / 14) * 2);
-    const flip = s.flip === false ? 1 : easeInOut(lin(f, tF - 8, tF + 8));
-    drawCard(c, cardFace(opts, f), cardBack(a.main), 90, cy, flip, 1);
+    const {cy, flip} = cardAt(f);
+    drawCard(c, s.tcg ? realFace(s.tcg) : cardFace(opts, f), cardBack(a.main), 90, cy, flip, 1);
     if (f >= tS) slab(c, 90, cy, s.slab.label, s.slab.grade, easeOut(lin(f, tS, tS + 8)));
     if (f >= tF + 8 && opts.holo) for (let q = 0; q < 4; q++) { const t = (f + q * 13) % 50; if (t < 10) sparkle(c, 54 + hash(q * 3 + Math.floor((f + q * 13) / 50)) * 72, cy - 50 + hash(q * 7) * 100, t < 5 ? 1 : 2, C.blanc); }
     if (f >= tP) for (let q = 0; q < 14; q++) {
@@ -249,6 +285,7 @@ export const Card: T = ({x}) => {
   };
   return (
     <Wrap x={x} draw={draw} camera={camera} sourceUntil={s.price ? tP - 2 : undefined}>
+      {s.tcg ? <RealCard tcg={s.tcg} at={cardAt} camera={camera} /> : null}
       {s.price ? <BigText text={s.price} x={540} y={1162} size={fitSize(s.price, 80)} color={C.or} from={tP} /> : null}
       {stamps.map((st, k) => (
         <Stamp key={k} from={x.beat(st.at, 0.5)} to={typeof st.until === 'number' ? x.w(st.until) : dur - 2} text={st.text} x={540} y={k % 2 ? 1120 : 330}

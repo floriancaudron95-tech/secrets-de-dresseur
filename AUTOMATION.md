@@ -20,7 +20,7 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
    - Pour un chiffre qui évolue (prix, records), utiliser la donnée la plus récente et la dater dans le script.
 2. **Droits.**
    - Musique et bruitages : uniquement nos synthés (`scripts/audio.py`).
-   - Images : sprites officiels via PokéAPI, et seulement pour les Pokémon. Tout le reste est du pixel art original.
+   - Images : sprites officiels via PokéAPI pour les Pokémon, et image réelle de chaque carte dont parle l'épisode (pokemontcg.io, champ `tcg`). Tout le reste est du pixel art original.
    - Aucun logo officiel.
 3. **Voix :** ElevenLabs « Florian », modèle eleven_v4.
    - La clé est injectée par le proxy du cloud. Ne jamais l'écrire nulle part.
@@ -40,7 +40,7 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 | 5 | Voix | `python3 scripts/voice.py <slug> --takes 2 --target 82`. Scribe doit être ≥ 0,97. Sinon corriger la prononciation `{affiché\|prononcé}` et relancer une fois. |
 | 6 | Storyboard | `python3 scripts/words.py <slug>` puis écrire `episodes/<slug>/episode.json` |
 | 7 | Métadonnées | `episodes/<slug>/publish.json` |
-| 8 | Fabrication | `bash scripts/build.sh <slug>`, qui enchaîne : sprites → contrôles du storyboard → musique → bruitages → rendu → mastering → planche → QA |
+| 8 | Fabrication | `bash scripts/build.sh <slug>`, qui enchaîne : sprites et cartes réelles → contrôles du storyboard → musique → bruitages → rendu → mastering → planche → QA |
 | 9 | Contrôle visuel | Regarder `out/<slug>/review/sheet.png` et `out/<slug>/miniature.png`. Rien ne doit passer sous les sous-titres (y 1230 à 1410) ni dans les marges réseaux. Corriger `episode.json` et relancer l'étape 8 si besoin. |
 | 10 | Hébergement | `python3 scripts/media.py push <slug> --keep <vidéos encore programmées>`. Pour `--keep` : les fichiers `epXXX-*.mp4` des publications encore en attente dans Buffer. |
 | 11 | Créneaux | Écrire les dates programmées dans un fichier (format en tête de `scripts/next_slots.py`), puis lancer `python3 scripts/next_slots.py <fichier>`. Il renvoie le prochain jour libre (`editorial/slots.json`) et l'heure de chaque réseau ce jour-là. Ne jamais choisir une date à la main. |
@@ -108,6 +108,7 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 - Les repères (`reveal`, `at`, `flip`…) sont des index de mots situés **dans** la scène.
 - Le style musical est l'un de : hook, context, secret, build, playful, slow, glitch, hype, triumph, dream, outro.
 - Champs réservés par le moteur, à ne jamais mettre dans une scène : `from`, `dur`. Pour un compteur, la valeur de départ s'appelle `start`.
+- Carte réelle : dès qu'une scène `card` (ou un `hook` avec `card`) montre une carte précise, ajouter `"tcg": "<id>"`, l'identifiant pokemontcg.io de la bonne version (ex. `base1-4` = Dracaufeu du Set de Base). Le chercher avec `curl -s 'https://api.pokemontcg.io/v2/cards?q=name:charizard'` et vérifier le set et le numéro. `scripts/fetch_cards.py` (lancé par `build.sh`) télécharge l'image. Éviter `focus` sur une carte réelle (elle passerait sous les sous-titres).
 - Carte : `focus` permet un gros plan sur un détail (nom, coin, illustration) et `stamps` affiche des tampons. Ces deux champs sont documentés dans `templates.tsx`.
 - Un champ `source` (+ `sourceAt`) affiche la source à l'écran pour les chiffres clés.
 - Vérification : `npx tsx scripts/cues.ts <slug>` contrôle tout cela et refuse un storyboard incohérent.
