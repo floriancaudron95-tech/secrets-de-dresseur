@@ -125,7 +125,6 @@ export const SeriesThumbnail: React.FC<{spec: EpisodeSpec | null}> = ({spec}) =>
         <PixelStage draw={draw} />
         <div style={{position: 'absolute', left: 0, right: 0, top: 262, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 28}}>
           <SeriesLogo scale={0.82} />
-          <div style={{fontFamily: FONT.titre, fontSize: 40, color: C.nuit, background: C.or, padding: '16px 18px 12px', boxShadow: `${PX}px ${PX}px 0 ${C.nuit}`, transform: 'rotate(-4deg)'}}>#{String(spec.num).padStart(3, '0')}</div>
         </div>
         {lines.map((l, k) => {
           const el = (

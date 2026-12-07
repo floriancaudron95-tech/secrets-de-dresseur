@@ -8,10 +8,10 @@
 | Élément | Règle |
 |---|---|
 | Nom | **SECRETS DE DRESSEUR** (logo sur deux lignes : « SECRETS DE » en or, « DRESSEUR » en craie) |
-| Numérotation | « Dossier » : `#001`, `#002`… (tampon d'épisode incliné, juste après l'accroche) |
+| Numérotation | Aucune, ni à l'écran ni dans les textes publiés : chaque épisode est indépendant et republiable à tout moment. Après l'accroche, tampon « DOSSIER SECRET » + titre de l'épisode. (Les numéros `epXXX` ne servent qu'en interne, pour les dossiers et l'historique.) |
 | Titre d'épisode | 2 à 4 mots en capitales, dans le tampon (ex. « LE POKÉMON CACHÉ ») |
-| Accent d'épisode | 1 couleur dominante par dossier (#001 = rose Mew) |
-| Fin d'épisode | Carte de fin : logo, question, « Dis-le en commentaire ! », annonce du dossier suivant |
+| Accent d'épisode | 1 couleur dominante par épisode (ex. rose pour Mew) |
+| Fin d'épisode | Carte de fin : logo, question, « Dis-le en commentaire ! », « Abonne-toi pour d'autres secrets » (jamais d'annonce d'un épisode précis) |
 
 ## 2. Palette « Dresseur »
 
@@ -93,7 +93,7 @@ Code de couleur des sous-titres : noms → or · chiffres et dates → lagon · 
 ## 8. Signature sonore
 
 - **Jingle de série** : motif chiptune original A-D-E-F… A-G-D (ré mineur).
-  - version courte sous le tampon `#00X` ;
+  - version courte sous le tampon « DOSSIER SECRET » ;
   - version longue sur la carte de fin.
   - la musique s'efface sous chacun des deux jingles.
 - Musique : chiptune original, en sections qui suivent la narration (mystère, enquête, révélation, euphorie, rêve). Elle est atténuée automatiquement sous la voix : −14 dB, et la zone 0,9–3,5 kHz est creusée.
@@ -113,7 +113,7 @@ Code de couleur des sous-titres : noms → or · chiffres et dates → lagon · 
 
 | Temps | Partie | Rôle |
 |---|---|---|
-| 0–4 s | Accroche | une phrase-choc et une image intrigante, puis le tampon `#00X` |
+| 0–4 s | Accroche | une phrase-choc et une image intrigante, puis le tampon « DOSSIER SECRET » |
 | 4–20 s | Contexte | lieu et date (bandeau), objet du mystère |
 | 20–50 s | Développement | l'enquête, preuves à l'écran |
 | 50–75 s | Révélation | le chiffre ou le fait clé, avec la source affichée si possible |

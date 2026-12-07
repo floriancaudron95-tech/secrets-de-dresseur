@@ -706,7 +706,7 @@ export const Outro: T = ({x}) => {
         <div style={{position: 'absolute', left: 0, right: 0, top: 1210, display: 'flex', justifyContent: 'center', opacity: lin(k, 14, 20)}}>
           <div style={{fontFamily: FONT.jeu, fontWeight: 700, fontSize: 44, color: C.nuit, background: C.or, padding: '14px 28px', border: `${PX}px solid ${C.nuit}`, boxShadow: `${PX}px ${PX}px 0 ${C.nuit}`}}>Dis-le en commentaire !</div>
         </div>
-        <div style={{position: 'absolute', left: 0, right: 0, top: 1360, textAlign: 'center', opacity: lin(k, 22, 28), fontFamily: FONT.titre, fontSize: 28, color: C.lagon}}>DOSSIER #{String(ep.num + 1).padStart(3, '0')} · BIENTÔT</div>
+        <div style={{position: 'absolute', left: 0, right: 0, top: 1360, textAlign: 'center', opacity: lin(k, 22, 28), fontFamily: FONT.titre, fontSize: 28, color: C.lagon}}>ABONNE-TOI POUR D'AUTRES SECRETS</div>
       </>
     );
   };

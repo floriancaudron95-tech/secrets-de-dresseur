@@ -112,7 +112,7 @@ export const SeriesLogo: React.FC<{scale?: number; style?: React.CSSProperties}>
   </div>
 );
 
-/** Signature d'épisode (après l'accroche) : bandeau « DOSSIER #001 ». */
+/** Signature d'épisode (après l'accroche) : logo, bandeau « DOSSIER SECRET » et titre. Pas de numéro : chaque épisode est indépendant et republiable. */
 export const EpisodeStamp: React.FC<{from: number; dur: number; num: string; title: string; accent: string}> = ({from, dur, num, title, accent}) => {
   const f = useCurrentFrame() - from;
   if (f < 0 || f > dur) return null;
@@ -124,7 +124,7 @@ export const EpisodeStamp: React.FC<{from: number; dur: number; num: string; tit
       <div style={{position: 'absolute', inset: 0, background: C.nuit, borderTop: `${PX * 2}px solid ${accent}`, borderBottom: `${PX * 2}px solid ${accent}`}} />
       <div style={{position: 'absolute', left: 0, right: 0, top: 60, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
         <SeriesLogo scale={0.95} />
-        <div style={{fontFamily: FONT.titre, fontSize: 40, color: C.nuit, background: accent, display: 'inline-block', padding: '14px 22px 10px', marginTop: 34}}>DOSSIER {num}</div>
+        <div style={{fontFamily: FONT.titre, fontSize: 40, color: C.nuit, background: accent, display: 'inline-block', padding: '14px 22px 10px', marginTop: 34}}>DOSSIER SECRET</div>
         <div style={{fontFamily: FONT.jeu, fontWeight: 700, fontSize: 60, color: C.craie, marginTop: 26}}>
           {title}{blink ? <span style={{color: accent}}> ▮</span> : <span style={{opacity: 0}}> ▮</span>}
         </div>
