@@ -2,9 +2,9 @@
 
 Ce runbook décrit une production complète : un épisode, de la recherche à la programmation sur YouTube, TikTok et Facebook.
 
-- **Cadence :** 2 épisodes par semaine, publiés le mardi et le vendredi.
+- **Cadence :** 2 épisodes par semaine sur chaque réseau, chacun à ses meilleurs jours (`editorial/slots.json`) : YouTube vendredi et samedi, TikTok samedi et lundi, Facebook mercredi et jeudi.
 - **Avance maximale :** une semaine. On ne produit pas un épisode dont le jour de diffusion serait à plus de 7 jours.
-- **Règle de diffusion :** un jour = un seul épisode, sur les 3 réseaux le même jour (chacun à son heure). Jamais deux épisodes différents le même jour.
+- **Règle de diffusion :** sur un réseau, au plus un épisode par jour. Un même épisode peut sortir des jours différents selon le réseau, mais l'ordre des épisodes est le même partout.
 - **Déclenchement :** une tâche planifiée, dans le cloud, sans intervention.
 - **En fin de run :** une notification résume le résultat, succès ou échec.
 
@@ -34,7 +34,7 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 | # | Étape | Commande / outil |
 |---|---|---|
 | 0 | Mise à jour + dépendances | `git pull` puis `bash scripts/bootstrap.sh` |
-| 1 | Place dans les files Buffer | `list_posts` (statut programmé) sur les 3 canaux de `editorial/slots.json`. Si un canal a déjà ≥ 7 publications programmées, arrêter sans rien produire (pas de notification). Puis lancer tout de suite l'étape 11 (`next_slots.py`) : si elle renvoie `"too_far": true` (prochain jour libre à plus de 7 jours), arrêter aussi sans rien produire ni notifier. |
+| 1 | Place dans les files Buffer | `list_posts` (statut programmé) sur les 3 canaux de `editorial/slots.json`. Si un canal a déjà ≥ 7 publications programmées, arrêter sans rien produire (pas de notification). Puis lancer tout de suite l'étape 11 (`next_slots.py`) : si elle renvoie `"too_far": true` (un des créneaux à plus de 7 jours), arrêter aussi sans rien produire ni notifier. |
 | 2 | Sujet | `python3 scripts/next_topic.py` (catégorie la plus en retard sur 50/25/10/10/5). S'il reste moins de 6 sujets « idée », ou aucun dans la catégorie demandée : chercher de nouvelles anecdotes vérifiables (WebSearch) et les ajouter à `editorial/backlog.json` (même format, statut « idée ») avant de continuer. |
 | 3 | Recherche | WebSearch / WebFetch : établir 5 à 10 faits, chacun avec ≥ 2 sources. Les rumeurs sont gardées si elles sont présentées comme telles (voir les règles), sinon écartées. |
 | 4 | Script | `episodes/<slug>/script.txt` (voir plus bas) |
@@ -44,7 +44,7 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 | 8 | Fabrication | `bash scripts/build.sh <slug>`, qui enchaîne : sprites et cartes réelles → contrôles du storyboard → musique → bruitages → rendu → mastering → planche → QA |
 | 9 | Contrôle visuel | Regarder `out/<slug>/review/sheet.png` et `out/<slug>/miniature.png`. Rien ne doit passer sous les sous-titres (y 1230 à 1410) ni dans les marges réseaux. Corriger `episode.json` et relancer l'étape 8 si besoin. |
 | 10 | Hébergement | `python3 scripts/media.py push <slug> --keep <vidéos encore programmées>`. Pour `--keep` : les fichiers `epXXX-*.mp4` des publications encore en attente dans Buffer. |
-| 11 | Créneaux | Écrire les dates programmées dans un fichier (format en tête de `scripts/next_slots.py`), puis lancer `python3 scripts/next_slots.py <fichier>`. Il renvoie le prochain jour libre (`editorial/slots.json`) et l'heure de chaque réseau ce jour-là. Ne jamais choisir une date à la main. |
+| 11 | Créneaux | Écrire les dates programmées dans un fichier (format en tête de `scripts/next_slots.py`), puis lancer `python3 scripts/next_slots.py <fichier>`. Il renvoie, pour chaque réseau, son prochain créneau libre (`editorial/slots.json`), date et heure. Ne jamais choisir une date à la main. |
 | 12 | Programmation | `python3 scripts/buffer_payloads.py <slug> --youtube … --tiktok … --facebook …`, puis `create_post` × 3 avec exactement ces paramètres |
 | 13 | Archivage | Voir la liste ci-dessous. |
 | 14 | Notification | Titre, catégorie, dates de diffusion par réseau, durée, QA. En cas d'échec : l'étape et l'erreur. |
