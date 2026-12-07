@@ -1,0 +1,388 @@
+{
+ "episode": "ep004",
+ "num": 4,
+ "slug": "ep004-charizard-1st-edition",
+ "title": "Le tampon à un million de dollars (Dracaufeu Édition 1)",
+ "stamp": "LE TAMPON MAGIQUE",
+ "accent": "braise",
+ "category": "cartes",
+ "fps": 30,
+ "tail": 3.2,
+ "lead": 0.15,
+ "hookEnd": 18,
+ "hits": [
+  9,
+  62,
+  149
+ ],
+ "keywords": {
+  "dracaufeu": "vedette",
+  "pokémon": "nom",
+  "wizards": "nom",
+  "coast": "nom",
+  "psa": "nom",
+  "edition": "vedette",
+  "édition": "vedette",
+  "shadowless": "vedette",
+  "unlimited": "nom",
+  "tampon": "vedette",
+  "million": "nombre",
+  "9": "nombre",
+  "1999": "nombre",
+  "102": "nombre",
+  "quatre": "nombre",
+  "1": "nombre",
+  "dix": "nombre",
+  "2025": "nombre",
+  "cinq": "nombre",
+  "mille": "nombre",
+  "124": "nombre",
+  "parfaite": "vedette",
+  "2026": "nombre",
+  "954800": "nombre",
+  "138": "nombre",
+  "confirmé": "alerte",
+  "rare": "vedette"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "word": 0,
+   "music": "hook",
+   "type": "hook",
+   "object": "card",
+   "card": {
+    "pokemon": 6,
+    "element": "feu",
+    "name": "DRACAUFEU",
+    "holo": true
+   },
+   "reveal": 2,
+   "text": "≈ 1 000 000 $",
+   "textAt": 7
+  },
+  {
+   "id": "tampon",
+   "word": 10,
+   "music": "secret",
+   "type": "card",
+   "pokemon": 6,
+   "element": "feu",
+   "name": "DRACAUFEU",
+   "holo": true,
+   "flip": false,
+   "stamps": [
+    {
+     "text": "UN TAMPON ?",
+     "at": 17,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "word": 19,
+   "music": "context",
+   "type": "place",
+   "bg": "shop",
+   "title": "9 JANVIER 1999",
+   "sub": "Le Set de Base sort en anglais",
+   "at": 19
+  },
+  {
+   "id": "booster",
+   "word": 22,
+   "music": "build",
+   "type": "booster",
+   "color": "#ff8a3d",
+   "open": 26,
+   "reveal": 32,
+   "rare": 6,
+   "source": "Source : Bulbapedia",
+   "sourceAt": 30
+  },
+  {
+   "id": "cent2",
+   "word": 38,
+   "music": "build",
+   "type": "counter",
+   "value": 102,
+   "suffix": " CARTES",
+   "label": "Set de Base (anglais)",
+   "at": 38,
+   "until": 39,
+   "pokemon": 6
+  },
+  {
+   "id": "n4",
+   "word": 43,
+   "music": "hype",
+   "type": "card",
+   "pokemon": 6,
+   "element": "feu",
+   "name": "DRACAUFEU",
+   "holo": true,
+   "flip": 43,
+   "stamps": [
+    {
+     "text": "N° 4/102",
+     "at": 44,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "premieres",
+   "word": 47,
+   "music": "secret",
+   "type": "card",
+   "pokemon": 6,
+   "element": "feu",
+   "name": "DRACAUFEU",
+   "holo": true,
+   "flip": false,
+   "stamps": [
+    {
+     "text": "1er TIRAGE",
+     "at": 49,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "ed1",
+   "word": 58,
+   "music": "secret",
+   "type": "card",
+   "wipe": false,
+   "pokemon": 6,
+   "element": "feu",
+   "name": "DRACAUFEU",
+   "holo": true,
+   "flip": false,
+   "stamps": [
+    {
+     "text": "ÉDITION 1",
+     "at": 61,
+     "ok": true
+    }
+   ],
+   "source": "Source : Bulbapedia",
+   "sourceAt": 60
+  },
+  {
+   "id": "shadowless",
+   "word": 63,
+   "music": "playful",
+   "type": "card",
+   "pokemon": 6,
+   "element": "feu",
+   "name": "DRACAUFEU",
+   "holo": true,
+   "flip": false,
+   "stamps": [
+    {
+     "text": "SANS OMBRE",
+     "at": 69,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "unlimited",
+   "word": 77,
+   "music": "playful",
+   "type": "card",
+   "pokemon": 6,
+   "element": "feu",
+   "name": "DRACAUFEU",
+   "holo": true,
+   "flip": false,
+   "stamps": [
+    {
+     "text": "UNLIMITED",
+     "at": 80
+    },
+    {
+     "text": "EN MASSE",
+     "at": 83
+    }
+   ]
+  },
+  {
+   "id": "presque",
+   "word": 86,
+   "music": "build",
+   "type": "card",
+   "pokemon": 6,
+   "element": "feu",
+   "name": "DRACAUFEU",
+   "holo": true,
+   "flip": false,
+   "stamps": [
+    {
+     "text": "ÉDITION 1",
+     "at": 91,
+     "ok": true
+    },
+    {
+     "text": "+ SANS OMBRE",
+     "at": 96,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "rarete",
+   "word": 98,
+   "music": "build",
+   "type": "compare",
+   "title": "DU PLUS RARE…",
+   "items": [
+    {
+     "pokemon": 6,
+     "label": "ÉDITION 1",
+     "at": 100
+    },
+    {
+     "pokemon": 6,
+     "label": "SHADOWLESS",
+     "at": 104
+    },
+    {
+     "pokemon": 6,
+     "label": "UNLIMITED",
+     "at": 107
+    }
+   ]
+  },
+  {
+   "id": "etat",
+   "word": 110,
+   "music": "context",
+   "type": "card",
+   "pokemon": 6,
+   "element": "feu",
+   "name": "DRACAUFEU",
+   "holo": true,
+   "flip": false,
+   "slab": {
+    "label": "PSA",
+    "grade": "?"
+   },
+   "slabAt": 114
+  },
+  {
+   "id": "note",
+   "word": 117,
+   "music": "context",
+   "type": "counter",
+   "value": 10,
+   "start": 1,
+   "suffix": " / 10",
+   "label": "Note maximale de PSA",
+   "at": 119,
+   "until": 123,
+   "pokemon": 6
+  },
+  {
+   "id": "notes",
+   "word": 124,
+   "music": "build",
+   "type": "counter",
+   "value": 5000,
+   "prefix": "≈ ",
+   "label": "Dracaufeu Édition 1 notés par PSA",
+   "at": 127,
+   "until": 129,
+   "pokemon": 6,
+   "source": "PSA, fin 2025",
+   "sourceAt": 125
+  },
+  {
+   "id": "dix",
+   "word": 134,
+   "music": "secret",
+   "type": "counter",
+   "value": 124,
+   "label": "Notés 10 / 10",
+   "at": 135,
+   "until": 136,
+   "pokemon": 6,
+   "source": "Source : PSA (via Heritage)",
+   "sourceAt": 137
+  },
+  {
+   "id": "slab10",
+   "word": 141,
+   "music": "hype",
+   "type": "card",
+   "pokemon": 6,
+   "element": "feu",
+   "name": "DRACAUFEU",
+   "holo": true,
+   "flip": false,
+   "slab": {
+    "label": "PSA",
+    "grade": "10"
+   },
+   "slabAt": 142
+  },
+  {
+   "id": "vente",
+   "word": 147,
+   "music": "hype",
+   "type": "counter",
+   "value": 954800,
+   "suffix": " $",
+   "label": "Aux enchères (février 2026)",
+   "at": 149,
+   "until": 150,
+   "coins": true,
+   "source": "Goldin, février 2026",
+   "sourceAt": 150
+  },
+  {
+   "id": "octobre",
+   "word": 153,
+   "music": "triumph",
+   "type": "counter",
+   "value": 1380000,
+   "start": 954800,
+   "suffix": " $",
+   "label": "Enchère d'octobre 2026",
+   "at": 161,
+   "until": 163,
+   "coins": true
+  },
+  {
+   "id": "paiement",
+   "word": 164,
+   "music": "slow",
+   "type": "myth",
+   "claim": "L'enchère à 1,38 M$ a été payée",
+   "verdict": "NON CONFIRMÉ",
+   "at": 170,
+   "pokemon": 6
+  },
+  {
+   "id": "outro",
+   "word": 174,
+   "music": "outro",
+   "type": "outro",
+   "question": "Et toi, tu as vérifié tes vieilles cartes ?",
+   "card": 180,
+   "pokemon": 6
+  }
+ ],
+ "thumbnail": {
+  "pokemon": 6,
+  "lines": [
+   "UN TAMPON",
+   "À 1 MILLION",
+   "DE DOLLARS"
+  ],
+  "banner": "Le secret du DRACAUFEU Édition 1",
+  "bannerHighlight": "DRACAUFEU"
+ }
+}

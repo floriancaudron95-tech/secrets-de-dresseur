@@ -1,0 +1,12 @@
+# Secrets de Dresseur — Dossier #004 — Dracaufeu Édition 1
+# Balisage : {affiché|prononcé} · [tag] = direction de jeu (non affichée)
+# <0.6> = silence ajouté (secondes) · une ligne = un paragraphe
+[curious] Cette carte Dracaufeu s'est vendue près d'un million de dollars. <0.2> Et tout se joue sur un minuscule tampon noir... <0.45>
+{9|Neuf} janvier {1999|mille neuf cent quatre-vingt-dix-neuf}. Wizards of the Coast lance en anglais le Set de Base du jeu de cartes Pokémon : {102|cent deux} cartes. La plus convoitée ? <0.2> Dracaufeu, numéro quatre, holographique. <0.3>
+Les toutes premières cartes imprimées portent un petit tampon, à gauche, juste sous l'illustration : <0.2> « Edition 1 ». <0.3>
+[mischievously] Ensuite viennent les cartes dites {shadowless|chadoleusse} : <0.15> sans ombre, à droite du cadre de l'image. Puis les tirages {Unlimited|Eunlimited}, avec l'ombre, réimprimés en masse. <0.2> D'ailleurs, presque toutes les cartes Édition 1 sont, elles aussi, sans ombre. <0.3>
+En général, plus le tirage est ancien, plus la carte est rare. <0.3>
+Mais pour un collectionneur, l'état compte aussi. L'organisme PSA note les cartes sur dix. <0.2> Fin {2025|deux mille vingt-cinq}, sur environ cinq mille Dracaufeu Édition 1 notés, seulement {124|cent vingt-quatre} ont reçu la note parfaite. <0.3>
+[excited] Résultat : en février {2026|deux mille vingt-six}, l'un d'eux part à {954 800|neuf cent cinquante-quatre mille huit cents} dollars aux enchères ! <0.3>
+[whispers] Et en octobre, une enchère est même montée à {1,38|un virgule trente-huit} million... mais selon la plateforme, le paiement n'était pas encore confirmé. <0.3>
+Un simple tampon, <0.1> qui change tout. <0.15> [playfully] Et toi, tu as déjà vérifié tes vieilles cartes ?

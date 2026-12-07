@@ -1,0 +1,43 @@
+{
+ "transcript": "Cette carte Dracaufeu s'est vendue près d'un million de dollars. Et tout se joue sur un minuscule tampon noir. 9 janvier 1999. Wizards of the Coast lance en anglais le set de base du jeu de cartes Pokémon, 102 cartes. La plus convoitée ? Dracaufeu, numéro 4, holographique. Les toutes premières cartes imprimées portent un petit tampon à gauche, juste sous l'illustration : édition 1. Ensuite viennent les cartes dites « shadowless », sans ombre, à droite du cadre de l'image. Puis les tirages « unlimited », avec l'ombre, réimprimés en masse. D'ailleurs, presque toutes les cartes édition 1 sont elles aussi sans ombre. En général, plus le tirage est ancien, plus la carte est rare. Mais pour un collectionneur, l'état compte aussi. L'organisme PSA note les cartes sur 10. Fin 2025, sur environ 5 000 Dracaufeu édition 1 notés, seulement 124 ont reçu la note parfaite. Résultat : en février 2026, l'un d'eux part à 954 800 dollars aux enchères. Et en octobre, une enchère est même montée à 1,38 million. Mais selon la plateforme, le paiement n'était pas encore confirmé. Un simple tampon qui change tout. Et toi, tu as déjà vérifié tes vieilles cartes ?",
+ "ratio": 0.9762532981530343,
+ "diffs": [
+  [
+   "replace",
+   [
+    "quatre"
+   ],
+   [
+    "4"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "edition"
+   ],
+   [
+    "édition"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "dix"
+   ],
+   [
+    "10"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "cinq",
+    "mille"
+   ],
+   [
+    "5000"
+   ]
+  ]
+ ]
+}

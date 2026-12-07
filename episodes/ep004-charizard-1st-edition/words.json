@@ -1,0 +1,1147 @@
+{
+ "duration": 79.99,
+ "model": "eleven_v4",
+ "voice": "Florian",
+ "settings": {
+  "stability": 0.3,
+  "similarity_boost": 1.0
+ },
+ "seed": 151,
+ "pauses_added": 3.9499999999999993,
+ "words": [
+  {
+   "text": "Cette",
+   "start": 0.12,
+   "end": 0.3,
+   "para": 0
+  },
+  {
+   "text": "carte",
+   "start": 0.38,
+   "end": 0.64,
+   "para": 0
+  },
+  {
+   "text": "Dracaufeu",
+   "start": 0.7,
+   "end": 1.2,
+   "para": 0
+  },
+  {
+   "text": "s'est",
+   "start": 1.28,
+   "end": 1.38,
+   "para": 0
+  },
+  {
+   "text": "vendue",
+   "start": 1.42,
+   "end": 1.66,
+   "para": 0
+  },
+  {
+   "text": "près",
+   "start": 1.74,
+   "end": 1.9,
+   "para": 0
+  },
+  {
+   "text": "d'un",
+   "start": 2.04,
+   "end": 2.2,
+   "para": 0
+  },
+  {
+   "text": "million",
+   "start": 2.26,
+   "end": 2.58,
+   "para": 0
+  },
+  {
+   "text": "de",
+   "start": 2.6,
+   "end": 2.66,
+   "para": 0
+  },
+  {
+   "text": "dollars.",
+   "start": 2.7,
+   "end": 3.12,
+   "para": 0
+  },
+  {
+   "text": "Et",
+   "start": 3.82,
+   "end": 4.02,
+   "para": 0
+  },
+  {
+   "text": "tout",
+   "start": 4.08,
+   "end": 4.219,
+   "para": 0
+  },
+  {
+   "text": "se",
+   "start": 4.28,
+   "end": 4.4,
+   "para": 0
+  },
+  {
+   "text": "joue",
+   "start": 4.46,
+   "end": 4.62,
+   "para": 0
+  },
+  {
+   "text": "sur",
+   "start": 4.7,
+   "end": 4.84,
+   "para": 0
+  },
+  {
+   "text": "un",
+   "start": 4.88,
+   "end": 4.96,
+   "para": 0
+  },
+  {
+   "text": "minuscule",
+   "start": 5.1,
+   "end": 5.72,
+   "para": 0
+  },
+  {
+   "text": "tampon",
+   "start": 5.8,
+   "end": 6.1,
+   "para": 0
+  },
+  {
+   "text": "noir...",
+   "start": 6.16,
+   "end": 6.64,
+   "para": 0
+  },
+  {
+   "text": "9",
+   "start": 7.73,
+   "end": 7.87,
+   "para": 1
+  },
+  {
+   "text": "janvier",
+   "start": 7.95,
+   "end": 8.33,
+   "para": 1
+  },
+  {
+   "text": "1999.",
+   "start": 8.51,
+   "end": 9.79,
+   "para": 1
+  },
+  {
+   "text": "Wizards",
+   "start": 10.41,
+   "end": 10.71,
+   "para": 1
+  },
+  {
+   "text": "of",
+   "start": 10.75,
+   "end": 10.83,
+   "para": 1
+  },
+  {
+   "text": "the",
+   "start": 10.87,
+   "end": 10.93,
+   "para": 1
+  },
+  {
+   "text": "Coast",
+   "start": 10.99,
+   "end": 11.35,
+   "para": 1
+  },
+  {
+   "text": "lance",
+   "start": 11.55,
+   "end": 11.75,
+   "para": 1
+  },
+  {
+   "text": "en",
+   "start": 11.79,
+   "end": 11.87,
+   "para": 1
+  },
+  {
+   "text": "anglais",
+   "start": 11.91,
+   "end": 12.31,
+   "para": 1
+  },
+  {
+   "text": "le",
+   "start": 12.39,
+   "end": 12.45,
+   "para": 1
+  },
+  {
+   "text": "Set",
+   "start": 12.57,
+   "end": 12.75,
+   "para": 1
+  },
+  {
+   "text": "de",
+   "start": 12.81,
+   "end": 12.89,
+   "para": 1
+  },
+  {
+   "text": "Base",
+   "start": 12.95,
+   "end": 13.21,
+   "para": 1
+  },
+  {
+   "text": "du",
+   "start": 13.25,
+   "end": 13.33,
+   "para": 1
+  },
+  {
+   "text": "jeu",
+   "start": 13.37,
+   "end": 13.47,
+   "para": 1
+  },
+  {
+   "text": "de",
+   "start": 13.51,
+   "end": 13.55,
+   "para": 1
+  },
+  {
+   "text": "cartes",
+   "start": 13.59,
+   "end": 13.83,
+   "para": 1
+  },
+  {
+   "text": "Pokémon :",
+   "start": 13.87,
+   "end": 14.81,
+   "para": 1
+  },
+  {
+   "text": "102",
+   "start": 14.89,
+   "end": 15.19,
+   "para": 1
+  },
+  {
+   "text": "cartes.",
+   "start": 15.23,
+   "end": 15.55,
+   "para": 1
+  },
+  {
+   "text": "La",
+   "start": 16.05,
+   "end": 16.11,
+   "para": 1
+  },
+  {
+   "text": "plus",
+   "start": 16.15,
+   "end": 16.25,
+   "para": 1
+  },
+  {
+   "text": "convoitée ?",
+   "start": 16.29,
+   "end": 17.23,
+   "para": 1
+  },
+  {
+   "text": "Dracaufeu,",
+   "start": 17.49,
+   "end": 18.03,
+   "para": 1
+  },
+  {
+   "text": "numéro",
+   "start": 18.39,
+   "end": 18.67,
+   "para": 1
+  },
+  {
+   "text": "quatre,",
+   "start": 18.75,
+   "end": 19.05,
+   "para": 1
+  },
+  {
+   "text": "holographique.",
+   "start": 19.33,
+   "end": 20.01,
+   "para": 1
+  },
+  {
+   "text": "Les",
+   "start": 20.99,
+   "end": 21.13,
+   "para": 2
+  },
+  {
+   "text": "toutes",
+   "start": 21.17,
+   "end": 21.33,
+   "para": 2
+  },
+  {
+   "text": "premières",
+   "start": 21.37,
+   "end": 21.69,
+   "para": 2
+  },
+  {
+   "text": "cartes",
+   "start": 21.73,
+   "end": 21.93,
+   "para": 2
+  },
+  {
+   "text": "imprimées",
+   "start": 21.97,
+   "end": 22.49,
+   "para": 2
+  },
+  {
+   "text": "portent",
+   "start": 22.53,
+   "end": 22.73,
+   "para": 2
+  },
+  {
+   "text": "un",
+   "start": 22.77,
+   "end": 22.89,
+   "para": 2
+  },
+  {
+   "text": "petit",
+   "start": 22.93,
+   "end": 23.15,
+   "para": 2
+  },
+  {
+   "text": "tampon,",
+   "start": 23.21,
+   "end": 23.55,
+   "para": 2
+  },
+  {
+   "text": "à",
+   "start": 23.83,
+   "end": 23.87,
+   "para": 2
+  },
+  {
+   "text": "gauche,",
+   "start": 23.95,
+   "end": 24.23,
+   "para": 2
+  },
+  {
+   "text": "juste",
+   "start": 24.53,
+   "end": 24.83,
+   "para": 2
+  },
+  {
+   "text": "sous",
+   "start": 24.89,
+   "end": 24.99,
+   "para": 2
+  },
+  {
+   "text": "l'illustration :",
+   "start": 25.01,
+   "end": 26.11,
+   "para": 2
+  },
+  {
+   "text": "« Edition",
+   "start": 26.37,
+   "end": 26.85,
+   "para": 2
+  },
+  {
+   "text": "1 ».",
+   "start": 27.11,
+   "end": 27.17,
+   "para": 2
+  },
+  {
+   "text": "Ensuite",
+   "start": 28.09,
+   "end": 28.53,
+   "para": 3
+  },
+  {
+   "text": "viennent",
+   "start": 28.63,
+   "end": 28.81,
+   "para": 3
+  },
+  {
+   "text": "les",
+   "start": 28.85,
+   "end": 28.97,
+   "para": 3
+  },
+  {
+   "text": "cartes",
+   "start": 29.03,
+   "end": 29.35,
+   "para": 3
+  },
+  {
+   "text": "dites",
+   "start": 29.41,
+   "end": 29.75,
+   "para": 3
+  },
+  {
+   "text": "shadowless :",
+   "start": 29.83,
+   "end": 30.83,
+   "para": 3
+  },
+  {
+   "text": "sans",
+   "start": 31.04,
+   "end": 31.26,
+   "para": 3
+  },
+  {
+   "text": "ombre,",
+   "start": 31.3,
+   "end": 31.54,
+   "para": 3
+  },
+  {
+   "text": "à",
+   "start": 31.78,
+   "end": 31.82,
+   "para": 3
+  },
+  {
+   "text": "droite",
+   "start": 31.9,
+   "end": 32.18,
+   "para": 3
+  },
+  {
+   "text": "du",
+   "start": 32.22,
+   "end": 32.3,
+   "para": 3
+  },
+  {
+   "text": "cadre",
+   "start": 32.36,
+   "end": 32.6,
+   "para": 3
+  },
+  {
+   "text": "de",
+   "start": 32.64,
+   "end": 32.7,
+   "para": 3
+  },
+  {
+   "text": "l'image.",
+   "start": 32.74,
+   "end": 33.14,
+   "para": 3
+  },
+  {
+   "text": "Puis",
+   "start": 33.64,
+   "end": 33.82,
+   "para": 3
+  },
+  {
+   "text": "les",
+   "start": 33.86,
+   "end": 33.959,
+   "para": 3
+  },
+  {
+   "text": "tirages",
+   "start": 34.0,
+   "end": 34.44,
+   "para": 3
+  },
+  {
+   "text": "Unlimited,",
+   "start": 34.48,
+   "end": 35.36,
+   "para": 3
+  },
+  {
+   "text": "avec",
+   "start": 35.42,
+   "end": 35.64,
+   "para": 3
+  },
+  {
+   "text": "l'ombre,",
+   "start": 35.68,
+   "end": 35.96,
+   "para": 3
+  },
+  {
+   "text": "réimprimés",
+   "start": 36.28,
+   "end": 36.76,
+   "para": 3
+  },
+  {
+   "text": "en",
+   "start": 36.78,
+   "end": 36.86,
+   "para": 3
+  },
+  {
+   "text": "masse.",
+   "start": 36.9,
+   "end": 37.22,
+   "para": 3
+  },
+  {
+   "text": "D'ailleurs,",
+   "start": 37.94,
+   "end": 38.26,
+   "para": 3
+  },
+  {
+   "text": "presque",
+   "start": 38.48,
+   "end": 38.78,
+   "para": 3
+  },
+  {
+   "text": "toutes",
+   "start": 38.96,
+   "end": 39.14,
+   "para": 3
+  },
+  {
+   "text": "les",
+   "start": 39.16,
+   "end": 39.26,
+   "para": 3
+  },
+  {
+   "text": "cartes",
+   "start": 39.3,
+   "end": 39.5,
+   "para": 3
+  },
+  {
+   "text": "Édition",
+   "start": 39.54,
+   "end": 39.9,
+   "para": 3
+  },
+  {
+   "text": "1",
+   "start": 40.04,
+   "end": 40.14,
+   "para": 3
+  },
+  {
+   "text": "sont,",
+   "start": 40.26,
+   "end": 40.38,
+   "para": 3
+  },
+  {
+   "text": "elles",
+   "start": 40.5,
+   "end": 40.62,
+   "para": 3
+  },
+  {
+   "text": "aussi,",
+   "start": 40.64,
+   "end": 40.94,
+   "para": 3
+  },
+  {
+   "text": "sans",
+   "start": 41.12,
+   "end": 41.3,
+   "para": 3
+  },
+  {
+   "text": "ombre.",
+   "start": 41.34,
+   "end": 41.6,
+   "para": 3
+  },
+  {
+   "text": "En",
+   "start": 42.54,
+   "end": 42.6,
+   "para": 4
+  },
+  {
+   "text": "général,",
+   "start": 42.64,
+   "end": 43.08,
+   "para": 4
+  },
+  {
+   "text": "plus",
+   "start": 43.38,
+   "end": 43.52,
+   "para": 4
+  },
+  {
+   "text": "le",
+   "start": 43.58,
+   "end": 43.64,
+   "para": 4
+  },
+  {
+   "text": "tirage",
+   "start": 43.7,
+   "end": 43.98,
+   "para": 4
+  },
+  {
+   "text": "est",
+   "start": 44.02,
+   "end": 44.12,
+   "para": 4
+  },
+  {
+   "text": "ancien,",
+   "start": 44.16,
+   "end": 44.52,
+   "para": 4
+  },
+  {
+   "text": "plus",
+   "start": 44.78,
+   "end": 44.92,
+   "para": 4
+  },
+  {
+   "text": "la",
+   "start": 44.96,
+   "end": 45.02,
+   "para": 4
+  },
+  {
+   "text": "carte",
+   "start": 45.1,
+   "end": 45.28,
+   "para": 4
+  },
+  {
+   "text": "est",
+   "start": 45.32,
+   "end": 45.38,
+   "para": 4
+  },
+  {
+   "text": "rare.",
+   "start": 45.44,
+   "end": 45.72,
+   "para": 4
+  },
+  {
+   "text": "Mais",
+   "start": 46.48,
+   "end": 46.58,
+   "para": 5
+  },
+  {
+   "text": "pour",
+   "start": 46.62,
+   "end": 46.7,
+   "para": 5
+  },
+  {
+   "text": "un",
+   "start": 46.74,
+   "end": 46.82,
+   "para": 5
+  },
+  {
+   "text": "collectionneur,",
+   "start": 46.84,
+   "end": 47.52,
+   "para": 5
+  },
+  {
+   "text": "l'état",
+   "start": 47.8,
+   "end": 48.16,
+   "para": 5
+  },
+  {
+   "text": "compte",
+   "start": 48.22,
+   "end": 48.4,
+   "para": 5
+  },
+  {
+   "text": "aussi.",
+   "start": 48.44,
+   "end": 48.74,
+   "para": 5
+  },
+  {
+   "text": "L'organisme",
+   "start": 49.36,
+   "end": 49.96,
+   "para": 5
+  },
+  {
+   "text": "PSA",
+   "start": 50.06,
+   "end": 50.54,
+   "para": 5
+  },
+  {
+   "text": "note",
+   "start": 50.72,
+   "end": 50.9,
+   "para": 5
+  },
+  {
+   "text": "les",
+   "start": 50.94,
+   "end": 51.04,
+   "para": 5
+  },
+  {
+   "text": "cartes",
+   "start": 51.08,
+   "end": 51.36,
+   "para": 5
+  },
+  {
+   "text": "sur",
+   "start": 51.42,
+   "end": 51.6,
+   "para": 5
+  },
+  {
+   "text": "dix.",
+   "start": 51.66,
+   "end": 52.0,
+   "para": 5
+  },
+  {
+   "text": "Fin",
+   "start": 52.82,
+   "end": 52.9,
+   "para": 5
+  },
+  {
+   "text": "2025,",
+   "start": 52.94,
+   "end": 53.86,
+   "para": 5
+  },
+  {
+   "text": "sur",
+   "start": 53.94,
+   "end": 54.06,
+   "para": 5
+  },
+  {
+   "text": "environ",
+   "start": 54.1,
+   "end": 54.46,
+   "para": 5
+  },
+  {
+   "text": "cinq",
+   "start": 54.62,
+   "end": 54.8,
+   "para": 5
+  },
+  {
+   "text": "mille",
+   "start": 54.86,
+   "end": 55.0,
+   "para": 5
+  },
+  {
+   "text": "Dracaufeu",
+   "start": 55.04,
+   "end": 55.48,
+   "para": 5
+  },
+  {
+   "text": "Édition",
+   "start": 55.54,
+   "end": 55.9,
+   "para": 5
+  },
+  {
+   "text": "1",
+   "start": 56.06,
+   "end": 56.14,
+   "para": 5
+  },
+  {
+   "text": "notés,",
+   "start": 56.2,
+   "end": 56.52,
+   "para": 5
+  },
+  {
+   "text": "seulement",
+   "start": 56.96,
+   "end": 57.26,
+   "para": 5
+  },
+  {
+   "text": "124",
+   "start": 57.42,
+   "end": 58.06,
+   "para": 5
+  },
+  {
+   "text": "ont",
+   "start": 58.18,
+   "end": 58.26,
+   "para": 5
+  },
+  {
+   "text": "reçu",
+   "start": 58.3,
+   "end": 58.54,
+   "para": 5
+  },
+  {
+   "text": "la",
+   "start": 58.58,
+   "end": 58.64,
+   "para": 5
+  },
+  {
+   "text": "note",
+   "start": 58.68,
+   "end": 58.86,
+   "para": 5
+  },
+  {
+   "text": "parfaite.",
+   "start": 58.9,
+   "end": 59.36,
+   "para": 5
+  },
+  {
+   "text": "Résultat :",
+   "start": 60.14,
+   "end": 60.98,
+   "para": 6
+  },
+  {
+   "text": "en",
+   "start": 61.02,
+   "end": 61.08,
+   "para": 6
+  },
+  {
+   "text": "février",
+   "start": 61.18,
+   "end": 61.56,
+   "para": 6
+  },
+  {
+   "text": "2026,",
+   "start": 61.62,
+   "end": 62.54,
+   "para": 6
+  },
+  {
+   "text": "l'un",
+   "start": 62.62,
+   "end": 62.76,
+   "para": 6
+  },
+  {
+   "text": "d'eux",
+   "start": 62.84,
+   "end": 63.04,
+   "para": 6
+  },
+  {
+   "text": "part",
+   "start": 63.1,
+   "end": 63.26,
+   "para": 6
+  },
+  {
+   "text": "à",
+   "start": 63.3,
+   "end": 63.34,
+   "para": 6
+  },
+  {
+   "text": "954 800",
+   "start": 63.5,
+   "end": 65.1,
+   "para": 6
+  },
+  {
+   "text": "dollars",
+   "start": 65.14,
+   "end": 65.4,
+   "para": 6
+  },
+  {
+   "text": "aux",
+   "start": 65.42,
+   "end": 65.52,
+   "para": 6
+  },
+  {
+   "text": "enchères !",
+   "start": 65.56,
+   "end": 66.0,
+   "para": 6
+  },
+  {
+   "text": "Et",
+   "start": 66.72,
+   "end": 66.78,
+   "para": 7
+  },
+  {
+   "text": "en",
+   "start": 66.82,
+   "end": 66.94,
+   "para": 7
+  },
+  {
+   "text": "octobre,",
+   "start": 66.98,
+   "end": 67.419,
+   "para": 7
+  },
+  {
+   "text": "une",
+   "start": 67.66,
+   "end": 67.76,
+   "para": 7
+  },
+  {
+   "text": "enchère",
+   "start": 67.82,
+   "end": 68.16,
+   "para": 7
+  },
+  {
+   "text": "est",
+   "start": 68.2,
+   "end": 68.279,
+   "para": 7
+  },
+  {
+   "text": "même",
+   "start": 68.32,
+   "end": 68.499,
+   "para": 7
+  },
+  {
+   "text": "montée",
+   "start": 68.56,
+   "end": 68.9,
+   "para": 7
+  },
+  {
+   "text": "à",
+   "start": 68.98,
+   "end": 69.14,
+   "para": 7
+  },
+  {
+   "text": "1,38",
+   "start": 69.24,
+   "end": 70.24,
+   "para": 7
+  },
+  {
+   "text": "million...",
+   "start": 70.34,
+   "end": 70.76,
+   "para": 7
+  },
+  {
+   "text": "mais",
+   "start": 71.26,
+   "end": 71.48,
+   "para": 7
+  },
+  {
+   "text": "selon",
+   "start": 71.58,
+   "end": 71.78,
+   "para": 7
+  },
+  {
+   "text": "la",
+   "start": 71.82,
+   "end": 71.88,
+   "para": 7
+  },
+  {
+   "text": "plateforme,",
+   "start": 71.92,
+   "end": 72.4,
+   "para": 7
+  },
+  {
+   "text": "le",
+   "start": 72.62,
+   "end": 72.68,
+   "para": 7
+  },
+  {
+   "text": "paiement",
+   "start": 72.74,
+   "end": 72.96,
+   "para": 7
+  },
+  {
+   "text": "n'était",
+   "start": 73.0,
+   "end": 73.26,
+   "para": 7
+  },
+  {
+   "text": "pas",
+   "start": 73.3,
+   "end": 73.38,
+   "para": 7
+  },
+  {
+   "text": "encore",
+   "start": 73.42,
+   "end": 73.64,
+   "para": 7
+  },
+  {
+   "text": "confirmé.",
+   "start": 73.68,
+   "end": 74.12,
+   "para": 7
+  },
+  {
+   "text": "Un",
+   "start": 75.0,
+   "end": 75.12,
+   "para": 8
+  },
+  {
+   "text": "simple",
+   "start": 75.26,
+   "end": 75.54,
+   "para": 8
+  },
+  {
+   "text": "tampon,",
+   "start": 75.62,
+   "end": 75.94,
+   "para": 8
+  },
+  {
+   "text": "qui",
+   "start": 76.4,
+   "end": 76.5,
+   "para": 8
+  },
+  {
+   "text": "change",
+   "start": 76.54,
+   "end": 76.8,
+   "para": 8
+  },
+  {
+   "text": "tout.",
+   "start": 76.92,
+   "end": 77.1,
+   "para": 8
+  },
+  {
+   "text": "Et",
+   "start": 77.73,
+   "end": 77.79,
+   "para": 8
+  },
+  {
+   "text": "toi,",
+   "start": 77.85,
+   "end": 78.03,
+   "para": 8
+  },
+  {
+   "text": "tu",
+   "start": 78.31,
+   "end": 78.37,
+   "para": 8
+  },
+  {
+   "text": "as",
+   "start": 78.39,
+   "end": 78.45,
+   "para": 8
+  },
+  {
+   "text": "déjà",
+   "start": 78.49,
+   "end": 78.67,
+   "para": 8
+  },
+  {
+   "text": "vérifié",
+   "start": 78.71,
+   "end": 79.01,
+   "para": 8
+  },
+  {
+   "text": "tes",
+   "start": 79.05,
+   "end": 79.13,
+   "para": 8
+  },
+  {
+   "text": "vieilles",
+   "start": 79.17,
+   "end": 79.35,
+   "para": 8
+  },
+  {
+   "text": "cartes ?",
+   "start": 79.39,
+   "end": 79.67,
+   "para": 8
+  }
+ ]
+}

@@ -36,6 +36,18 @@
     "tiktok": "2026-12-11T19:00:00+01:00",
     "facebook": "2026-12-11T12:00:00+01:00"
    }
+  },
+  {
+   "num": 4,
+   "slug": "ep004-charizard-1st-edition",
+   "category": "cartes",
+   "topic": "charizard-1st-edition",
+   "title": "Le tampon à un million de dollars (Dracaufeu Édition 1)",
+   "published": {
+    "youtube": "2026-12-13T16:00:00+01:00",
+    "tiktok": "2026-12-13T19:00:00+01:00",
+    "facebook": "2026-12-13T10:00:00+01:00"
+   }
   }
  ]
 }

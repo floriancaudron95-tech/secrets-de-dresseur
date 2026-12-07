@@ -1,0 +1,133 @@
+{
+ "total": 2496,
+ "stampFrom": 203,
+ "endCard": 2332,
+ "scenes": [
+  {
+   "id": "hook",
+   "type": "hook",
+   "from": 0,
+   "dur": 110
+  },
+  {
+   "id": "tampon",
+   "type": "card",
+   "from": 110,
+   "dur": 117
+  },
+  {
+   "id": "date",
+   "type": "place",
+   "from": 227,
+   "dur": 80
+  },
+  {
+   "id": "booster",
+   "type": "booster",
+   "from": 307,
+   "dur": 135
+  },
+  {
+   "id": "cent2",
+   "type": "counter",
+   "from": 442,
+   "dur": 78
+  },
+  {
+   "id": "n4",
+   "type": "card",
+   "from": 520,
+   "dur": 105
+  },
+  {
+   "id": "premieres",
+   "type": "card",
+   "from": 625,
+   "dur": 106
+  },
+  {
+   "id": "ed1",
+   "type": "card",
+   "from": 731,
+   "dur": 107
+  },
+  {
+   "id": "shadowless",
+   "type": "card",
+   "from": 838,
+   "dur": 166
+  },
+  {
+   "id": "unlimited",
+   "type": "card",
+   "from": 1004,
+   "dur": 129
+  },
+  {
+   "id": "presque",
+   "type": "card",
+   "from": 1133,
+   "dur": 138
+  },
+  {
+   "id": "rarete",
+   "type": "compare",
+   "from": 1271,
+   "dur": 118
+  },
+  {
+   "id": "etat",
+   "type": "card",
+   "from": 1389,
+   "dur": 87
+  },
+  {
+   "id": "note",
+   "type": "counter",
+   "from": 1476,
+   "dur": 104
+  },
+  {
+   "id": "notes",
+   "type": "counter",
+   "from": 1580,
+   "dur": 124
+  },
+  {
+   "id": "dix",
+   "type": "counter",
+   "from": 1704,
+   "dur": 95
+  },
+  {
+   "id": "slab10",
+   "type": "card",
+   "from": 1799,
+   "dur": 89
+  },
+  {
+   "id": "vente",
+   "type": "counter",
+   "from": 1888,
+   "dur": 109
+  },
+  {
+   "id": "octobre",
+   "type": "counter",
+   "from": 1997,
+   "dur": 136
+  },
+  {
+   "id": "paiement",
+   "type": "myth",
+   "from": 2133,
+   "dur": 112
+  },
+  {
+   "id": "outro",
+   "type": "outro",
+   "from": 2245,
+   "dur": 251
+  }
+ ]
+}
