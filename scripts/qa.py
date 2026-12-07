@@ -2,7 +2,7 @@
 """Contrôle qualité automatique d'un épisode avant publication. Code de sortie 1 si un critère bloquant échoue.
   python3 scripts/qa.py ep002-pikachu-illustrator     -> out/<slug>/qa.json
 Bloquant : format 1080×1920 30 i/s, durée 60–95 s, son −14 LUFS ±1 et crête ≤ −1 dBTP, fichier < 95 Mo,
-diction (Scribe) ≥ 0,97, métadonnées de publication complètes (titres, textes, sources, mention IA)."""
+diction (Scribe) ≥ 0,97, métadonnées de publication complètes (titres, textes, sources)."""
 import json, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

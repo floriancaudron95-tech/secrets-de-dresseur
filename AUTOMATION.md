@@ -126,7 +126,7 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 ```
 
 - Mention obligatoire (YouTube et Facebook) : « Pokémon © Nintendo / Creatures / GAME FREAK. Vidéo de fan indépendante, non affiliée. »
-- La mention « contenu généré par IA » est activée automatiquement sur YouTube et TikTok.
+- La mention « contenu généré par IA » n'est pas activée sur YouTube ni sur TikTok (`isAiGenerated: false`, choix de l'auteur).
 
 ## En cas de panne
 
