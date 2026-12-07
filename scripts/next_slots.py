@@ -6,7 +6,8 @@ un jour où une publication est déjà programmée, sur n'importe quel réseau, 
 taken.json : {"youtube": ["2026-12-04T19:00:00+01:00", …], "tiktok": […], "facebook": […]}
 (les dates des publications déjà programmées, relevées dans Buffer avec list_posts).
 Sortie JSON : {"day": "2026-12-09 (mer)", "youtube": {"dueAt": "...+01:00", "queued": 3, "full": false}, …} ;
-"full": true si la file de ce réseau atteint le plafond (dans ce cas, ne rien programmer)."""
+"full": true si la file de ce réseau atteint le plafond (dans ce cas, ne rien programmer) ;
+"too_far": true si ce jour est à plus de max_lead_days jours (dans ce cas, ne rien produire)."""
 import json, os, sys
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -36,5 +37,8 @@ for k in range(0, 90):
     for n in NETS:
         queued = sum(1 for t in posts[n] if t > now)
         out[n] = {"dueAt": times[n].isoformat(), "queued": queued, "full": queued >= cfg.get("max_queue", 7)}
+    # avance maximale : pas de production si le prochain jour libre est trop loin
+    lead = cfg.get("max_lead_days")
+    out["too_far"] = bool(lead) and min(times.values()) > now + timedelta(days=lead)
     break
 print(json.dumps(out or {"error": "aucun jour libre dans les 90 prochains jours"}, ensure_ascii=False, indent=1))

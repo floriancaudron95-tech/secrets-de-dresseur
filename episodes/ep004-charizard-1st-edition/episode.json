@@ -55,7 +55,8 @@
     "pokemon": 6,
     "element": "feu",
     "name": "DRACAUFEU",
-    "holo": true
+    "holo": true,
+    "tcg": "base1-4"
    },
    "reveal": 2,
    "text": "≈ 1 000 000 $",
@@ -77,7 +78,8 @@
      "at": 17,
      "ok": true
     }
-   ]
+   ],
+   "tcg": "base1-4"
   },
   {
    "id": "date",
@@ -129,7 +131,8 @@
      "at": 44,
      "ok": true
     }
-   ]
+   ],
+   "tcg": "base1-4"
   },
   {
    "id": "premieres",
@@ -147,7 +150,8 @@
      "at": 49,
      "ok": true
     }
-   ]
+   ],
+   "tcg": "base1-4"
   },
   {
    "id": "ed1",
@@ -168,7 +172,8 @@
     }
    ],
    "source": "Source : Bulbapedia",
-   "sourceAt": 60
+   "sourceAt": 60,
+   "tcg": "base1-4"
   },
   {
    "id": "shadowless",
@@ -186,7 +191,8 @@
      "at": 69,
      "ok": true
     }
-   ]
+   ],
+   "tcg": "base1-4"
   },
   {
    "id": "unlimited",
@@ -207,7 +213,8 @@
      "text": "EN MASSE",
      "at": 83
     }
-   ]
+   ],
+   "tcg": "base1-4"
   },
   {
    "id": "presque",
@@ -230,7 +237,8 @@
      "at": 96,
      "ok": true
     }
-   ]
+   ],
+   "tcg": "base1-4"
   },
   {
    "id": "rarete",
@@ -270,7 +278,8 @@
     "label": "PSA",
     "grade": "?"
    },
-   "slabAt": 114
+   "slabAt": 114,
+   "tcg": "base1-4"
   },
   {
    "id": "note",
@@ -326,7 +335,8 @@
     "label": "PSA",
     "grade": "10"
    },
-   "slabAt": 142
+   "slabAt": 142,
+   "tcg": "base1-4"
   },
   {
    "id": "vente",

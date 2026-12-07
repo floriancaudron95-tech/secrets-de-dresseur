@@ -2,7 +2,8 @@
 
 Ce runbook décrit une production complète : un épisode, de la recherche à la programmation sur YouTube, TikTok et Facebook.
 
-- **Cadence :** 3 épisodes par semaine, publiés le mardi, le vendredi et le dimanche.
+- **Cadence :** 2 épisodes par semaine, publiés le mardi et le vendredi.
+- **Avance maximale :** une semaine. On ne produit pas un épisode dont le jour de diffusion serait à plus de 7 jours.
 - **Règle de diffusion :** un jour = un seul épisode, sur les 3 réseaux le même jour (chacun à son heure). Jamais deux épisodes différents le même jour.
 - **Déclenchement :** une tâche planifiée, dans le cloud, sans intervention.
 - **En fin de run :** une notification résume le résultat, succès ou échec.
@@ -33,7 +34,7 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 | # | Étape | Commande / outil |
 |---|---|---|
 | 0 | Mise à jour + dépendances | `git pull` puis `bash scripts/bootstrap.sh` |
-| 1 | Place dans les files Buffer | `list_posts` (statut programmé) sur les 3 canaux de `editorial/slots.json`. Si un canal a déjà ≥ 7 publications programmées, arrêter sans rien produire (pas de notification). |
+| 1 | Place dans les files Buffer | `list_posts` (statut programmé) sur les 3 canaux de `editorial/slots.json`. Si un canal a déjà ≥ 7 publications programmées, arrêter sans rien produire (pas de notification). Puis lancer tout de suite l'étape 11 (`next_slots.py`) : si elle renvoie `"too_far": true` (prochain jour libre à plus de 7 jours), arrêter aussi sans rien produire ni notifier. |
 | 2 | Sujet | `python3 scripts/next_topic.py` (catégorie la plus en retard sur 50/25/10/10/5). S'il reste moins de 6 sujets « idée », ou aucun dans la catégorie demandée : chercher de nouvelles anecdotes vérifiables (WebSearch) et les ajouter à `editorial/backlog.json` (même format, statut « idée ») avant de continuer. |
 | 3 | Recherche | WebSearch / WebFetch : établir 5 à 10 faits, chacun avec ≥ 2 sources. Les rumeurs sont gardées si elles sont présentées comme telles (voir les règles), sinon écartées. |
 | 4 | Script | `episodes/<slug>/script.txt` (voir plus bas) |
