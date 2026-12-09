@@ -1,40 +1,17 @@
 {
- "_doc": "Créneaux de publication par réseau (heure de Paris). 2 épisodes par semaine sur chaque réseau. Chaque réseau a ses propres jours : un même épisode peut sortir des jours différents selon le réseau, mais l'ordre des épisodes est le même partout et chaque réseau publie au plus un épisode par jour. Choix (décembre 2026, études publiées à défaut de statistiques propres) : YouTube Shorts vendredi et samedi 16 h (Buffer : vendredi 16 h en tête ; SocialPilot, 301 000 vidéos : vendredi, samedi, jeudi) ; TikTok samedi et lundi 19 h (Buffer, 7,1 M de publications : samedi puis lundi ; Metricool : soirée) ; Facebook mercredi et jeudi 12 h (Buffer : mercredi puis jeudi ; Sprout Social : lundi à jeudi). À réajuster avec les statistiques des chaînes après 4 à 6 semaines. max_lead_days : aucune publication programmée à plus de 7 jours (sinon, pas de production). max_queue : plafond de publications programmées par réseau (Buffer gratuit : 10).",
+ "_doc": "Jours de publication (heure de Paris). Règle : un jour = un seul épisode, publié ce jour-là sur les 3 réseaux, chacun à son heure ; jamais deux épisodes différents le même jour. 2 jours par semaine : mercredi et samedi (décision de décembre 2026, après un essai de jours différents par réseau jugé déroutant). Choix : samedi = n°1 TikTok (Buffer, 7,1 M de publications) et n°2 YouTube Shorts (SocialPilot, Buffer) ; mercredi = n°1 Facebook (Buffer), dans la fourchette TikTok de Sprout Social ; 3 à 4 jours d'écart entre deux épisodes. Heures : Facebook 12 h (mi-journée), YouTube 16 h (Buffer), TikTok 19 h (soirée, Metricool). À réajuster avec les statistiques des chaînes après 4 à 6 semaines. max_lead_days : aucune publication programmée à plus de 7 jours (sinon, pas de production). max_queue : plafond de publications programmées par réseau (Buffer gratuit : 10).",
  "timezone": "Europe/Paris",
  "min_lead_hours": 6,
  "max_lead_days": 7,
  "max_queue": 7,
- "slots": {
-  "youtube": [
-   {
-    "day": "ven",
-    "time": "16:00"
-   },
-   {
-    "day": "sam",
-    "time": "16:00"
-   }
-  ],
-  "tiktok": [
-   {
-    "day": "sam",
-    "time": "19:00"
-   },
-   {
-    "day": "lun",
-    "time": "19:00"
-   }
-  ],
-  "facebook": [
-   {
-    "day": "mer",
-    "time": "12:00"
-   },
-   {
-    "day": "jeu",
-    "time": "12:00"
-   }
-  ]
+ "days": [
+  "mer",
+  "sam"
+ ],
+ "times": {
+  "youtube": "16:00",
+  "tiktok": "19:00",
+  "facebook": "12:00"
  },
  "channels": {
   "youtube": "6b12d8b08541f09ecb4479d0",
