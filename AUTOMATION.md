@@ -129,7 +129,7 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 
 - Aucun numéro d'épisode dans les textes (ni « dossier #00X », ni renvoi à un autre épisode) : chaque épisode doit rester republiable seul.
 - Mention obligatoire (YouTube et Facebook) : « Pokémon © Nintendo / Creatures / GAME FREAK. Vidéo de fan indépendante, non affiliée. »
-- La mention « contenu généré par IA » n'est pas activée sur YouTube ni sur TikTok (`isAiGenerated: false`, choix de l'auteur).
+- La mention « contenu généré par IA » est activée sur YouTube et TikTok (`isAiGenerated: true`), à partir de l'épisode #005 : test de l'auteur pour mesurer l'effet sur les statistiques (#002 à #004 sont sortis sans). Noter `"ai_label": true` dans l'entrée de `editorial/history.json`.
 
 ## En cas de panne
 
