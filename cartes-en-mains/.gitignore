@@ -1,0 +1,2 @@
+# Archive fournisseur générée par src/build.py (le .gitignore racine exclut *.zip)
+!output/*.zip
