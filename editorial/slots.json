@@ -1,8 +1,8 @@
 {
- "_doc": "Jours de publication (heure de Paris). Règle : un jour = un seul épisode, publié ce jour-là sur les 3 réseaux, chacun à son heure ; jamais deux épisodes différents le même jour. 2 jours par semaine : mercredi et samedi (décision de décembre 2026, après un essai de jours différents par réseau jugé déroutant). Choix : samedi = n°1 TikTok (Buffer, 7,1 M de publications) et n°2 YouTube Shorts (SocialPilot, Buffer) ; mercredi = n°1 Facebook (Buffer), dans la fourchette TikTok de Sprout Social ; 3 à 4 jours d'écart entre deux épisodes. Heures : Facebook 12 h (mi-journée), YouTube 16 h (Buffer), TikTok 19 h (soirée, Metricool). À réajuster avec les statistiques des chaînes après 4 à 6 semaines. max_lead_days : aucune publication programmée à plus de 7 jours (sinon, pas de production). max_queue : plafond de publications programmées par réseau (Buffer gratuit : 10).",
+ "_doc": "Jours de publication (heure de Paris). Règle : un jour = un seul épisode, publié ce jour-là sur les 3 réseaux, chacun à son heure ; jamais deux épisodes différents le même jour. 2 jours par semaine : mercredi et samedi (décision de décembre 2026, après un essai de jours différents par réseau jugé déroutant). Choix : samedi = n°1 TikTok (Buffer, 7,1 M de publications) et n°2 YouTube Shorts (SocialPilot, Buffer) ; mercredi = n°1 Facebook (Buffer), dans la fourchette TikTok de Sprout Social ; 3 à 4 jours d'écart entre deux épisodes. Heures : Facebook 12 h (mi-journée), YouTube 16 h (Buffer), TikTok 19 h (soirée, Metricool). À réajuster avec les statistiques des chaînes après 4 à 6 semaines. buffer_episodes : on produit un nouvel épisode dès que moins de 2 épisodes sont programmés à venir (réserve constante de 2 épisodes). max_queue : plafond de publications programmées par réseau (Buffer gratuit : 10).",
  "timezone": "Europe/Paris",
  "min_lead_hours": 6,
- "max_lead_days": 7,
+ "buffer_episodes": 2,
  "max_queue": 7,
  "days": [
   "mer",

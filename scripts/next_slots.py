@@ -6,9 +6,10 @@ le dernier déjà programmé (l'ordre des épisodes est le même partout).
   python3 scripts/next_slots.py taken.json [--after 2026-12-05T12:00]
 taken.json : {"youtube": ["2026-12-04T19:00:00+01:00", …], "tiktok": […], "facebook": […]}
 (les dates des publications déjà programmées, relevées dans Buffer avec list_posts).
-Sortie JSON : {"day": "2026-12-12 (sam)", "youtube": {"dueAt": "...+01:00", "queued": 3, "full": false}, …, "too_far": bool} ;
+Sortie JSON : {"day": "2026-12-12 (sam)", "youtube": {"dueAt": "...+01:00", "queued": 3, "full": false}, …, "upcoming": 2, "enough": bool} ;
 "full": true si la file de ce réseau atteint le plafond (dans ce cas, ne rien programmer) ;
-"too_far": true si une des publications serait à plus de max_lead_days jours (dans ce cas, ne rien produire)."""
+"enough": true si au moins buffer_episodes épisodes sont déjà programmés à venir (dans ce cas, ne rien produire) ;
+"upcoming": nombre d'épisodes programmés à venir (un jour de publication = un épisode)."""
 import json, os, sys
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -39,7 +40,9 @@ for k in range(0, 90):
     for n in NETS:
         queued = sum(1 for t in posts[n] if t > now)
         out[n] = {"dueAt": times[n].isoformat(), "queued": queued, "full": queued >= cfg.get("max_queue", 7)}
-    lead = cfg.get("max_lead_days")
-    out["too_far"] = bool(lead) and max(times.values()) > now + timedelta(days=lead)
     break
+upcoming = len({t.date() for t in future})
+if out is not None:
+    out["upcoming"] = upcoming
+    out["enough"] = upcoming >= cfg.get("buffer_episodes", 2)
 print(json.dumps(out or {"error": "aucun jour libre dans les 90 prochains jours"}, ensure_ascii=False, indent=1))
