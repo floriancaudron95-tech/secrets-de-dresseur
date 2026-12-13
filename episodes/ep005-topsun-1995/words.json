@@ -1,0 +1,1111 @@
+{
+ "duration": 72.15,
+ "model": "eleven_v4",
+ "voice": "Florian",
+ "settings": {
+  "stability": 0.3,
+  "similarity_boost": 1.0
+ },
+ "seed": 151,
+ "pauses_added": 4.35,
+ "words": [
+  {
+   "text": "Sur",
+   "start": 0.16,
+   "end": 0.3,
+   "para": 0
+  },
+  {
+   "text": "ces",
+   "start": 0.34,
+   "end": 0.46,
+   "para": 0
+  },
+  {
+   "text": "cartes",
+   "start": 0.5,
+   "end": 0.7,
+   "para": 0
+  },
+  {
+   "text": "Pokémon,",
+   "start": 0.74,
+   "end": 1.26,
+   "para": 0
+  },
+  {
+   "text": "il",
+   "start": 1.58,
+   "end": 1.64,
+   "para": 0
+  },
+  {
+   "text": "est",
+   "start": 1.68,
+   "end": 1.8,
+   "para": 0
+  },
+  {
+   "text": "écrit",
+   "start": 1.86,
+   "end": 2.16,
+   "para": 0
+  },
+  {
+   "text": "1995.",
+   "start": 2.36,
+   "end": 3.74,
+   "para": 0
+  },
+  {
+   "text": "Les",
+   "start": 4.56,
+   "end": 4.66,
+   "para": 0
+  },
+  {
+   "text": "plus",
+   "start": 4.7,
+   "end": 4.8,
+   "para": 0
+  },
+  {
+   "text": "vieilles",
+   "start": 4.82,
+   "end": 5.0,
+   "para": 0
+  },
+  {
+   "text": "du",
+   "start": 5.04,
+   "end": 5.1,
+   "para": 0
+  },
+  {
+   "text": "monde ?",
+   "start": 5.16,
+   "end": 5.4,
+   "para": 0
+  },
+  {
+   "text": "Pas",
+   "start": 6.14,
+   "end": 6.24,
+   "para": 0
+  },
+  {
+   "text": "si",
+   "start": 6.3,
+   "end": 6.4,
+   "para": 0
+  },
+  {
+   "text": "vite...",
+   "start": 6.46,
+   "end": 6.76,
+   "para": 0
+  },
+  {
+   "text": "On",
+   "start": 7.77,
+   "end": 7.81,
+   "para": 1
+  },
+  {
+   "text": "les",
+   "start": 7.85,
+   "end": 7.95,
+   "para": 1
+  },
+  {
+   "text": "appelle",
+   "start": 8.01,
+   "end": 8.25,
+   "para": 1
+  },
+  {
+   "text": "les",
+   "start": 8.29,
+   "end": 8.41,
+   "para": 1
+  },
+  {
+   "text": "cartes",
+   "start": 8.47,
+   "end": 8.87,
+   "para": 1
+  },
+  {
+   "text": "Topsun.",
+   "start": 8.91,
+   "end": 9.87,
+   "para": 1
+  },
+  {
+   "text": "Elles",
+   "start": 9.89,
+   "end": 9.99,
+   "para": 1
+  },
+  {
+   "text": "ne",
+   "start": 10.01,
+   "end": 10.07,
+   "para": 1
+  },
+  {
+   "text": "viennent",
+   "start": 10.11,
+   "end": 10.33,
+   "para": 1
+  },
+  {
+   "text": "pas",
+   "start": 10.37,
+   "end": 10.45,
+   "para": 1
+  },
+  {
+   "text": "d'un",
+   "start": 10.47,
+   "end": 10.59,
+   "para": 1
+  },
+  {
+   "text": "jeu",
+   "start": 10.63,
+   "end": 10.71,
+   "para": 1
+  },
+  {
+   "text": "de",
+   "start": 10.75,
+   "end": 10.79,
+   "para": 1
+  },
+  {
+   "text": "cartes,",
+   "start": 10.85,
+   "end": 11.13,
+   "para": 1
+  },
+  {
+   "text": "mais",
+   "start": 11.27,
+   "end": 11.35,
+   "para": 1
+  },
+  {
+   "text": "d'un",
+   "start": 11.37,
+   "end": 11.53,
+   "para": 1
+  },
+  {
+   "text": "fabricant",
+   "start": 11.59,
+   "end": 12.01,
+   "para": 1
+  },
+  {
+   "text": "de",
+   "start": 12.05,
+   "end": 12.13,
+   "para": 1
+  },
+  {
+   "text": "bonbons",
+   "start": 12.19,
+   "end": 12.51,
+   "para": 1
+  },
+  {
+   "text": "japonais :",
+   "start": 12.57,
+   "end": 13.35,
+   "para": 1
+  },
+  {
+   "text": "Top",
+   "start": 13.39,
+   "end": 13.55,
+   "para": 1
+  },
+  {
+   "text": "Seika.",
+   "start": 13.63,
+   "end": 13.95,
+   "para": 1
+  },
+  {
+   "text": "Dans",
+   "start": 14.69,
+   "end": 14.81,
+   "para": 1
+  },
+  {
+   "text": "chaque",
+   "start": 14.87,
+   "end": 15.03,
+   "para": 1
+  },
+  {
+   "text": "paquet,",
+   "start": 15.07,
+   "end": 15.37,
+   "para": 1
+  },
+  {
+   "text": "un",
+   "start": 15.81,
+   "end": 15.87,
+   "para": 1
+  },
+  {
+   "text": "chewing-gum...",
+   "start": 15.89,
+   "end": 16.39,
+   "para": 1
+  },
+  {
+   "text": "et",
+   "start": 16.83,
+   "end": 16.89,
+   "para": 1
+  },
+  {
+   "text": "une",
+   "start": 16.93,
+   "end": 17.05,
+   "para": 1
+  },
+  {
+   "text": "carte.",
+   "start": 17.109,
+   "end": 17.41,
+   "para": 1
+  },
+  {
+   "text": "Au",
+   "start": 18.27,
+   "end": 18.31,
+   "para": 2
+  },
+  {
+   "text": "programme :",
+   "start": 18.37,
+   "end": 19.13,
+   "para": 2
+  },
+  {
+   "text": "150",
+   "start": 19.21,
+   "end": 19.77,
+   "para": 2
+  },
+  {
+   "text": "Pokémon.",
+   "start": 19.85,
+   "end": 20.35,
+   "para": 2
+  },
+  {
+   "text": "Tous",
+   "start": 20.94,
+   "end": 21.06,
+   "para": 2
+  },
+  {
+   "text": "ceux",
+   "start": 21.12,
+   "end": 21.24,
+   "para": 2
+  },
+  {
+   "text": "de",
+   "start": 21.28,
+   "end": 21.34,
+   "para": 2
+  },
+  {
+   "text": "la",
+   "start": 21.38,
+   "end": 21.42,
+   "para": 2
+  },
+  {
+   "text": "première",
+   "start": 21.5,
+   "end": 21.78,
+   "para": 2
+  },
+  {
+   "text": "génération...",
+   "start": 21.82,
+   "end": 22.4,
+   "para": 2
+  },
+  {
+   "text": "sauf",
+   "start": 22.94,
+   "end": 23.16,
+   "para": 2
+  },
+  {
+   "text": "un.",
+   "start": 23.3,
+   "end": 23.38,
+   "para": 2
+  },
+  {
+   "text": "Mew",
+   "start": 23.98,
+   "end": 24.22,
+   "para": 2
+  },
+  {
+   "text": "n'est",
+   "start": 24.26,
+   "end": 24.5,
+   "para": 2
+  },
+  {
+   "text": "pas",
+   "start": 24.54,
+   "end": 24.64,
+   "para": 2
+  },
+  {
+   "text": "de",
+   "start": 24.68,
+   "end": 24.72,
+   "para": 2
+  },
+  {
+   "text": "la",
+   "start": 24.76,
+   "end": 24.82,
+   "para": 2
+  },
+  {
+   "text": "fête.",
+   "start": 24.92,
+   "end": 25.24,
+   "para": 2
+  },
+  {
+   "text": "Les",
+   "start": 26.14,
+   "end": 26.24,
+   "para": 3
+  },
+  {
+   "text": "premières",
+   "start": 26.28,
+   "end": 26.62,
+   "para": 3
+  },
+  {
+   "text": "cartes",
+   "start": 26.66,
+   "end": 26.86,
+   "para": 3
+  },
+  {
+   "text": "ont",
+   "start": 26.9,
+   "end": 27.02,
+   "para": 3
+  },
+  {
+   "text": "un",
+   "start": 27.06,
+   "end": 27.14,
+   "para": 3
+  },
+  {
+   "text": "dos",
+   "start": 27.18,
+   "end": 27.28,
+   "para": 3
+  },
+  {
+   "text": "bleu.",
+   "start": 27.38,
+   "end": 27.58,
+   "para": 3
+  },
+  {
+   "text": "Les",
+   "start": 28.02,
+   "end": 28.1,
+   "para": 3
+  },
+  {
+   "text": "suivantes,",
+   "start": 28.14,
+   "end": 28.62,
+   "para": 3
+  },
+  {
+   "text": "un",
+   "start": 28.86,
+   "end": 28.92,
+   "para": 3
+  },
+  {
+   "text": "dos",
+   "start": 28.96,
+   "end": 29.08,
+   "para": 3
+  },
+  {
+   "text": "vert.",
+   "start": 29.14,
+   "end": 29.46,
+   "para": 3
+  },
+  {
+   "text": "Et",
+   "start": 30.1,
+   "end": 30.18,
+   "para": 3
+  },
+  {
+   "text": "certaines",
+   "start": 30.24,
+   "end": 30.68,
+   "para": 3
+  },
+  {
+   "text": "sont",
+   "start": 30.74,
+   "end": 30.86,
+   "para": 3
+  },
+  {
+   "text": "sorties",
+   "start": 30.9,
+   "end": 31.14,
+   "para": 3
+  },
+  {
+   "text": "de",
+   "start": 31.18,
+   "end": 31.26,
+   "para": 3
+  },
+  {
+   "text": "l'usine",
+   "start": 31.28,
+   "end": 31.64,
+   "para": 3
+  },
+  {
+   "text": "sans",
+   "start": 31.8,
+   "end": 31.94,
+   "para": 3
+  },
+  {
+   "text": "leur",
+   "start": 31.98,
+   "end": 32.1,
+   "para": 3
+  },
+  {
+   "text": "numéro",
+   "start": 32.16,
+   "end": 32.44,
+   "para": 3
+  },
+  {
+   "text": "du",
+   "start": 32.48,
+   "end": 32.54,
+   "para": 3
+  },
+  {
+   "text": "Pokédex !",
+   "start": 32.6,
+   "end": 33.14,
+   "para": 3
+  },
+  {
+   "text": "Ces",
+   "start": 33.92,
+   "end": 34.06,
+   "para": 3
+  },
+  {
+   "text": "erreurs",
+   "start": 34.1,
+   "end": 34.38,
+   "para": 3
+  },
+  {
+   "text": "sont",
+   "start": 34.42,
+   "end": 34.56,
+   "para": 3
+  },
+  {
+   "text": "aujourd'hui",
+   "start": 34.58,
+   "end": 34.959,
+   "para": 3
+  },
+  {
+   "text": "très",
+   "start": 35.1,
+   "end": 35.32,
+   "para": 3
+  },
+  {
+   "text": "recherchées.",
+   "start": 35.36,
+   "end": 35.86,
+   "para": 3
+  },
+  {
+   "text": "Alors,",
+   "start": 36.72,
+   "end": 36.98,
+   "para": 4
+  },
+  {
+   "text": "d'où",
+   "start": 37.22,
+   "end": 37.36,
+   "para": 4
+  },
+  {
+   "text": "vient",
+   "start": 37.38,
+   "end": 37.54,
+   "para": 4
+  },
+  {
+   "text": "la",
+   "start": 37.58,
+   "end": 37.64,
+   "para": 4
+  },
+  {
+   "text": "légende ?",
+   "start": 37.68,
+   "end": 38.08,
+   "para": 4
+  },
+  {
+   "text": "De",
+   "start": 38.88,
+   "end": 38.94,
+   "para": 4
+  },
+  {
+   "text": "ce",
+   "start": 39.0,
+   "end": 39.08,
+   "para": 4
+  },
+  {
+   "text": "petit",
+   "start": 39.18,
+   "end": 39.46,
+   "para": 4
+  },
+  {
+   "text": "1995,",
+   "start": 39.56,
+   "end": 40.98,
+   "para": 4
+  },
+  {
+   "text": "imprimé",
+   "start": 41.04,
+   "end": 41.38,
+   "para": 4
+  },
+  {
+   "text": "sur",
+   "start": 41.44,
+   "end": 41.56,
+   "para": 4
+  },
+  {
+   "text": "la",
+   "start": 41.6,
+   "end": 41.66,
+   "para": 4
+  },
+  {
+   "text": "carte.",
+   "start": 41.74,
+   "end": 42.04,
+   "para": 4
+  },
+  {
+   "text": "Mais",
+   "start": 42.78,
+   "end": 42.9,
+   "para": 5
+  },
+  {
+   "text": "ce",
+   "start": 42.94,
+   "end": 43.02,
+   "para": 5
+  },
+  {
+   "text": "n'est",
+   "start": 43.06,
+   "end": 43.2,
+   "para": 5
+  },
+  {
+   "text": "pas",
+   "start": 43.24,
+   "end": 43.34,
+   "para": 5
+  },
+  {
+   "text": "la",
+   "start": 43.4,
+   "end": 43.48,
+   "para": 5
+  },
+  {
+   "text": "date",
+   "start": 43.52,
+   "end": 43.7,
+   "para": 5
+  },
+  {
+   "text": "d'impression.",
+   "start": 43.74,
+   "end": 44.32,
+   "para": 5
+  },
+  {
+   "text": "C'est",
+   "start": 44.8,
+   "end": 44.88,
+   "para": 5
+  },
+  {
+   "text": "la",
+   "start": 44.92,
+   "end": 45.0,
+   "para": 5
+  },
+  {
+   "text": "date",
+   "start": 45.06,
+   "end": 45.22,
+   "para": 5
+  },
+  {
+   "text": "du",
+   "start": 45.26,
+   "end": 45.34,
+   "para": 5
+  },
+  {
+   "text": "copyright",
+   "start": 45.42,
+   "end": 45.88,
+   "para": 5
+  },
+  {
+   "text": "de",
+   "start": 45.9,
+   "end": 45.96,
+   "para": 5
+  },
+  {
+   "text": "Pokémon,",
+   "start": 46.04,
+   "end": 46.54,
+   "para": 5
+  },
+  {
+   "text": "celui",
+   "start": 46.86,
+   "end": 47.08,
+   "para": 5
+  },
+  {
+   "text": "de",
+   "start": 47.14,
+   "end": 47.2,
+   "para": 5
+  },
+  {
+   "text": "Nintendo,",
+   "start": 47.24,
+   "end": 47.8,
+   "para": 5
+  },
+  {
+   "text": "Creatures",
+   "start": 48.06,
+   "end": 48.72,
+   "para": 5
+  },
+  {
+   "text": "et",
+   "start": 48.76,
+   "end": 48.82,
+   "para": 5
+  },
+  {
+   "text": "Game",
+   "start": 48.9,
+   "end": 49.08,
+   "para": 5
+  },
+  {
+   "text": "Freak.",
+   "start": 49.16,
+   "end": 49.44,
+   "para": 5
+  },
+  {
+   "text": "Selon",
+   "start": 50.32,
+   "end": 50.54,
+   "para": 6
+  },
+  {
+   "text": "le",
+   "start": 50.58,
+   "end": 50.66,
+   "para": 6
+  },
+  {
+   "text": "site",
+   "start": 50.72,
+   "end": 50.88,
+   "para": 6
+  },
+  {
+   "text": "de",
+   "start": 50.9,
+   "end": 50.98,
+   "para": 6
+  },
+  {
+   "text": "Top",
+   "start": 51.04,
+   "end": 51.18,
+   "para": 6
+  },
+  {
+   "text": "Seika",
+   "start": 51.24,
+   "end": 51.48,
+   "para": 6
+  },
+  {
+   "text": "lui-même,",
+   "start": 51.52,
+   "end": 51.96,
+   "para": 6
+  },
+  {
+   "text": "sa",
+   "start": 52.24,
+   "end": 52.32,
+   "para": 6
+  },
+  {
+   "text": "licence",
+   "start": 52.36,
+   "end": 52.7,
+   "para": 6
+  },
+  {
+   "text": "ne",
+   "start": 52.74,
+   "end": 52.82,
+   "para": 6
+  },
+  {
+   "text": "date",
+   "start": 52.86,
+   "end": 53.04,
+   "para": 6
+  },
+  {
+   "text": "que",
+   "start": 53.08,
+   "end": 53.16,
+   "para": 6
+  },
+  {
+   "text": "de",
+   "start": 53.2,
+   "end": 53.3,
+   "para": 6
+  },
+  {
+   "text": "1997.",
+   "start": 53.38,
+   "end": 54.64,
+   "para": 6
+  },
+  {
+   "text": "Le",
+   "start": 55.36,
+   "end": 55.42,
+   "para": 6
+  },
+  {
+   "text": "jeu",
+   "start": 55.46,
+   "end": 55.56,
+   "para": 6
+  },
+  {
+   "text": "de",
+   "start": 55.58,
+   "end": 55.64,
+   "para": 6
+  },
+  {
+   "text": "cartes",
+   "start": 55.66,
+   "end": 55.84,
+   "para": 6
+  },
+  {
+   "text": "officiel,",
+   "start": 55.86,
+   "end": 56.32,
+   "para": 6
+  },
+  {
+   "text": "lui,",
+   "start": 56.44,
+   "end": 56.62,
+   "para": 6
+  },
+  {
+   "text": "existe",
+   "start": 56.86,
+   "end": 57.22,
+   "para": 6
+  },
+  {
+   "text": "depuis",
+   "start": 57.28,
+   "end": 57.62,
+   "para": 6
+  },
+  {
+   "text": "octobre",
+   "start": 57.7,
+   "end": 58.12,
+   "para": 6
+  },
+  {
+   "text": "1996.",
+   "start": 58.26,
+   "end": 59.5,
+   "para": 6
+  },
+  {
+   "text": "Ça",
+   "start": 60.3,
+   "end": 60.38,
+   "para": 7
+  },
+  {
+   "text": "n'empêche",
+   "start": 60.42,
+   "end": 60.8,
+   "para": 7
+  },
+  {
+   "text": "pas",
+   "start": 60.84,
+   "end": 60.92,
+   "para": 7
+  },
+  {
+   "text": "les",
+   "start": 60.96,
+   "end": 61.04,
+   "para": 7
+  },
+  {
+   "text": "collectionneurs",
+   "start": 61.08,
+   "end": 61.62,
+   "para": 7
+  },
+  {
+   "text": "de",
+   "start": 61.66,
+   "end": 61.72,
+   "para": 7
+  },
+  {
+   "text": "s'arracher",
+   "start": 61.86,
+   "end": 62.32,
+   "para": 7
+  },
+  {
+   "text": "les",
+   "start": 62.34,
+   "end": 62.42,
+   "para": 7
+  },
+  {
+   "text": "Dracaufeu",
+   "start": 62.46,
+   "end": 62.9,
+   "para": 7
+  },
+  {
+   "text": "sans",
+   "start": 62.96,
+   "end": 63.06,
+   "para": 7
+  },
+  {
+   "text": "numéro :",
+   "start": 63.1,
+   "end": 63.8,
+   "para": 7
+  },
+  {
+   "text": "jusqu'à",
+   "start": 63.86,
+   "end": 64.16,
+   "para": 7
+  },
+  {
+   "text": "des",
+   "start": 64.2,
+   "end": 64.3,
+   "para": 7
+  },
+  {
+   "text": "dizaines",
+   "start": 64.48,
+   "end": 64.92,
+   "para": 7
+  },
+  {
+   "text": "de",
+   "start": 64.98,
+   "end": 65.06,
+   "para": 7
+  },
+  {
+   "text": "milliers",
+   "start": 65.18,
+   "end": 65.52,
+   "para": 7
+  },
+  {
+   "text": "de",
+   "start": 65.56,
+   "end": 65.6,
+   "para": 7
+  },
+  {
+   "text": "dollars !",
+   "start": 65.64,
+   "end": 66.06,
+   "para": 7
+  },
+  {
+   "text": "Vieilles,",
+   "start": 66.92,
+   "end": 67.28,
+   "para": 8
+  },
+  {
+   "text": "oui.",
+   "start": 67.52,
+   "end": 67.76,
+   "para": 8
+  },
+  {
+   "text": "Les",
+   "start": 68.26,
+   "end": 68.4,
+   "para": 8
+  },
+  {
+   "text": "plus",
+   "start": 68.46,
+   "end": 68.6,
+   "para": 8
+  },
+  {
+   "text": "vieilles,",
+   "start": 68.64,
+   "end": 68.98,
+   "para": 8
+  },
+  {
+   "text": "non.",
+   "start": 69.34,
+   "end": 69.56,
+   "para": 8
+  },
+  {
+   "text": "Et",
+   "start": 70.13,
+   "end": 70.23,
+   "para": 8
+  },
+  {
+   "text": "toi,",
+   "start": 70.29,
+   "end": 70.47,
+   "para": 8
+  },
+  {
+   "text": "tu",
+   "start": 70.77,
+   "end": 70.83,
+   "para": 8
+  },
+  {
+   "text": "étais",
+   "start": 70.89,
+   "end": 71.03,
+   "para": 8
+  },
+  {
+   "text": "tombé",
+   "start": 71.07,
+   "end": 71.27,
+   "para": 8
+  },
+  {
+   "text": "dans",
+   "start": 71.29,
+   "end": 71.37,
+   "para": 8
+  },
+  {
+   "text": "le",
+   "start": 71.41,
+   "end": 71.45,
+   "para": 8
+  },
+  {
+   "text": "piège ?",
+   "start": 71.49,
+   "end": 71.79,
+   "para": 8
+  }
+ ]
+}

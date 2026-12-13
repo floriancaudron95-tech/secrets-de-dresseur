@@ -51,6 +51,19 @@
     "facebook": "2026-12-16T12:00:00+01:00"
    },
    "ai_label": false
+  },
+  {
+   "num": 5,
+   "slug": "ep005-topsun-1995",
+   "category": "cartes",
+   "topic": "topsun-1995",
+   "title": "Les cartes Pokémon « de 1995 »… qui n'en sont pas (Topsun)",
+   "published": {
+    "youtube": "2026-12-19T16:00:00+01:00",
+    "tiktok": "2026-12-19T19:00:00+01:00",
+    "facebook": "2026-12-19T12:00:00+01:00"
+   },
+   "ai_label": true
   }
  ]
 }

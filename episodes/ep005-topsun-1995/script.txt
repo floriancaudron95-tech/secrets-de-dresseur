@@ -1,0 +1,12 @@
+# Secrets de Dresseur — Topsun
+# Balisage : {affiché|prononcé} · [tag] = direction de jeu (non affichée)
+# <0.6> = silence ajouté (secondes) · une ligne = un paragraphe
+[curious] Sur ces cartes Pokémon, il est écrit {1995|mille neuf cent quatre-vingt-quinze}. <0.2> Les plus vieilles du monde ? <0.2> Pas si vite... <0.45>
+On les appelle les cartes {Topsun|Topsonne}. Elles ne viennent pas d'un jeu de cartes, mais d'un fabricant de bonbons japonais : Top {Seika|Séka}. <0.2> Dans chaque paquet, un chewing-gum... et une carte. <0.3>
+Au programme : {150|cent cinquante} Pokémon. <0.15> Tous ceux de la première génération... sauf un. [mischievously] {Mew|Miou} n'est pas de la fête. <0.3>
+Les premières cartes ont un dos bleu. Les suivantes, un dos vert. <0.2> Et certaines sont sorties de l'usine sans leur numéro du Pokédex ! <0.2> Ces erreurs sont aujourd'hui très recherchées. <0.3>
+Alors, d'où vient la légende ? <0.2> De ce petit {1995|mille neuf cent quatre-vingt-quinze}, imprimé sur la carte. <0.3>
+[whispers] Mais ce n'est pas la date d'impression. C'est la date du copyright de Pokémon, celui de Nintendo, Creatures et Game Freak. <0.3>
+Selon le site de Top {Seika|Séka} lui-même, sa licence ne date que de {1997|mille neuf cent quatre-vingt-dix-sept}. <0.2> Le jeu de cartes officiel, lui, existe depuis octobre {1996|mille neuf cent quatre-vingt-seize}. <0.3>
+[excited] Ça n'empêche pas les collectionneurs de s'arracher les Dracaufeu sans numéro : jusqu'à des dizaines de milliers de dollars ! <0.3>
+Vieilles, oui. <0.1> Les plus vieilles, non. <0.15> [playfully] Et toi, tu étais tombé dans le piège ?

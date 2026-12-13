@@ -1,0 +1,316 @@
+{
+ "episode": "ep005",
+ "num": 5,
+ "slug": "ep005-topsun-1995",
+ "title": "Les cartes Pokémon « de 1995 » qui n'en sont pas (Topsun)",
+ "stamp": "LA FAUSSE DATE",
+ "accent": "lagon",
+ "category": "cartes",
+ "fps": 30,
+ "tail": 3.2,
+ "lead": 0.15,
+ "hookEnd": 15,
+ "hits": [
+  7,
+  109,
+  140
+ ],
+ "keywords": {
+  "pokémon": "nom",
+  "topsun": "vedette",
+  "top": "nom",
+  "seika": "nom",
+  "mew": "vedette",
+  "pokédex": "nom",
+  "nintendo": "nom",
+  "creatures": "nom",
+  "game": "nom",
+  "freak": "nom",
+  "dracaufeu": "vedette",
+  "1995": "nombre",
+  "150": "nombre",
+  "1997": "nombre",
+  "1996": "nombre",
+  "octobre": "nombre",
+  "dizaines": "nombre",
+  "milliers": "nombre",
+  "erreurs": "alerte",
+  "légende": "alerte",
+  "copyright": "vedette",
+  "licence": "vedette",
+  "non": "alerte",
+  "piège": "alerte",
+  "bleu": "vedette",
+  "vert": "vedette"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "word": 0,
+   "music": "hook",
+   "type": "hook",
+   "object": "card",
+   "card": {
+    "pokemon": 25,
+    "element": "electrik",
+    "name": "PIKACHU"
+   },
+   "reveal": 2,
+   "text": "© 1995",
+   "textAt": 7
+  },
+  {
+   "id": "vieilles",
+   "word": 8,
+   "music": "secret",
+   "type": "myth",
+   "claim": "Les plus vieilles cartes Pokémon du monde",
+   "verdict": "PAS SI VITE",
+   "at": 13,
+   "pokemon": 25
+  },
+  {
+   "id": "topsun",
+   "word": 16,
+   "music": "context",
+   "type": "place",
+   "bg": "shop",
+   "title": "CARTES TOPSUN",
+   "sub": "Japon",
+   "at": 21
+  },
+  {
+   "id": "bonbons",
+   "word": 22,
+   "music": "context",
+   "type": "place",
+   "bg": "shop",
+   "title": "TOP SEIKA",
+   "sub": "Fabricant de bonbons japonais",
+   "at": 36
+  },
+  {
+   "id": "paquet",
+   "word": 38,
+   "music": "playful",
+   "type": "booster",
+   "color": "#3fc1e0",
+   "open": 40,
+   "reveal": 44,
+   "rare": 1
+  },
+  {
+   "id": "cent50",
+   "word": 46,
+   "music": "build",
+   "type": "counter",
+   "value": 150,
+   "suffix": " POKÉMON",
+   "label": "La première génération…",
+   "at": 48,
+   "until": 49,
+   "pokemon": 25,
+   "source": "Source : Bulbapedia",
+   "sourceAt": 50
+  },
+  {
+   "id": "mew",
+   "word": 56,
+   "music": "secret",
+   "type": "pokemon",
+   "pokemon": 151,
+   "silhouette": true,
+   "reveal": 58,
+   "label": "MEW",
+   "role": "Absent des cartes Topsun"
+  },
+  {
+   "id": "dos",
+   "word": 64,
+   "music": "playful",
+   "type": "compare",
+   "title": "DEUX DOS",
+   "items": [
+    {
+     "pokemon": 7,
+     "label": "DOS BLEU",
+     "at": 69
+    },
+    {
+     "pokemon": 1,
+     "label": "DOS VERT",
+     "at": 74
+    }
+   ]
+  },
+  {
+   "id": "sansnum",
+   "word": 76,
+   "music": "build",
+   "type": "card",
+   "pokemon": 6,
+   "element": "feu",
+   "name": "DRACAUFEU",
+   "flip": 77,
+   "stamps": [
+    {
+     "text": "N° ???",
+     "at": 84
+    }
+   ]
+  },
+  {
+   "id": "erreur",
+   "word": 87,
+   "music": "build",
+   "type": "card",
+   "pokemon": 6,
+   "element": "feu",
+   "name": "DRACAUFEU",
+   "flip": false,
+   "stamps": [
+    {
+     "text": "ERREUR RECHERCHÉE",
+     "at": 88,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "legende",
+   "word": 93,
+   "music": "slow",
+   "type": "place",
+   "bg": "night",
+   "title": "LA LÉGENDE",
+   "sub": "D'où vient-elle ?",
+   "at": 93
+  },
+  {
+   "id": "date",
+   "word": 98,
+   "music": "secret",
+   "type": "card",
+   "pokemon": 25,
+   "element": "electrik",
+   "name": "PIKACHU",
+   "flip": false,
+   "stamps": [
+    {
+     "text": "© 1995",
+     "at": 101
+    }
+   ]
+  },
+  {
+   "id": "faux",
+   "word": 106,
+   "music": "glitch",
+   "type": "myth",
+   "bg": "office",
+   "claim": "1995 = date d'impression",
+   "verdict": "FAUX",
+   "at": 109
+  },
+  {
+   "id": "copyright",
+   "word": 120,
+   "music": "context",
+   "type": "place",
+   "bg": "office",
+   "title": "© POKÉMON",
+   "sub": "Nintendo · Creatures · Game Freak",
+   "at": 120
+  },
+  {
+   "id": "licence",
+   "word": 127,
+   "music": "context",
+   "type": "place",
+   "bg": "office",
+   "title": "LICENCE : 1997",
+   "sub": "Selon le site de Top Seika",
+   "at": 140,
+   "source": "Source : Bulbapedia",
+   "sourceAt": 131
+  },
+  {
+   "id": "plusvieux",
+   "word": 141,
+   "music": "build",
+   "type": "compare",
+   "title": "LE PLUS ANCIEN ?",
+   "items": [
+    {
+     "pokemon": 25,
+     "label": "TOPSUN",
+     "value": "1997",
+     "at": 141
+    },
+    {
+     "pokemon": 6,
+     "label": "JEU OFFICIEL",
+     "value": "OCT. 1996",
+     "at": 149
+    }
+   ]
+  },
+  {
+   "id": "slab",
+   "word": 151,
+   "music": "hype",
+   "type": "card",
+   "pokemon": 6,
+   "element": "feu",
+   "name": "DRACAUFEU",
+   "flip": false,
+   "slab": {
+    "label": "PSA",
+    "grade": "10"
+   },
+   "slabAt": 157,
+   "stamps": [
+    {
+     "text": "SANS N°",
+     "at": 160,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "prix",
+   "word": 162,
+   "music": "hype",
+   "type": "counter",
+   "value": 10000,
+   "prefix": "+ ",
+   "suffix": " $",
+   "label": "Dracaufeu sans numéro, noté 10",
+   "at": 164,
+   "until": 166,
+   "coins": true,
+   "source": "Heritage Auctions, déc. 2025",
+   "sourceAt": 165
+  },
+  {
+   "id": "outro",
+   "word": 169,
+   "music": "outro",
+   "type": "outro",
+   "question": "Et toi, tu étais tombé dans le piège ?",
+   "card": 175,
+   "pokemon": 25,
+   "verdict": "PAS LES PLUS VIEILLES"
+  }
+ ],
+ "thumbnail": {
+  "pokemon": 25,
+  "lines": [
+   "LES CARTES",
+   "DE 1995 ?",
+   "PAS VRAIMENT"
+  ],
+  "banner": "Le secret des cartes TOPSUN",
+  "bannerHighlight": "TOPSUN"
+ }
+}

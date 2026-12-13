@@ -1,0 +1,35 @@
+{
+ "transcript": "Sur ces cartes Pokémon, il est écrit 1995. Les plus vieilles du monde ? Pas si vite. On les appelle les cartes Topson. Elles ne viennent pas d'un jeu de cartes, mais d'un fabricant de bonbons japonais, Topseka. Dans chaque paquet, un chewing-gum et une carte. Au programme, 150 Pokémon. Tous ceux de la première génération, sauf un. Mew n'est pas de la fête. Les premières cartes ont un dos bleu, les suivantes, un dos vert et certaines sont sorties de l'usine sans leur numéro du Pokédex. Ces erreurs sont aujourd'hui très recherchées. Alors, d'où vient la légende ? De ce petit 1995 imprimé sur la carte. Mais ce n'est pas la date d'impression. C'est la date du copyright de Pokémon, celui de Nintendo, Creatures et Game Freak. Selon le site de Topseka lui-même, sa licence ne date que de 1997. Le jeu de cartes officiel, lui, existe depuis octobre 1996. Ça n'empêche pas les collectionneurs de s'arracher les Dracaufeu sans numéro, jusqu'à des dizaines de milliers de dollars. Vieilles, oui. Les plus vieilles, non. Et toi, tu étais tombé dans le piège ?",
+ "ratio": 0.9782608695652174,
+ "diffs": [
+  [
+   "replace",
+   [
+    "topsun"
+   ],
+   [
+    "topson"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "top",
+    "seika"
+   ],
+   [
+    "topseka"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "top",
+    "seika"
+   ],
+   [
+    "topseka"
+   ]
+  ]
+ ]
+}
