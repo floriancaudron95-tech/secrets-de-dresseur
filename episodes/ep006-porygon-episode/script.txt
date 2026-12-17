@@ -1,0 +1,15 @@
+# Secrets de Dresseur — L'épisode Porygon
+# Balisage : {affiché|prononcé} · [tag] = direction de jeu (non affichée)
+# <0.6> = silence ajouté (secondes) · une ligne = un paragraphe
+[curious] Le {16|seize} décembre {1997|mille neuf cent quatre-vingt-dix-sept}, un épisode de Pokémon envoie des centaines d'enfants à l'hôpital. <0.45>
+Ce soir-là, au Japon, la chaîne {TV Tokyo|Tévé Tokyo} diffuse l'épisode {38|trente-huit} de {l'animé|l'anime} : « Le soldat électrique Porygon ». <0.3>
+Sacha et ses amis sont aspirés dans un ordinateur, le monde de Porygon, un Pokémon fait de données. <0.3>
+Vers {18|dix-huit} heures {50,|cinquante,} Pikachu lance une attaque Tonnerre sur des missiles. <0.2> L'explosion fait clignoter l'écran en rouge et en bleu, très vite, pendant quelques secondes. <0.3>
+[whispers] Devant leur télé, des enfants ont des vertiges, des nausées... <0.2> certains font des convulsions. <0.3>
+[excited] Plus de {600|six cents} enfants sont emmenés à l'hôpital ! <0.3> Les médecins parlent d'épilepsie photosensible : des crises déclenchées par des lumières qui clignotent. <0.3>
+L'affaire fait la une. <0.2> {L'animé|L'anime} disparaît des écrans pendant environ quatre mois, jusqu'au {16|seize} avril {1998|mille neuf cent quatre-vingt-dix-huit}. <0.3>
+Depuis, au Japon, les images rouges ne doivent plus clignoter plus de trois fois par seconde. <0.3>
+[mischievously] Et l'épisode ? <0.2> Plus jamais diffusé, nulle part dans le monde. <0.3>
+Le plus injuste, c'est pour Porygon. <0.2> C'est Pikachu qui a provoqué les flashs... et pourtant, Porygon et ses évolutions n'ont plus jamais eu de vrai rôle dans {l'animé.|l'anime.} <0.2> Juste quelques apparitions {éclairs.|éclair.} <0.3>
+[curious] Des chercheurs ont même avancé une hypothèse : une partie des malaises viendrait d'une peur collective, nourrie par les reportages. <0.3>
+[playfully] Pauvre Porygon. <0.15> Et toi, tu savais que cet épisode était banni ?

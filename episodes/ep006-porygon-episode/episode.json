@@ -1,0 +1,312 @@
+{
+ "episode": "ep006",
+ "num": 6,
+ "slug": "ep006-porygon-episode",
+ "title": "L'épisode Pokémon banni qui a envoyé des enfants à l'hôpital (Porygon)",
+ "stamp": "L'ÉPISODE BANNI",
+ "accent": "violet",
+ "category": "anime",
+ "fps": 30,
+ "tail": 3.2,
+ "lead": 0.15,
+ "hookEnd": 13,
+ "hits": [
+  13,
+  90,
+  143
+ ],
+ "keywords": {
+  "pokémon": "nom",
+  "porygon": "vedette",
+  "pikachu": "vedette",
+  "sacha": "nom",
+  "tokyo": "nom",
+  "japon": "nom",
+  "tonnerre": "vedette",
+  "1997": "nombre",
+  "1998": "nombre",
+  "16": "nombre",
+  "38": "nombre",
+  "600": "nombre",
+  "18": "nombre",
+  "50": "nombre",
+  "quatre": "nombre",
+  "trois": "nombre",
+  "centaines": "nombre",
+  "l'hôpital": "alerte",
+  "convulsions": "alerte",
+  "épilepsie": "alerte",
+  "d'épilepsie": "alerte",
+  "rouge": "alerte",
+  "bleu": "vedette",
+  "jamais": "alerte",
+  "injuste": "alerte",
+  "hypothèse": "vedette",
+  "banni": "alerte",
+  "flashs": "alerte"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "word": 0,
+   "music": "hook",
+   "type": "hook",
+   "object": "pokemon",
+   "pokemon": 137,
+   "reveal": 7,
+   "text": "16/12/1997",
+   "textAt": 1
+  },
+  {
+   "id": "hopital",
+   "word": 8,
+   "music": "secret",
+   "type": "place",
+   "bg": "city",
+   "title": "À L'HÔPITAL",
+   "sub": "Des centaines d'enfants",
+   "at": 10
+  },
+  {
+   "id": "tvtokyo",
+   "word": 14,
+   "music": "context",
+   "type": "tv",
+   "pokemon": 137,
+   "at": 18,
+   "title": "TV TOKYO",
+   "sub": "16 décembre 1997"
+  },
+  {
+   "id": "ep38",
+   "word": 26,
+   "music": "context",
+   "type": "tv",
+   "pokemon": 137,
+   "at": 26,
+   "title": "ÉPISODE 38",
+   "sub": "Le soldat électrique Porygon"
+  },
+  {
+   "id": "ordi",
+   "word": 30,
+   "music": "context",
+   "type": "place",
+   "bg": "lab",
+   "title": "DANS L'ORDINATEUR",
+   "sub": "Sacha et ses amis",
+   "at": 35
+  },
+  {
+   "id": "porygon",
+   "word": 39,
+   "music": "playful",
+   "type": "pokemon",
+   "pokemon": 137,
+   "bg": "lab",
+   "reveal": 42,
+   "label": "PORYGON",
+   "role": "Un Pokémon fait de données"
+  },
+  {
+   "id": "tonnerre",
+   "word": 48,
+   "music": "build",
+   "type": "pokemon",
+   "pokemon": 25,
+   "bg": "night",
+   "reveal": 52,
+   "label": "PIKACHU",
+   "role": "Tonnerre · vers 18 h 50"
+  },
+  {
+   "id": "flashs",
+   "word": 60,
+   "music": "build",
+   "type": "tv",
+   "pokemon": 25,
+   "at": 60,
+   "title": "ROUGE ET BLEU",
+   "sub": "Pendant quelques secondes"
+  },
+  {
+   "id": "devant",
+   "word": 74,
+   "music": "slow",
+   "type": "tv",
+   "pokemon": 25,
+   "at": 74,
+   "title": "VERTIGES, NAUSÉES",
+   "sub": "Et parfois des convulsions"
+  },
+  {
+   "id": "cent",
+   "word": 84,
+   "music": "hype",
+   "type": "counter",
+   "value": 600,
+   "prefix": "+ ",
+   "suffix": " ENFANTS",
+   "label": "Emmenés à l'hôpital",
+   "at": 88,
+   "until": 91,
+   "pokemon": 25,
+   "source": "Sources : Bulbapedia · Mental Floss",
+   "sourceAt": 90
+  },
+  {
+   "id": "epilepsie",
+   "word": 96,
+   "music": "secret",
+   "type": "place",
+   "bg": "lab",
+   "title": "ÉPILEPSIE",
+   "sub": "Photosensible",
+   "at": 99
+  },
+  {
+   "id": "une",
+   "word": 109,
+   "music": "context",
+   "type": "place",
+   "bg": "city",
+   "title": "À LA UNE",
+   "sub": "Pokémon Shock",
+   "at": 110
+  },
+  {
+   "id": "pause",
+   "word": 117,
+   "music": "slow",
+   "type": "counter",
+   "value": 4,
+   "prefix": "≈ ",
+   "suffix": " MOIS",
+   "label": "Retour le 16 avril 1998",
+   "at": 118,
+   "until": 120,
+   "pokemon": 25
+  },
+  {
+   "id": "regles",
+   "word": 125,
+   "music": "context",
+   "type": "counter",
+   "value": 3,
+   "prefix": "MAX ",
+   "suffix": " / S",
+   "label": "Clignotements d'images rouges",
+   "at": 134,
+   "until": 137,
+   "pokemon": 25
+  },
+  {
+   "id": "jamais",
+   "word": 141,
+   "music": "secret",
+   "type": "myth",
+   "claim": "L'épisode a été rediffusé",
+   "verdict": "JAMAIS",
+   "at": 143,
+   "pokemon": 137
+  },
+  {
+   "id": "injuste",
+   "word": 151,
+   "music": "slow",
+   "type": "pokemon",
+   "pokemon": 137,
+   "bg": "night",
+   "reveal": 155,
+   "label": "PORYGON",
+   "role": "Le grand perdant"
+  },
+  {
+   "id": "coupable",
+   "word": 157,
+   "music": "playful",
+   "type": "pokemon",
+   "pokemon": 25,
+   "bg": "room",
+   "reveal": 158,
+   "label": "PIKACHU",
+   "role": "L'auteur des flashs"
+  },
+  {
+   "id": "famille",
+   "word": 166,
+   "music": "slow",
+   "type": "compare",
+   "title": "PLUS DE VRAI RÔLE",
+   "items": [
+    {
+     "pokemon": 137,
+     "label": "PORYGON",
+     "at": 166
+    },
+    {
+     "pokemon": 233,
+     "label": "PORYGON2",
+     "at": 169
+    },
+    {
+     "pokemon": 474,
+     "label": "PORYGON-Z",
+     "at": 171
+    }
+   ]
+  },
+  {
+   "id": "eclairs",
+   "word": 179,
+   "music": "playful",
+   "type": "tv",
+   "pokemon": 137,
+   "at": 179,
+   "title": "APPARITIONS ÉCLAIRS",
+   "sub": "Quelques secondes à l'écran"
+  },
+  {
+   "id": "chercheurs",
+   "word": 183,
+   "music": "secret",
+   "type": "place",
+   "bg": "lab",
+   "title": "UNE HYPOTHÈSE",
+   "sub": "Avancée par des chercheurs",
+   "at": 186
+  },
+  {
+   "id": "peur",
+   "word": 190,
+   "music": "secret",
+   "type": "myth",
+   "bg": "office",
+   "claim": "Une partie des malaises : une peur collective",
+   "verdict": "HYPOTHÈSE",
+   "at": 194,
+   "source": "Radford & Bartholomew, 2001",
+   "sourceAt": 196
+  },
+  {
+   "id": "outro",
+   "word": 202,
+   "music": "outro",
+   "type": "outro",
+   "question": "Et toi, tu savais que cet épisode était banni ?",
+   "card": 207,
+   "pokemon": 137,
+   "verdict": "JAMAIS REDIFFUSÉ"
+  }
+ ],
+ "thumbnail": {
+  "pokemon": 137,
+  "lines": [
+   "L'ÉPISODE",
+   "POKÉMON",
+   "BANNI"
+  ],
+  "banner": "Le secret de l'épisode PORYGON",
+  "bannerHighlight": "PORYGON"
+ }
+}
