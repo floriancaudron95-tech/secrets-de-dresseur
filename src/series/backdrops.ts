@@ -94,11 +94,11 @@ export function office(c: Ctx, f: number, sign = '') {
 }
 
 /** Petite boutique de cartes : étagères de boosters, vitrine, vendeur. */
-export function shop(c: Ctx, f: number, a: Accent) {
+export function shop(c: Ctx, f: number, a: Accent, sign = '') {
   rect(c, 0, 0, 180, 150, '#4a3070');
   for (let x = 0; x < 180; x += 12) rect(c, x, 0, 1, 150, '#55387e');
   rbox(c, 40, 6, 100, 16, C.or, C.nuit);
-  pixTextC(c, 'CARTES', 90, 11, C.nuit);
+  pixTextC(c, (sign || 'CARTES').slice(0, 12), 90, 11, C.nuit);
   const packs = [a.main, C.rouge, C.lagon, C.herbe, C.or, C.violet];
   for (let row = 0; row < 3; row++) {
     const y = 32 + row * 36;
@@ -215,7 +215,7 @@ export function backdrop(c: Ctx, name: string, f: number, a: Accent, opt: {scrol
     case 'sea': return sea(c, f);
     case 'night': return night(c, f);
     case 'office': return office(c, f, opt.sign);
-    case 'shop': return shop(c, f, a);
+    case 'shop': return shop(c, f, a, opt.sign);
     case 'room': return room(c, f, opt.screen);
     case 'stage': return stage(c, f, a, opt.sign);
     case 'lab': return lab(c, f);

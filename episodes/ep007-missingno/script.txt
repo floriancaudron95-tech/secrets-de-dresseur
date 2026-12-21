@@ -1,0 +1,15 @@
+# Secrets de Dresseur — MissingNo.
+# Balisage : {affiché|prononcé} · [tag] = direction de jeu (non affichée)
+# <0.6> = silence ajouté (secondes) · une ligne = un paragraphe
+[curious] Dans Pokémon Rouge et Bleu, un Pokémon qui n'existe pas pouvait apparaître... <0.2> et multiplier tes objets. <0.45>
+Son nom : {MissingNo.|Missing-Nô}, pour « missing number » en anglais : le numéro manquant. <0.3>
+La recette est célèbre. <0.2> À Jadielle, tu parles au vieil homme qui te montre comment capturer un Pokémon. <0.2> Puis tu voles jusqu'à {Cramois'Île|Cramoisile}, et tu surfes le long de la côte est. <0.3>
+[whispers] Et là, un combat surgit contre une forme pixelisée en L... <0.2> de type Oiseau, un type qui n'existe pas. <0.3>
+Pourquoi ? <0.2> Pendant la démonstration, ton nom est copié là où le jeu range la liste des Pokémon sauvages. <0.2> Et comme cette côte n'a pas de liste à elle, le jeu lit... ton nom ! <0.3>
+Selon ses lettres, tu tombes sur des Pokémon de très haut niveau... ou sur {MissingNo.|Missing-Nô}. <0.3>
+[excited] Le jackpot : après la rencontre, le sixième objet de ton sac gagne {128|cent vingt-huit} exemplaires ! <0.2> Beaucoup de joueurs s'en servaient pour multiplier les Super Bonbons. <0.3>
+Mais il y a un prix. <0.2> Le Panthéon, où sont gardées tes équipes victorieuses, est corrompu, et les graphismes peuvent se brouiller. <0.3>
+[mischievously] En mai {1999|mille neuf cent quatre-vingt-dix-neuf}, le magazine Nintendo Power prévient même : le moindre contact pourrait effacer ta partie ! <0.3>
+Ça n'a pas empêché magazines et guides de publier l'astuce. <0.3>
+Dernier secret : dans les versions japonaises d'origine, impossible de le croiser de cette façon. <0.3>
+[playfully] Et toi, tu as déjà osé surfer à {Cramois'Île|Cramoisile} ?

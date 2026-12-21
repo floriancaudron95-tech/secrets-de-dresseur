@@ -1,0 +1,277 @@
+{
+ "episode": "ep007",
+ "num": 7,
+ "slug": "ep007-missingno",
+ "title": "MissingNo., le Pokémon qui n'existe pas (et qui multipliait tes objets)",
+ "stamp": "LE BUG CÉLÈBRE",
+ "accent": "ocean",
+ "category": "jeux",
+ "fps": 30,
+ "tail": 3.2,
+ "lead": 0.15,
+ "hookEnd": 15,
+ "hits": [
+  18,
+  138,
+  185
+ ],
+ "keywords": {
+  "pokémon": "nom",
+  "missingno.": "vedette",
+  "missingno.,": "vedette",
+  "missingno..": "vedette",
+  "jadielle": "nom",
+  "cramois'île": "nom",
+  "rouge": "nom",
+  "bleu": "nom",
+  "oiseau": "alerte",
+  "nom": "vedette",
+  "128": "nombre",
+  "1999": "nombre",
+  "sixième": "nombre",
+  "super": "vedette",
+  "bonbons": "vedette",
+  "panthéon": "nom",
+  "corrompu": "alerte",
+  "effacer": "alerte",
+  "nintendo": "nom",
+  "power": "nom",
+  "japonaises": "nom",
+  "jackpot": "vedette",
+  "prix": "alerte",
+  "n'existe": "alerte"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "word": 0,
+   "music": "hook",
+   "type": "hook",
+   "object": "console",
+   "pokemon": 131,
+   "glitch": 8,
+   "text": "ROUGE · BLEU",
+   "textAt": 2
+  },
+  {
+   "id": "objets",
+   "word": 12,
+   "music": "secret",
+   "type": "console",
+   "screen": "menu",
+   "lines": [
+    "OBJETS",
+    "× ???"
+   ],
+   "at": 13
+  },
+  {
+   "id": "nom",
+   "word": 16,
+   "music": "glitch",
+   "type": "console",
+   "screen": "text",
+   "lines": [
+    "MISSING",
+    "NO."
+   ],
+   "at": 18
+  },
+  {
+   "id": "jadielle",
+   "word": 27,
+   "music": "context",
+   "type": "place",
+   "bg": "city",
+   "title": "JADIELLE",
+   "sub": "Le vieil homme",
+   "at": 32
+  },
+  {
+   "id": "surf",
+   "word": 45,
+   "music": "playful",
+   "type": "pokemon",
+   "pokemon": 131,
+   "bg": "sea",
+   "reveal": 52,
+   "label": "SURF",
+   "role": "Côte est de Cramois'Île"
+  },
+  {
+   "id": "combat",
+   "word": 59,
+   "music": "glitch",
+   "type": "console",
+   "screen": "glitch",
+   "at": 62
+  },
+  {
+   "id": "oiseau",
+   "word": 70,
+   "music": "secret",
+   "type": "myth",
+   "claim": "Type OISEAU",
+   "verdict": "N'EXISTE PAS",
+   "at": 76
+  },
+  {
+   "id": "pourquoi",
+   "word": 78,
+   "music": "build",
+   "type": "place",
+   "bg": "lab",
+   "title": "POURQUOI ?",
+   "sub": "La démonstration du vieil homme",
+   "at": 79
+  },
+  {
+   "id": "liste",
+   "word": 86,
+   "music": "build",
+   "type": "console",
+   "screen": "menu",
+   "lines": [
+    "LISTE",
+    "TON NOM"
+   ],
+   "at": 92
+  },
+  {
+   "id": "cote",
+   "word": 96,
+   "music": "secret",
+   "type": "place",
+   "bg": "sea",
+   "title": "CÔTE SANS LISTE",
+   "sub": "Le jeu lit ton nom",
+   "at": 108
+  },
+  {
+   "id": "lettres",
+   "word": 111,
+   "music": "build",
+   "type": "compare",
+   "title": "SELON TON NOM",
+   "items": [
+    {
+     "label": "POKÉMON",
+     "value": "TRÈS HAUT NIV.",
+     "at": 117
+    },
+    {
+     "label": "MISSINGNO.",
+     "value": "???",
+     "at": 124
+    }
+   ]
+  },
+  {
+   "id": "jackpot",
+   "word": 126,
+   "music": "hype",
+   "type": "counter",
+   "value": 128,
+   "prefix": "+ ",
+   "suffix": " OBJETS",
+   "label": "Le 6e objet du sac",
+   "at": 137,
+   "until": 139,
+   "coins": true,
+   "source": "Sources : Bulbapedia · TCRF",
+   "sourceAt": 138
+  },
+  {
+   "id": "bonbons",
+   "word": 140,
+   "music": "hype",
+   "type": "place",
+   "bg": "shop",
+   "title": "SUPER BONBONS",
+   "sub": "Multipliés en masse",
+   "at": 148,
+   "sign": "OBJETS"
+  },
+  {
+   "id": "pantheon",
+   "word": 150,
+   "music": "slow",
+   "type": "place",
+   "bg": "stage",
+   "title": "LE PANTHÉON",
+   "sub": "Tes équipes victorieuses",
+   "at": 157
+  },
+  {
+   "id": "corrompu",
+   "word": 164,
+   "music": "glitch",
+   "type": "console",
+   "screen": "glitch",
+   "at": 165
+  },
+  {
+   "id": "magazine",
+   "word": 172,
+   "music": "context",
+   "type": "place",
+   "bg": "office",
+   "title": "NINTENDO POWER",
+   "sub": "Mai 1999",
+   "at": 177
+  },
+  {
+   "id": "avertissement",
+   "word": 181,
+   "music": "secret",
+   "type": "myth",
+   "bg": "office",
+   "claim": "Le moindre contact peut effacer ta partie",
+   "verdict": "ATTENTION",
+   "at": 185,
+   "source": "Nintendo Power, mai 1999",
+   "sourceAt": 183
+  },
+  {
+   "id": "guides",
+   "word": 188,
+   "music": "playful",
+   "type": "place",
+   "bg": "shop",
+   "title": "GUIDES ET MAGAZINES",
+   "sub": "L'astuce publiée quand même",
+   "at": 192,
+   "sign": "PRESSE"
+  },
+  {
+   "id": "japon",
+   "word": 198,
+   "music": "secret",
+   "type": "place",
+   "bg": "city",
+   "title": "VERSIONS JAPONAISES",
+   "sub": "Impossible par cette méthode",
+   "at": 203
+  },
+  {
+   "id": "outro",
+   "word": 212,
+   "music": "outro",
+   "type": "outro",
+   "question": "Et toi, tu as déjà osé surfer à Cramois'Île ?",
+   "card": 220,
+   "pokemon": 131,
+   "verdict": "LE NUMÉRO MANQUANT"
+  }
+ ],
+ "thumbnail": {
+  "pokemon": 131,
+  "lines": [
+   "LE POKÉMON",
+   "QUI N'EXISTE",
+   "PAS"
+  ],
+  "banner": "Le secret de MISSINGNO.",
+  "bannerHighlight": "MISSINGNO."
+ }
+}

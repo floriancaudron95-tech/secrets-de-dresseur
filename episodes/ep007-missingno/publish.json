@@ -1,0 +1,37 @@
+{
+ "youtube": {
+  "title": "MissingNo., le Pokémon qui n'existe pas (et qui multipliait tes objets) #shorts",
+  "text": "Dans Pokémon Rouge et Bleu, après la démonstration de capture du vieil homme de Jadielle, il suffisait de surfer le long de la côte est de Cramois'Île pour croiser MissingNo., le « numéro manquant » : une forme pixelisée en L, de type Oiseau. La raison : le jeu y lit ton nom comme liste de Pokémon sauvages. Après la rencontre, le sixième objet du sac gagne 128 exemplaires… mais le Panthéon est corrompu. En mai 1999, Nintendo Power prévenait que le moindre contact pouvait effacer ta partie. Dans les versions japonaises d'origine, cette méthode ne marche pas.\n\nEt toi, tu as déjà osé surfer à Cramois'Île ? 👇\n\n📚 Sources : Bulbapedia (Old man glitch, MissingNo.) · The Cutting Room Floor · Wikipédia (MissingNo.) · Kotaku · Giant Bomb · Den of Geek.\n\nPokémon © Nintendo / Creatures / GAME FREAK. Vidéo de fan indépendante, non affiliée.\nSecrets de Dresseur.\n#pokemon #missingno #shorts"
+ },
+ "tiktok": {
+  "text": "Un Pokémon qui n'existe pas… et qui multipliait tes objets 👾 Le bug le plus célèbre de Pokémon Rouge et Bleu. Un secret de dresseur 🃏\nEt toi, tu as déjà osé surfer à Cramois'Île ? 👇\n\n#pokemon #missingno #pokemonrouge #pokemonbleu #glitch #gameboy #retrogaming #nostalgie #pixelart #anecdote #lesaviezvous #secretsdedresseur"
+ },
+ "facebook": {
+  "text": "Un Pokémon qui n'existe pas… et qui multipliait tes objets 👾 Le bug le plus célèbre de Pokémon Rouge et Bleu. Un secret de dresseur 🃏\nEt toi, tu as déjà osé surfer à Cramois'Île ? 👇\n\n📚 Sources : Bulbapedia (Old man glitch, MissingNo.) · The Cutting Room Floor · Wikipédia (MissingNo.) · Kotaku · Giant Bomb · Den of Geek.\nPokémon © Nintendo / Creatures / GAME FREAK. Vidéo de fan indépendante, non affiliée.\n\n#pokemon #missingno #pokemonrouge #pokemonbleu #glitch #gameboy #retrogaming #nostalgie #pixelart #anecdote #lesaviezvous #secretsdedresseur"
+ },
+ "coverMs": 3200,
+ "sources": [
+  {"name": "Bulbapedia — Old man glitch", "url": "https://bulbapedia.bulbagarden.net/wiki/Old_man_glitch"},
+  {"name": "Wikipédia — MissingNo.", "url": "https://en.wikipedia.org/wiki/MissingNo."},
+  {"name": "The Cutting Room Floor — Pokémon Red and Blue/MissingNo.", "url": "https://tcrf.net/Pok%C3%A9mon_Red_and_Blue/MissingNo."},
+  {"name": "Kotaku — Pokémon's famous MissingNo. glitch, explained", "url": "https://kotaku.com/pokemons-famous-missingno-glitch-explained-1653929141"},
+  {"name": "Kotaku — How to do the MissingNo. glitch in Pokémon Red and Blue", "url": "https://kotaku.com/how-to-do-the-missingno-glitch-in-pokemon-red-and-blue-1761583087"},
+  {"name": "Giant Bomb — MissingNo.", "url": "https://giantbomb.com/missingno/3005-871/"},
+  {"name": "Den of Geek — Chasing Mew: How the world became obsessed with Pokémon", "url": "https://www.denofgeek.com/games/chasing-mew-how-the-world-became-obsessed-with-pokemon/"},
+  {"name": "Smogon — Inside the ROM: MissingNo. and glitch Pokémon", "url": "https://smogon.com/smog/issue27/glitch"},
+  {"name": "Vice — Pokémon Red and Blue's biggest glitch", "url": "https://www.vice.com/en/article/pokemon-red-and-blues-biggest-glitch-was-discovered-27-years-ago/"}
+ ],
+ "facts": [
+  {"claim": "MissingNo. apparaît dans Pokémon Rouge et Bleu ; son nom abrège « missing number »", "sources": ["Wikipédia", "Kotaku", "Smogon"]},
+  {"claim": "Méthode : démonstration du vieil homme de Jadielle, vol vers Cramois'Île, surf le long de la côte est", "sources": ["Bulbapedia", "Wikipédia", "Kotaku"]},
+  {"claim": "Sprite en forme de L inversé, type Oiseau (type inexistant)", "sources": ["Wikipédia", "Smogon", "Know Your Meme"]},
+  {"claim": "Le nom du joueur est stocké là où le jeu lit les Pokémon sauvages ; la côte n'a pas de données propres", "sources": ["Wikipédia", "Giant Bomb", "TCRF"]},
+  {"claim": "Les lettres du nom déterminent les rencontres (Pokémon de haut niveau ou MissingNo.)", "sources": ["Giant Bomb", "Wikipédia"]},
+  {"claim": "Le 6e objet du sac gagne 128 exemplaires après la rencontre", "sources": ["Wikipédia", "TCRF", "PokeCommunity"]},
+  {"claim": "Utilisé pour multiplier les Super Bonbons", "sources": ["Kotaku", "Vice"]},
+  {"claim": "Le Panthéon (Hall of Fame) est corrompu, graphismes brouillés", "sources": ["Wikipédia", "PokeCommunity"]},
+  {"claim": "Nintendo Power (mai 1999) avertit qu'un contact pourrait effacer la partie", "sources": ["Wikipédia", "Den of Geek"]},
+  {"claim": "L'astuce a quand même été publiée dans des magazines et guides", "sources": ["Wikipédia", "Den of Geek"]},
+  {"claim": "Méthode absente des versions japonaises Rouge, Vert et Bleu", "sources": ["Bulbapedia", "TCRF"]}
+ ]
+}

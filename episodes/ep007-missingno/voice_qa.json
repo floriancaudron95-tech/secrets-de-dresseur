@@ -1,0 +1,15 @@
+{
+ "transcript": "Dans « Pokémon Rouge et Bleu », un Pokémon qui n'existe pas pouvait apparaître et multiplier tes objets. Son nom : MissingNo, pour « Missing Number » en anglais, le numéro manquant. La recette est célèbre. À Jadielle, tu parles au vieil homme qui te montre comment capturer un Pokémon. Puis, tu voles jusqu'à Cramois'île et tu surfes le long de la côte est. Et là, un combat surgit contre une forme pixelisée en L, de type Oiseau, un type qui n'existe pas. Pourquoi ? Pendant la démonstration, ton nom est copié là où le jeu range la liste des Pokémon sauvages. Et comme cette côte n'a pas de liste à elle, le jeu lit ton nom. Selon ces lettres, tu tombes sur des Pokémon de très haut niveau ou sur MissingNo. Le jackpot ! Après la rencontre, le sixième objet de ton sac gagne 128 exemplaires. Beaucoup de joueurs s'en servaient pour multiplier les super bonbons. Mais il y a un prix. Le Panthéon, où sont gardées tes équipes victorieuses, est corrompu et les graphismes peuvent se brouiller. En mai 1999, le magazine « Nintendo Power » prévient même : « Le moindre contact pourrait effacer ta partie. » Ça n'a pas empêché magazines et guides de publier l'astuce. Dernier secret : dans les versions japonaises d'origine, impossible de le croiser de cette façon. Et toi, tu as déjà osé surfer à Cramois'île ?",
+ "ratio": 0.995475113122172,
+ "diffs": [
+  [
+   "replace",
+   [
+    "ses"
+   ],
+   [
+    "ces"
+   ]
+  ]
+ ]
+}
