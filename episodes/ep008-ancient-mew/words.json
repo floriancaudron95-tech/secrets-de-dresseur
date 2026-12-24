@@ -1,0 +1,1093 @@
+{
+ "duration": 69.28,
+ "model": "eleven_v4",
+ "voice": "Florian",
+ "settings": {
+  "stability": 0.3,
+  "similarity_boost": 1.0
+ },
+ "seed": 151,
+ "pauses_added": 4.35,
+ "words": [
+  {
+   "text": "En",
+   "start": 0.1,
+   "end": 0.16,
+   "para": 0
+  },
+  {
+   "text": "2000,",
+   "start": 0.22,
+   "end": 0.88,
+   "para": 0
+  },
+  {
+   "text": "aux",
+   "start": 0.92,
+   "end": 1.04,
+   "para": 0
+  },
+  {
+   "text": "États-Unis,",
+   "start": 1.08,
+   "end": 1.62,
+   "para": 0
+  },
+  {
+   "text": "un",
+   "start": 1.92,
+   "end": 2.0,
+   "para": 0
+  },
+  {
+   "text": "billet",
+   "start": 2.06,
+   "end": 2.26,
+   "para": 0
+  },
+  {
+   "text": "de",
+   "start": 2.3,
+   "end": 2.36,
+   "para": 0
+  },
+  {
+   "text": "cinéma",
+   "start": 2.44,
+   "end": 2.76,
+   "para": 0
+  },
+  {
+   "text": "pouvait",
+   "start": 2.84,
+   "end": 3.04,
+   "para": 0
+  },
+  {
+   "text": "te",
+   "start": 3.08,
+   "end": 3.14,
+   "para": 0
+  },
+  {
+   "text": "rapporter",
+   "start": 3.2,
+   "end": 3.56,
+   "para": 0
+  },
+  {
+   "text": "une",
+   "start": 3.6,
+   "end": 3.74,
+   "para": 0
+  },
+  {
+   "text": "carte",
+   "start": 3.78,
+   "end": 4.019,
+   "para": 0
+  },
+  {
+   "text": "Pokémon...",
+   "start": 4.1,
+   "end": 4.62,
+   "para": 0
+  },
+  {
+   "text": "écrite",
+   "start": 5.08,
+   "end": 5.34,
+   "para": 0
+  },
+  {
+   "text": "dans",
+   "start": 5.38,
+   "end": 5.52,
+   "para": 0
+  },
+  {
+   "text": "une",
+   "start": 5.56,
+   "end": 5.66,
+   "para": 0
+  },
+  {
+   "text": "langue",
+   "start": 5.7,
+   "end": 5.88,
+   "para": 0
+  },
+  {
+   "text": "que",
+   "start": 5.94,
+   "end": 6.02,
+   "para": 0
+  },
+  {
+   "text": "personne",
+   "start": 6.18,
+   "end": 6.56,
+   "para": 0
+  },
+  {
+   "text": "ne",
+   "start": 6.58,
+   "end": 6.64,
+   "para": 0
+  },
+  {
+   "text": "savait",
+   "start": 6.72,
+   "end": 6.94,
+   "para": 0
+  },
+  {
+   "text": "lire.",
+   "start": 6.98,
+   "end": 7.22,
+   "para": 0
+  },
+  {
+   "text": "Son",
+   "start": 8.17,
+   "end": 8.29,
+   "para": 1
+  },
+  {
+   "text": "nom :",
+   "start": 8.35,
+   "end": 8.95,
+   "para": 1
+  },
+  {
+   "text": "Ancient Mew.",
+   "start": 9.01,
+   "end": 9.87,
+   "para": 1
+  },
+  {
+   "text": "Pendant",
+   "start": 10.81,
+   "end": 11.01,
+   "para": 1
+  },
+  {
+   "text": "la",
+   "start": 11.05,
+   "end": 11.15,
+   "para": 1
+  },
+  {
+   "text": "première",
+   "start": 11.17,
+   "end": 11.45,
+   "para": 1
+  },
+  {
+   "text": "semaine",
+   "start": 11.53,
+   "end": 11.83,
+   "para": 1
+  },
+  {
+   "text": "de",
+   "start": 11.87,
+   "end": 11.93,
+   "para": 1
+  },
+  {
+   "text": "« Pokémon",
+   "start": 12.03,
+   "end": 12.45,
+   "para": 1
+  },
+  {
+   "text": "2 :",
+   "start": 12.55,
+   "end": 12.77,
+   "para": 1
+  },
+  {
+   "text": "le",
+   "start": 12.83,
+   "end": 12.89,
+   "para": 1
+  },
+  {
+   "text": "pouvoir",
+   "start": 12.97,
+   "end": 13.21,
+   "para": 1
+  },
+  {
+   "text": "est",
+   "start": 13.25,
+   "end": 13.35,
+   "para": 1
+  },
+  {
+   "text": "en",
+   "start": 13.37,
+   "end": 13.47,
+   "para": 1
+  },
+  {
+   "text": "toi »,",
+   "start": 13.51,
+   "end": 13.69,
+   "para": 1
+  },
+  {
+   "text": "les",
+   "start": 14.19,
+   "end": 14.27,
+   "para": 1
+  },
+  {
+   "text": "spectateurs",
+   "start": 14.33,
+   "end": 14.83,
+   "para": 1
+  },
+  {
+   "text": "la",
+   "start": 14.87,
+   "end": 14.95,
+   "para": 1
+  },
+  {
+   "text": "recevaient",
+   "start": 14.99,
+   "end": 15.35,
+   "para": 1
+  },
+  {
+   "text": "avec",
+   "start": 15.41,
+   "end": 15.55,
+   "para": 1
+  },
+  {
+   "text": "leur",
+   "start": 15.59,
+   "end": 15.71,
+   "para": 1
+  },
+  {
+   "text": "place.",
+   "start": 15.77,
+   "end": 16.09,
+   "para": 1
+  },
+  {
+   "text": "Au",
+   "start": 16.89,
+   "end": 16.95,
+   "para": 2
+  },
+  {
+   "text": "Japon,",
+   "start": 17.009,
+   "end": 17.329,
+   "para": 2
+  },
+  {
+   "text": "elle",
+   "start": 17.71,
+   "end": 17.77,
+   "para": 2
+  },
+  {
+   "text": "avait",
+   "start": 17.81,
+   "end": 17.97,
+   "para": 2
+  },
+  {
+   "text": "déjà",
+   "start": 18.05,
+   "end": 18.27,
+   "para": 2
+  },
+  {
+   "text": "été",
+   "start": 18.31,
+   "end": 18.47,
+   "para": 2
+  },
+  {
+   "text": "distribuée",
+   "start": 18.51,
+   "end": 18.93,
+   "para": 2
+  },
+  {
+   "text": "dans",
+   "start": 18.97,
+   "end": 19.05,
+   "para": 2
+  },
+  {
+   "text": "les",
+   "start": 19.07,
+   "end": 19.17,
+   "para": 2
+  },
+  {
+   "text": "cinémas",
+   "start": 19.21,
+   "end": 19.65,
+   "para": 2
+  },
+  {
+   "text": "en",
+   "start": 19.69,
+   "end": 19.79,
+   "para": 2
+  },
+  {
+   "text": "1999,",
+   "start": 19.87,
+   "end": 21.25,
+   "para": 2
+  },
+  {
+   "text": "pour",
+   "start": 21.29,
+   "end": 21.37,
+   "para": 2
+  },
+  {
+   "text": "la",
+   "start": 21.41,
+   "end": 21.45,
+   "para": 2
+  },
+  {
+   "text": "sortie",
+   "start": 21.51,
+   "end": 21.75,
+   "para": 2
+  },
+  {
+   "text": "du",
+   "start": 21.79,
+   "end": 21.87,
+   "para": 2
+  },
+  {
+   "text": "même",
+   "start": 21.93,
+   "end": 22.09,
+   "para": 2
+  },
+  {
+   "text": "film.",
+   "start": 22.17,
+   "end": 22.45,
+   "para": 2
+  },
+  {
+   "text": "Mais",
+   "start": 23.25,
+   "end": 23.35,
+   "para": 3
+  },
+  {
+   "text": "regarde",
+   "start": 23.39,
+   "end": 23.81,
+   "para": 3
+  },
+  {
+   "text": "bien",
+   "start": 23.85,
+   "end": 23.99,
+   "para": 3
+  },
+  {
+   "text": "la",
+   "start": 24.03,
+   "end": 24.09,
+   "para": 3
+  },
+  {
+   "text": "carte :",
+   "start": 24.17,
+   "end": 24.95,
+   "para": 3
+  },
+  {
+   "text": "ni",
+   "start": 25.03,
+   "end": 25.13,
+   "para": 3
+  },
+  {
+   "text": "anglais,",
+   "start": 25.21,
+   "end": 25.55,
+   "para": 3
+  },
+  {
+   "text": "ni",
+   "start": 25.85,
+   "end": 25.93,
+   "para": 3
+  },
+  {
+   "text": "japonais.",
+   "start": 26.01,
+   "end": 26.43,
+   "para": 3
+  },
+  {
+   "text": "Tout",
+   "start": 27.15,
+   "end": 27.25,
+   "para": 3
+  },
+  {
+   "text": "le",
+   "start": 27.29,
+   "end": 27.35,
+   "para": 3
+  },
+  {
+   "text": "texte",
+   "start": 27.43,
+   "end": 27.67,
+   "para": 3
+  },
+  {
+   "text": "est",
+   "start": 27.69,
+   "end": 27.79,
+   "para": 3
+  },
+  {
+   "text": "écrit",
+   "start": 27.85,
+   "end": 28.09,
+   "para": 3
+  },
+  {
+   "text": "avec",
+   "start": 28.15,
+   "end": 28.33,
+   "para": 3
+  },
+  {
+   "text": "d'étranges",
+   "start": 28.39,
+   "end": 28.83,
+   "para": 3
+  },
+  {
+   "text": "symboles.",
+   "start": 28.89,
+   "end": 29.29,
+   "para": 3
+  },
+  {
+   "text": "Ce",
+   "start": 30.09,
+   "end": 30.17,
+   "para": 4
+  },
+  {
+   "text": "sont",
+   "start": 30.23,
+   "end": 30.35,
+   "para": 4
+  },
+  {
+   "text": "des",
+   "start": 30.37,
+   "end": 30.51,
+   "para": 4
+  },
+  {
+   "text": "runes,",
+   "start": 30.57,
+   "end": 30.85,
+   "para": 4
+  },
+  {
+   "text": "des",
+   "start": 31.19,
+   "end": 31.31,
+   "para": 4
+  },
+  {
+   "text": "alphabets",
+   "start": 31.35,
+   "end": 31.73,
+   "para": 4
+  },
+  {
+   "text": "anciens",
+   "start": 31.79,
+   "end": 32.13,
+   "para": 4
+  },
+  {
+   "text": "d'Europe",
+   "start": 32.15,
+   "end": 32.41,
+   "para": 4
+  },
+  {
+   "text": "du",
+   "start": 32.43,
+   "end": 32.51,
+   "para": 4
+  },
+  {
+   "text": "Nord,",
+   "start": 32.57,
+   "end": 32.85,
+   "para": 4
+  },
+  {
+   "text": "mélangés",
+   "start": 33.05,
+   "end": 33.45,
+   "para": 4
+  },
+  {
+   "text": "entre",
+   "start": 33.49,
+   "end": 33.67,
+   "para": 4
+  },
+  {
+   "text": "eux.",
+   "start": 33.71,
+   "end": 33.81,
+   "para": 4
+  },
+  {
+   "text": "Une",
+   "start": 34.669,
+   "end": 34.77,
+   "para": 5
+  },
+  {
+   "text": "fois",
+   "start": 34.809,
+   "end": 34.91,
+   "para": 5
+  },
+  {
+   "text": "déchiffrées,",
+   "start": 34.95,
+   "end": 35.43,
+   "para": 5
+  },
+  {
+   "text": "on",
+   "start": 35.81,
+   "end": 35.87,
+   "para": 5
+  },
+  {
+   "text": "peut",
+   "start": 35.93,
+   "end": 36.05,
+   "para": 5
+  },
+  {
+   "text": "y",
+   "start": 36.09,
+   "end": 36.13,
+   "para": 5
+  },
+  {
+   "text": "lire",
+   "start": 36.19,
+   "end": 36.47,
+   "para": 5
+  },
+  {
+   "text": "« Mew »,",
+   "start": 36.85,
+   "end": 37.13,
+   "para": 5
+  },
+  {
+   "text": "« nouvelle",
+   "start": 37.63,
+   "end": 37.87,
+   "para": 5
+  },
+  {
+   "text": "espèce »...",
+   "start": 37.93,
+   "end": 38.41,
+   "para": 5
+  },
+  {
+   "text": "et",
+   "start": 39.09,
+   "end": 39.15,
+   "para": 5
+  },
+  {
+   "text": "une",
+   "start": 39.17,
+   "end": 39.27,
+   "para": 5
+  },
+  {
+   "text": "question",
+   "start": 39.31,
+   "end": 39.59,
+   "para": 5
+  },
+  {
+   "text": "mystérieuse :",
+   "start": 39.67,
+   "end": 40.35,
+   "para": 5
+  },
+  {
+   "text": "« petit",
+   "start": 40.83,
+   "end": 41.07,
+   "para": 5
+  },
+  {
+   "text": "dieu,",
+   "start": 41.13,
+   "end": 41.31,
+   "para": 5
+  },
+  {
+   "text": "ou",
+   "start": 41.77,
+   "end": 41.93,
+   "para": 5
+  },
+  {
+   "text": "démon ? »",
+   "start": 42.27,
+   "end": 43.07,
+   "para": 5
+  },
+  {
+   "text": "Les",
+   "start": 43.41,
+   "end": 43.51,
+   "para": 6
+  },
+  {
+   "text": "toutes",
+   "start": 43.65,
+   "end": 43.81,
+   "para": 6
+  },
+  {
+   "text": "premières",
+   "start": 43.85,
+   "end": 44.17,
+   "para": 6
+  },
+  {
+   "text": "cartes",
+   "start": 44.21,
+   "end": 44.47,
+   "para": 6
+  },
+  {
+   "text": "japonaises",
+   "start": 44.51,
+   "end": 45.03,
+   "para": 6
+  },
+  {
+   "text": "cachent",
+   "start": 45.09,
+   "end": 45.35,
+   "para": 6
+  },
+  {
+   "text": "aussi",
+   "start": 45.37,
+   "end": 45.63,
+   "para": 6
+  },
+  {
+   "text": "une",
+   "start": 45.67,
+   "end": 45.75,
+   "para": 6
+  },
+  {
+   "text": "erreur.",
+   "start": 45.81,
+   "end": 46.13,
+   "para": 6
+  },
+  {
+   "text": "Sur",
+   "start": 46.83,
+   "end": 46.95,
+   "para": 6
+  },
+  {
+   "text": "la",
+   "start": 46.99,
+   "end": 47.05,
+   "para": 6
+  },
+  {
+   "text": "bordure,",
+   "start": 47.09,
+   "end": 47.53,
+   "para": 6
+  },
+  {
+   "text": "il",
+   "start": 47.67,
+   "end": 47.73,
+   "para": 6
+  },
+  {
+   "text": "est",
+   "start": 47.75,
+   "end": 47.87,
+   "para": 6
+  },
+  {
+   "text": "écrit...",
+   "start": 47.93,
+   "end": 48.25,
+   "para": 6
+  },
+  {
+   "text": "« Nintedo ».",
+   "start": 48.67,
+   "end": 49.33,
+   "para": 6
+  },
+  {
+   "text": "Il",
+   "start": 50.01,
+   "end": 50.09,
+   "para": 6
+  },
+  {
+   "text": "manque",
+   "start": 50.15,
+   "end": 50.31,
+   "para": 6
+  },
+  {
+   "text": "un",
+   "start": 50.35,
+   "end": 50.47,
+   "para": 6
+  },
+  {
+   "text": "N !",
+   "start": 50.59,
+   "end": 50.79,
+   "para": 6
+  },
+  {
+   "text": "Cette",
+   "start": 51.61,
+   "end": 51.77,
+   "para": 7
+  },
+  {
+   "text": "coquille",
+   "start": 51.79,
+   "end": 52.09,
+   "para": 7
+  },
+  {
+   "text": "est",
+   "start": 52.13,
+   "end": 52.23,
+   "para": 7
+  },
+  {
+   "text": "aujourd'hui",
+   "start": 52.27,
+   "end": 52.61,
+   "para": 7
+  },
+  {
+   "text": "recherchée",
+   "start": 52.67,
+   "end": 53.11,
+   "para": 7
+  },
+  {
+   "text": "par",
+   "start": 53.17,
+   "end": 53.25,
+   "para": 7
+  },
+  {
+   "text": "les",
+   "start": 53.27,
+   "end": 53.35,
+   "para": 7
+  },
+  {
+   "text": "collectionneurs.",
+   "start": 53.39,
+   "end": 53.99,
+   "para": 7
+  },
+  {
+   "text": "Et",
+   "start": 54.73,
+   "end": 54.83,
+   "para": 8
+  },
+  {
+   "text": "combien",
+   "start": 54.89,
+   "end": 55.23,
+   "para": 8
+  },
+  {
+   "text": "vaut",
+   "start": 55.29,
+   "end": 55.41,
+   "para": 8
+  },
+  {
+   "text": "une",
+   "start": 55.43,
+   "end": 55.55,
+   "para": 8
+  },
+  {
+   "text": "Ancient Mew ?",
+   "start": 55.59,
+   "end": 56.17,
+   "para": 8
+  },
+  {
+   "text": "Selon",
+   "start": 56.95,
+   "end": 57.15,
+   "para": 8
+  },
+  {
+   "text": "son",
+   "start": 57.21,
+   "end": 57.31,
+   "para": 8
+  },
+  {
+   "text": "état,",
+   "start": 57.37,
+   "end": 57.67,
+   "para": 8
+  },
+  {
+   "text": "de",
+   "start": 57.91,
+   "end": 57.99,
+   "para": 8
+  },
+  {
+   "text": "quelques",
+   "start": 58.11,
+   "end": 58.39,
+   "para": 8
+  },
+  {
+   "text": "dizaines",
+   "start": 58.43,
+   "end": 58.89,
+   "para": 8
+  },
+  {
+   "text": "à",
+   "start": 58.97,
+   "end": 59.11,
+   "para": 8
+  },
+  {
+   "text": "quelques",
+   "start": 59.15,
+   "end": 59.45,
+   "para": 8
+  },
+  {
+   "text": "centaines",
+   "start": 59.51,
+   "end": 59.81,
+   "para": 8
+  },
+  {
+   "text": "de",
+   "start": 59.85,
+   "end": 59.91,
+   "para": 8
+  },
+  {
+   "text": "dollars.",
+   "start": 59.95,
+   "end": 60.31,
+   "para": 8
+  },
+  {
+   "text": "Et",
+   "start": 61.03,
+   "end": 61.09,
+   "para": 9
+  },
+  {
+   "text": "en",
+   "start": 61.13,
+   "end": 61.19,
+   "para": 9
+  },
+  {
+   "text": "2019,",
+   "start": 61.23,
+   "end": 62.07,
+   "para": 9
+  },
+  {
+   "text": "elle",
+   "start": 62.09,
+   "end": 62.19,
+   "para": 9
+  },
+  {
+   "text": "a",
+   "start": 62.23,
+   "end": 62.27,
+   "para": 9
+  },
+  {
+   "text": "même",
+   "start": 62.37,
+   "end": 62.53,
+   "para": 9
+  },
+  {
+   "text": "été",
+   "start": 62.59,
+   "end": 62.77,
+   "para": 9
+  },
+  {
+   "text": "réimprimée",
+   "start": 62.83,
+   "end": 63.27,
+   "para": 9
+  },
+  {
+   "text": "au",
+   "start": 63.29,
+   "end": 63.35,
+   "para": 9
+  },
+  {
+   "text": "Japon,",
+   "start": 63.41,
+   "end": 63.71,
+   "para": 9
+  },
+  {
+   "text": "pour",
+   "start": 64.07,
+   "end": 64.17,
+   "para": 9
+  },
+  {
+   "text": "le",
+   "start": 64.21,
+   "end": 64.31,
+   "para": 9
+  },
+  {
+   "text": "film",
+   "start": 64.37,
+   "end": 64.59,
+   "para": 9
+  },
+  {
+   "text": "« Mewtwo",
+   "start": 64.85,
+   "end": 65.17,
+   "para": 9
+  },
+  {
+   "text": "contre-attaque :",
+   "start": 65.21,
+   "end": 65.97,
+   "para": 9
+  },
+  {
+   "text": "Évolution ».",
+   "start": 66.03,
+   "end": 66.55,
+   "para": 9
+  },
+  {
+   "text": "Et",
+   "start": 67.35,
+   "end": 67.41,
+   "para": 10
+  },
+  {
+   "text": "toi,",
+   "start": 67.45,
+   "end": 67.61,
+   "para": 10
+  },
+  {
+   "text": "tu",
+   "start": 67.89,
+   "end": 67.95,
+   "para": 10
+  },
+  {
+   "text": "l'as",
+   "start": 67.99,
+   "end": 68.11,
+   "para": 10
+  },
+  {
+   "text": "eue,",
+   "start": 68.13,
+   "end": 68.23,
+   "para": 10
+  },
+  {
+   "text": "ta",
+   "start": 68.31,
+   "end": 68.39,
+   "para": 10
+  },
+  {
+   "text": "carte",
+   "start": 68.43,
+   "end": 68.63,
+   "para": 10
+  },
+  {
+   "text": "aux",
+   "start": 68.65,
+   "end": 68.71,
+   "para": 10
+  },
+  {
+   "text": "runes ?",
+   "start": 68.75,
+   "end": 68.97,
+   "para": 10
+  }
+ ]
+}

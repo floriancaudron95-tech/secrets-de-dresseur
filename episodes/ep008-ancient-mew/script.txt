@@ -1,0 +1,14 @@
+# Secrets de Dresseur — Ancient Mew
+# Balisage : {affiché|prononcé} · [tag] = direction de jeu (non affichée)
+# <0.6> = silence ajouté (secondes) · une ligne = un paragraphe
+[curious] En {2000|deux mille}, aux États-Unis, un billet de cinéma pouvait te rapporter une carte Pokémon... écrite dans une langue que personne ne savait lire. <0.45>
+Son nom : {Ancient Mew|Éinchennt Miou}. <0.2> Pendant la première semaine de « Pokémon 2 : le pouvoir est en toi », les spectateurs la recevaient avec leur place. <0.3>
+Au Japon, elle avait déjà été distribuée dans les cinémas en {1999|mille neuf cent quatre-vingt-dix-neuf}, pour la sortie du même film. <0.3>
+[whispers] Mais regarde bien la carte : ni anglais, ni japonais. <0.2> Tout le texte est écrit avec d'étranges symboles. <0.3>
+Ce sont des runes, des alphabets anciens d'Europe du Nord, mélangés entre eux. <0.3>
+Une fois déchiffrées, on peut y lire « {Mew|Miou} », « nouvelle espèce »... <0.2> et une question mystérieuse : « petit dieu, ou démon ? » <0.3>
+[mischievously] Les toutes premières cartes japonaises cachent aussi une erreur. <0.2> Sur la bordure, il est écrit... « {Nintedo|Nine-tédo} ». <0.2> Il manque un N ! <0.3>
+Cette coquille est aujourd'hui recherchée par les collectionneurs. <0.3>
+[excited] Et combien vaut une {Ancient Mew|Éinchennt Miou} ? <0.2> Selon son état, de quelques dizaines à quelques centaines de dollars. <0.3>
+Et en {2019|deux mille dix-neuf}, elle a même été réimprimée au Japon, pour le film « {Mewtwo|Miou-tou} contre-attaque : Évolution ». <0.3>
+[playfully] Et toi, tu l'as eue, ta carte aux runes ?

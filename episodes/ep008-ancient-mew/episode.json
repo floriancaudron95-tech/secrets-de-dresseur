@@ -1,0 +1,316 @@
+{
+ "episode": "ep008",
+ "num": 8,
+ "slug": "ep008-ancient-mew",
+ "title": "Ancient Mew, la carte Pokémon écrite dans une langue mystérieuse",
+ "stamp": "LA CARTE CODÉE",
+ "accent": "rose",
+ "category": "cartes",
+ "fps": 30,
+ "tail": 3.2,
+ "lead": 0.15,
+ "hookEnd": 22,
+ "hits": [
+  25,
+  126,
+  157
+ ],
+ "keywords": {
+  "pokémon": "nom",
+  "ancient": "vedette",
+  "mew.": "vedette",
+  "mew": "vedette",
+  "mewtwo": "nom",
+  "japon,": "nom",
+  "états-unis,": "nom",
+  "2000,": "nombre",
+  "1999,": "nombre",
+  "2019,": "nombre",
+  "runes,": "vedette",
+  "symboles.": "vedette",
+  "nintedo": "alerte",
+  "erreur.": "alerte",
+  "coquille": "alerte",
+  "dieu,": "vedette",
+  "démon": "alerte",
+  "dizaines": "nombre",
+  "centaines": "nombre",
+  "dollars.": "nombre"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "word": 0,
+   "music": "hook",
+   "type": "hook",
+   "object": "card",
+   "card": {
+    "pokemon": 151,
+    "element": "psy",
+    "name": "???",
+    "holo": true
+   },
+   "reveal": 12,
+   "text": "2000",
+   "textAt": 1
+  },
+  {
+   "id": "langue",
+   "word": 14,
+   "music": "secret",
+   "type": "myth",
+   "claim": "Une langue que personne ne sait lire",
+   "verdict": "MYSTÈRE",
+   "at": 19
+  },
+  {
+   "id": "nom",
+   "word": 23,
+   "music": "secret",
+   "type": "pokemon",
+   "pokemon": 151,
+   "bg": "night",
+   "reveal": 25,
+   "label": "ANCIENT MEW",
+   "role": "Carte promo"
+  },
+  {
+   "id": "film",
+   "word": 26,
+   "music": "context",
+   "type": "tv",
+   "pokemon": 249,
+   "at": 31,
+   "title": "POKÉMON 2",
+   "sub": "Le pouvoir est en toi"
+  },
+  {
+   "id": "semaine",
+   "word": 38,
+   "music": "context",
+   "type": "place",
+   "bg": "stage",
+   "title": "1RE SEMAINE",
+   "sub": "Une carte avec sa place",
+   "at": 39
+  },
+  {
+   "id": "japon",
+   "word": 45,
+   "music": "context",
+   "type": "place",
+   "bg": "city",
+   "title": "JAPON",
+   "sub": "Déjà dans les cinémas",
+   "at": 46
+  },
+  {
+   "id": "memefilm",
+   "word": 55,
+   "music": "build",
+   "type": "compare",
+   "title": "MÊME FILM",
+   "items": [
+    {
+     "pokemon": 249,
+     "label": "JAPON",
+     "value": "1999",
+     "at": 56
+    },
+    {
+     "pokemon": 249,
+     "label": "ÉTATS-UNIS",
+     "value": "2000",
+     "at": 59
+    }
+   ]
+  },
+  {
+   "id": "regarde",
+   "word": 63,
+   "music": "secret",
+   "type": "card",
+   "pokemon": 151,
+   "element": "psy",
+   "name": "???",
+   "holo": true,
+   "flip": 64,
+   "stamps": [
+    {
+     "text": "NI ANGLAIS",
+     "at": 68
+    },
+    {
+     "text": "NI JAPONAIS",
+     "at": 70
+    }
+   ]
+  },
+  {
+   "id": "symboles",
+   "word": 72,
+   "music": "glitch",
+   "type": "tv",
+   "pokemon": 151,
+   "at": 72,
+   "title": "D'ÉTRANGES SYMBOLES",
+   "sub": "Sur toute la carte"
+  },
+  {
+   "id": "runes",
+   "word": 80,
+   "music": "build",
+   "type": "place",
+   "bg": "lab",
+   "title": "DES RUNES",
+   "sub": "Alphabets anciens d'Europe du Nord",
+   "at": 83,
+   "source": "Source : Bulbapedia",
+   "sourceAt": 85
+  },
+  {
+   "id": "dechiffre",
+   "word": 93,
+   "music": "playful",
+   "type": "myth",
+   "claim": "« Mew » · « Nouvelle espèce »",
+   "verdict": "DÉCHIFFRÉ",
+   "ok": true,
+   "at": 101
+  },
+  {
+   "id": "dieu",
+   "word": 103,
+   "music": "secret",
+   "type": "pokemon",
+   "pokemon": 151,
+   "bg": "night",
+   "silhouette": true,
+   "reveal": 108,
+   "label": "PETIT DIEU",
+   "role": "… ou démon ?"
+  },
+  {
+   "id": "erreur",
+   "word": 111,
+   "music": "build",
+   "type": "card",
+   "pokemon": 151,
+   "element": "psy",
+   "name": "???",
+   "holo": true,
+   "flip": false,
+   "stamps": [
+    {
+     "text": "ERREUR",
+     "at": 119
+    }
+   ]
+  },
+  {
+   "id": "nintedo",
+   "word": 120,
+   "music": "playful",
+   "type": "card",
+   "pokemon": 151,
+   "element": "psy",
+   "name": "???",
+   "holo": true,
+   "flip": false,
+   "stamps": [
+    {
+     "text": "NINTEDO",
+     "at": 126
+    },
+    {
+     "text": "IL MANQUE UN N",
+     "at": 129,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "coquille",
+   "word": 131,
+   "music": "hype",
+   "type": "place",
+   "bg": "shop",
+   "title": "RECHERCHÉE",
+   "sub": "Par les collectionneurs",
+   "at": 135
+  },
+  {
+   "id": "combien",
+   "word": 139,
+   "music": "build",
+   "type": "place",
+   "bg": "shop",
+   "title": "COMBIEN ?",
+   "sub": "Ancient Mew",
+   "at": 140
+  },
+  {
+   "id": "prix",
+   "word": 144,
+   "music": "hype",
+   "type": "compare",
+   "title": "SELON L'ÉTAT",
+   "items": [
+    {
+     "pokemon": 151,
+     "label": "ABÎMÉE",
+     "value": "DIZAINES $",
+     "at": 148
+    },
+    {
+     "pokemon": 151,
+     "label": "PARFAITE",
+     "value": "CENTAINES $",
+     "at": 151
+    }
+   ],
+   "source": "Den of Geek · PriceCharting",
+   "sourceAt": 150
+  },
+  {
+   "id": "reimpr",
+   "word": 155,
+   "music": "context",
+   "type": "place",
+   "bg": "city",
+   "title": "RÉIMPRESSION",
+   "sub": "Japon, 2019",
+   "at": 162
+  },
+  {
+   "id": "mewtwo",
+   "word": 165,
+   "music": "context",
+   "type": "tv",
+   "pokemon": 150,
+   "at": 168,
+   "title": "MEWTWO",
+   "sub": "Contre-attaque : Évolution"
+  },
+  {
+   "id": "outro",
+   "word": 171,
+   "music": "outro",
+   "type": "outro",
+   "question": "Et toi, tu l'as eue, ta carte aux runes ?",
+   "card": 179,
+   "pokemon": 151,
+   "verdict": "LA CARTE CODÉE"
+  }
+ ],
+ "thumbnail": {
+  "pokemon": 151,
+  "lines": [
+   "LA CARTE",
+   "ÉCRITE EN",
+   "RUNES"
+  ],
+  "banner": "Le secret d'ANCIENT MEW",
+  "bannerHighlight": "ANCIENT MEW"
+ }
+}

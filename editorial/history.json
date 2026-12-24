@@ -90,6 +90,19 @@
     "facebook": "2026-12-26T12:00:00+01:00"
    },
    "ai_label": true
+  },
+  {
+   "num": 8,
+   "slug": "ep008-ancient-mew",
+   "category": "cartes",
+   "topic": "ancient-mew",
+   "title": "Ancient Mew, la carte Pokémon écrite dans une langue mystérieuse",
+   "published": {
+    "youtube": "2026-12-30T16:00:00+01:00",
+    "tiktok": "2026-12-30T19:00:00+01:00",
+    "facebook": "2026-12-30T12:00:00+01:00"
+   },
+   "ai_label": true
   }
  ]
 }

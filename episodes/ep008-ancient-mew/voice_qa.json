@@ -1,0 +1,24 @@
+{
+ "transcript": "En 2000, aux États-Unis, un billet de cinéma pouvait te rapporter une carte Pokémon écrite dans une langue que personne ne savait lire. Son nom : Ancient Mew. Pendant la première semaine de « Pokémon 2 : Le pouvoir est en toi », les spectateurs la recevaient avec leur place. Au Japon, elle avait déjà été distribuée dans les cinémas en 1999 pour la sortie du même film. Mais regarde bien la carte. Ni anglais, ni japonais. Tout le texte est écrit avec d'étranges symboles. Ce sont des runes, des alphabets anciens d'Europe du Nord mélangés entre eux. Une fois déchiffrés, on peut y lire « Mew, nouvelle espèce » et une question mystérieuse : « Petit dieu ou démon ? » Les toutes premières cartes japonaises cachent aussi une erreur. Sur la bordure, il est écrit « Ninetedo ». Il manque un N ! Cette coquille est aujourd'hui recherchée par les collectionneurs. Et combien vaut une Ancient Mew ? Selon son état, de quelques dizaines à quelques centaines de dollars. Et en 2019, elle a même été réimprimée au Japon pour le film « Mewtwo Contre-Attaque Évolution ». Et toi, tu l'as eue, ta carte aux runes ?",
+ "ratio": 0.9891304347826086,
+ "diffs": [
+  [
+   "replace",
+   [
+    "déchiffrées"
+   ],
+   [
+    "déchiffrés"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "nintedo"
+   ],
+   [
+    "ninetedo"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,353 @@
+{
+ "fps": 30,
+ "totalFrames": 2175,
+ "cues": [
+  {
+   "at": 1,
+   "name": "beep",
+   "vol": 0.35
+  },
+  {
+   "at": 111,
+   "name": "appear",
+   "vol": 0.5
+  },
+  {
+   "at": 141,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 151,
+   "name": "bubble",
+   "vol": 0.3
+  },
+  {
+   "at": 185,
+   "name": "stamp",
+   "vol": 0.55
+  },
+  {
+   "at": 188,
+   "name": "error",
+   "vol": 0.3
+  },
+  {
+   "at": 221,
+   "name": "jingle",
+   "vol": 0.62,
+   "len": 3.4
+  },
+  {
+   "at": 234,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 268,
+   "name": "appear",
+   "vol": 0.4
+  },
+  {
+   "at": 274,
+   "name": "select",
+   "vol": 0.35
+  },
+  {
+   "at": 313,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 319,
+   "name": "glitch",
+   "vol": 0.18,
+   "len": 0.4
+  },
+  {
+   "at": 361,
+   "name": "beep",
+   "vol": 0.35
+  },
+  {
+   "at": 367,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 415,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 430,
+   "name": "whoosh",
+   "vol": 0.35
+  },
+  {
+   "at": 496,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 510,
+   "name": "whoosh",
+   "vol": 0.35
+  },
+  {
+   "at": 580,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 596,
+   "name": "pop",
+   "vol": 0.4
+  },
+  {
+   "at": 645,
+   "name": "pop",
+   "vol": 0.4
+  },
+  {
+   "at": 687,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 695,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 696,
+   "name": "wipe",
+   "vol": 0.25,
+   "len": 0.5
+  },
+  {
+   "at": 706,
+   "name": "sparkle",
+   "vol": 0.45
+  },
+  {
+   "at": 751,
+   "name": "stamp",
+   "vol": 0.5
+  },
+  {
+   "at": 776,
+   "name": "stamp",
+   "vol": 0.5
+  },
+  {
+   "at": 804,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 810,
+   "name": "glitch",
+   "vol": 0.18,
+   "len": 0.4
+  },
+  {
+   "at": 815,
+   "name": "beep",
+   "vol": 0.35
+  },
+  {
+   "at": 821,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 892,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 917,
+   "name": "whoosh",
+   "vol": 0.35
+  },
+  {
+   "at": 1029,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1039,
+   "name": "bubble",
+   "vol": 0.3
+  },
+  {
+   "at": 1129,
+   "name": "stamp",
+   "vol": 0.55
+  },
+  {
+   "at": 1132,
+   "name": "coin",
+   "vol": 0.3
+  },
+  {
+   "at": 1162,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1194,
+   "name": "rise",
+   "vol": 0.3,
+   "len": 1.4
+  },
+  {
+   "at": 1234,
+   "name": "reveal",
+   "vol": 0.6,
+   "len": 2.3
+  },
+  {
+   "at": 1238,
+   "name": "select",
+   "vol": 0.35
+  },
+  {
+   "at": 1291,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1299,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 1374,
+   "name": "stamp",
+   "vol": 0.5
+  },
+  {
+   "at": 1394,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1402,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 1460,
+   "name": "stamp",
+   "vol": 0.5
+  },
+  {
+   "at": 1511,
+   "name": "stamp",
+   "vol": 0.5
+  },
+  {
+   "at": 1537,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1580,
+   "name": "whoosh",
+   "vol": 0.35
+  },
+  {
+   "at": 1631,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1647,
+   "name": "whoosh",
+   "vol": 0.35
+  },
+  {
+   "at": 1698,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1743,
+   "name": "pop",
+   "vol": 0.4
+  },
+  {
+   "at": 1775,
+   "name": "pop",
+   "vol": 0.4
+  },
+  {
+   "at": 1820,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1885,
+   "name": "whoosh",
+   "vol": 0.35
+  },
+  {
+   "at": 1911,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1917,
+   "name": "glitch",
+   "vol": 0.18,
+   "len": 0.4
+  },
+  {
+   "at": 1945,
+   "name": "beep",
+   "vol": 0.35
+  },
+  {
+   "at": 1951,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 2009,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 2017,
+   "name": "stamp",
+   "vol": 0.6
+  },
+  {
+   "at": 2063,
+   "name": "jingle_end",
+   "vol": 0.62,
+   "len": 4.2
+  }
+ ]
+}
