@@ -11,21 +11,102 @@
  },
  "coverMs": 3200,
  "sources": [
-  {"name": "Bulbapedia — Ancient Mew (The Power of One promo)", "url": "https://bulbapedia.bulbagarden.net/wiki/Ancient_Mew_(The_Power_of_One_promo)"},
-  {"name": "Den of Geek — Pokémon The Movie 2000 and the Ancient Mew card", "url": "https://www.denofgeek.com/movies/pokemon-the-movie-2000-ancient-mew-card-capitalism/"},
-  {"name": "ComicBook.com — Pokémon TCG Ancient Mew", "url": "https://comicbook.com/gaming/news/pokemon-tcg-ancient-mew"},
-  {"name": "Screen Rant — Ancient Mew promo card value and rarity", "url": "https://screenrant.com/pokemon-tcg-ancient-mew-promo-card-value-rarity/"},
-  {"name": "GamePro — Ancient Mew : Bedeutung der Kino-Promo", "url": "https://www.gamepro.de/artikel/pokemon-tcg-ancient-mew-karte-kino-promo-bedeutung,3443082.html"},
-  {"name": "PriceCharting — Ancient Mew [Nintedo Error] Pokémon Japanese Promo", "url": "https://www.pricecharting.com/game/pokemon-japanese-promo/ancient-mew-nintedo-error"},
-  {"name": "PriceCharting — Ancient Mew Pokémon Japanese Promo", "url": "https://www.pricecharting.com/game/pokemon-japanese-promo/ancient-mew"}
+  {
+   "name": "Bulbapedia — Ancient Mew (The Power of One promo)",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Ancient_Mew_(The_Power_of_One_promo)"
+  },
+  {
+   "name": "Den of Geek — Pokémon The Movie 2000 and the Ancient Mew card",
+   "url": "https://www.denofgeek.com/movies/pokemon-the-movie-2000-ancient-mew-card-capitalism/"
+  },
+  {
+   "name": "ComicBook.com — Pokémon TCG Ancient Mew",
+   "url": "https://comicbook.com/gaming/news/pokemon-tcg-ancient-mew"
+  },
+  {
+   "name": "Screen Rant — Ancient Mew promo card value and rarity",
+   "url": "https://screenrant.com/pokemon-tcg-ancient-mew-promo-card-value-rarity/"
+  },
+  {
+   "name": "GamePro — Ancient Mew : Bedeutung der Kino-Promo",
+   "url": "https://www.gamepro.de/artikel/pokemon-tcg-ancient-mew-karte-kino-promo-bedeutung,3443082.html"
+  },
+  {
+   "name": "PriceCharting — Ancient Mew [Nintedo Error] Pokémon Japanese Promo",
+   "url": "https://www.pricecharting.com/game/pokemon-japanese-promo/ancient-mew-nintedo-error"
+  },
+  {
+   "name": "PriceCharting — Ancient Mew Pokémon Japanese Promo",
+   "url": "https://www.pricecharting.com/game/pokemon-japanese-promo/ancient-mew"
+  },
+  {
+   "name": "Poképédia — Mew Antique (Promo)",
+   "url": "https://www.pokepedia.fr/Mew_Antique_(Promo)"
+  },
+  {
+   "name": "PokéBase — Ancient Mew questions",
+   "url": "https://pokemondb.net/pokebase/30090/ancient-mew-questions"
+  }
  ],
  "facts": [
-  {"claim": "Carte offerte avec les places la première semaine de Pokémon : le film 2000 aux États-Unis", "sources": ["Den of Geek", "ComicBook.com"]},
-  {"claim": "Distribuée au Japon dans les cinémas en 1999 pour le même film", "sources": ["Screen Rant", "Bulbapedia"]},
-  {"claim": "Texte écrit en runes (alphabets anciens d'Europe du Nord mélangés)", "sources": ["Bulbapedia", "GamePro"]},
-  {"claim": "Déchiffrage : « Mew », « nouvelle espèce », « petit dieu ou démon ? »", "sources": ["Bulbapedia", "GamePro"]},
-  {"claim": "Premier tirage japonais avec la coquille « Nintedo »", "sources": ["Bulbapedia", "PriceCharting"]},
-  {"claim": "Valeur de quelques dizaines à quelques centaines de dollars selon l'état", "sources": ["Den of Geek", "PriceCharting"]},
-  {"claim": "Réimprimée au Japon pour Mewtwo contre-attaque : Évolution (2019)", "sources": ["Screen Rant", "Bulbapedia"]}
+  {
+   "claim": "Carte offerte avec les places la première semaine de Pokémon : le film 2000 aux États-Unis",
+   "sources": [
+    "Den of Geek",
+    "ComicBook.com"
+   ]
+  },
+  {
+   "claim": "Distribuée au Japon dans les cinémas en 1999 pour le même film",
+   "sources": [
+    "Screen Rant",
+    "Bulbapedia"
+   ]
+  },
+  {
+   "claim": "Texte écrit en runes (alphabets anciens d'Europe du Nord mélangés)",
+   "sources": [
+    "Bulbapedia",
+    "Poképédia"
+   ]
+  },
+  {
+   "claim": "Déchiffrage : « petit dieu ou démon ? »",
+   "sources": [
+    "Bulbapedia",
+    "PokéBase"
+   ]
+  },
+  {
+   "claim": "Premier tirage japonais avec la coquille « Nintedo »",
+   "sources": [
+    "Bulbapedia",
+    "PriceCharting"
+   ]
+  },
+  {
+   "claim": "Valeur de quelques dizaines à quelques centaines de dollars selon l'état",
+   "sources": [
+    "Den of Geek",
+    "PriceCharting"
+   ]
+  },
+  {
+   "claim": "Réimprimée au Japon pour Mewtwo contre-attaque : Évolution (2019)",
+   "sources": [
+    "Screen Rant",
+    "Bulbapedia"
+   ]
+  },
+  {
+   "claim": "Déchiffrage : « Mew », « nouvelle espèce »",
+   "sources": [
+    "Bulbapedia"
+   ]
+  }
+ ],
+ "a_corriger": [
+  "« ni anglais, ni japonais » : faux, le texte est en anglais écrit en runes (Poképédia)",
+  "« une langue que personne ne savait lire » : inexact, un lexique a paru dans CoroCoro en septembre 1999 (Bulbapedia) et Wizards fournissait une feuille de traduction (Screen Rant)"
  ]
 }

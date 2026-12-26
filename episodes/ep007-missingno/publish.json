@@ -11,27 +11,125 @@
  },
  "coverMs": 3200,
  "sources": [
-  {"name": "Bulbapedia — Old man glitch", "url": "https://bulbapedia.bulbagarden.net/wiki/Old_man_glitch"},
-  {"name": "Wikipédia — MissingNo.", "url": "https://en.wikipedia.org/wiki/MissingNo."},
-  {"name": "The Cutting Room Floor — Pokémon Red and Blue/MissingNo.", "url": "https://tcrf.net/Pok%C3%A9mon_Red_and_Blue/MissingNo."},
-  {"name": "Kotaku — Pokémon's famous MissingNo. glitch, explained", "url": "https://kotaku.com/pokemons-famous-missingno-glitch-explained-1653929141"},
-  {"name": "Kotaku — How to do the MissingNo. glitch in Pokémon Red and Blue", "url": "https://kotaku.com/how-to-do-the-missingno-glitch-in-pokemon-red-and-blue-1761583087"},
-  {"name": "Giant Bomb — MissingNo.", "url": "https://giantbomb.com/missingno/3005-871/"},
-  {"name": "Den of Geek — Chasing Mew: How the world became obsessed with Pokémon", "url": "https://www.denofgeek.com/games/chasing-mew-how-the-world-became-obsessed-with-pokemon/"},
-  {"name": "Smogon — Inside the ROM: MissingNo. and glitch Pokémon", "url": "https://smogon.com/smog/issue27/glitch"},
-  {"name": "Vice — Pokémon Red and Blue's biggest glitch", "url": "https://www.vice.com/en/article/pokemon-red-and-blues-biggest-glitch-was-discovered-27-years-ago/"}
+  {
+   "name": "Bulbapedia — Old man glitch",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Old_man_glitch"
+  },
+  {
+   "name": "Wikipédia — MissingNo.",
+   "url": "https://en.wikipedia.org/wiki/MissingNo."
+  },
+  {
+   "name": "The Cutting Room Floor — Pokémon Red and Blue/MissingNo.",
+   "url": "https://tcrf.net/Pok%C3%A9mon_Red_and_Blue/MissingNo."
+  },
+  {
+   "name": "Kotaku — Pokémon's famous MissingNo. glitch, explained",
+   "url": "https://kotaku.com/pokemons-famous-missingno-glitch-explained-1653929141"
+  },
+  {
+   "name": "Kotaku — How to do the MissingNo. glitch in Pokémon Red and Blue",
+   "url": "https://kotaku.com/how-to-do-the-missingno-glitch-in-pokemon-red-and-blue-1761583087"
+  },
+  {
+   "name": "Giant Bomb — MissingNo.",
+   "url": "https://giantbomb.com/missingno/3005-871/"
+  },
+  {
+   "name": "Den of Geek — Chasing Mew: How the world became obsessed with Pokémon",
+   "url": "https://www.denofgeek.com/games/chasing-mew-how-the-world-became-obsessed-with-pokemon/"
+  },
+  {
+   "name": "Smogon — Inside the ROM: MissingNo. and glitch Pokémon",
+   "url": "https://smogon.com/smog/issue27/glitch"
+  },
+  {
+   "name": "Bulbapedia — Item duplication glitch",
+   "url": "https://bulbapedia.bulbagarden.net/wiki/Item_duplication_glitch"
+  }
  ],
  "facts": [
-  {"claim": "MissingNo. apparaît dans Pokémon Rouge et Bleu ; son nom abrège « missing number »", "sources": ["Wikipédia", "Kotaku", "Smogon"]},
-  {"claim": "Méthode : démonstration du vieil homme de Jadielle, vol vers Cramois'Île, surf le long de la côte est", "sources": ["Bulbapedia", "Wikipédia", "Kotaku"]},
-  {"claim": "Sprite en forme de L inversé, type Oiseau (type inexistant)", "sources": ["Wikipédia", "Smogon", "Know Your Meme"]},
-  {"claim": "Le nom du joueur est stocké là où le jeu lit les Pokémon sauvages ; la côte n'a pas de données propres", "sources": ["Wikipédia", "Giant Bomb", "TCRF"]},
-  {"claim": "Les lettres du nom déterminent les rencontres (Pokémon de haut niveau ou MissingNo.)", "sources": ["Giant Bomb", "Wikipédia"]},
-  {"claim": "Le 6e objet du sac gagne 128 exemplaires après la rencontre", "sources": ["Wikipédia", "TCRF", "PokeCommunity"]},
-  {"claim": "Utilisé pour multiplier les Super Bonbons", "sources": ["Kotaku", "Vice"]},
-  {"claim": "Le Panthéon (Hall of Fame) est corrompu, graphismes brouillés", "sources": ["Wikipédia", "PokeCommunity"]},
-  {"claim": "Nintendo Power (mai 1999) avertit qu'un contact pourrait effacer la partie", "sources": ["Wikipédia", "Den of Geek"]},
-  {"claim": "L'astuce a quand même été publiée dans des magazines et guides", "sources": ["Wikipédia", "Den of Geek"]},
-  {"claim": "Méthode absente des versions japonaises Rouge, Vert et Bleu", "sources": ["Bulbapedia", "TCRF"]}
+  {
+   "claim": "MissingNo. apparaît dans Pokémon Rouge et Bleu ; son nom abrège « missing number »",
+   "sources": [
+    "Wikipédia",
+    "Kotaku",
+    "Smogon"
+   ]
+  },
+  {
+   "claim": "Méthode : démonstration du vieil homme de Jadielle, vol vers Cramois'Île, surf le long de la côte est",
+   "sources": [
+    "Bulbapedia",
+    "Wikipédia",
+    "Kotaku"
+   ]
+  },
+  {
+   "claim": "Sprite en forme de L inversé, type Oiseau (type inexistant)",
+   "sources": [
+    "Wikipédia",
+    "Smogon",
+    "Know Your Meme"
+   ]
+  },
+  {
+   "claim": "Le nom du joueur est stocké là où le jeu lit les Pokémon sauvages ; la côte n'a pas de données propres",
+   "sources": [
+    "Wikipédia",
+    "Giant Bomb",
+    "TCRF"
+   ]
+  },
+  {
+   "claim": "Les lettres du nom déterminent les rencontres (Pokémon de haut niveau ou MissingNo.)",
+   "sources": [
+    "Giant Bomb",
+    "Wikipédia"
+   ]
+  },
+  {
+   "claim": "Le 6e objet du sac gagne 128 exemplaires après la rencontre",
+   "sources": [
+    "Wikipédia",
+    "TCRF",
+    "PokeCommunity"
+   ]
+  },
+  {
+   "claim": "Utilisé pour multiplier les Super Bonbons",
+   "sources": [
+    "Bulbapedia",
+    "Giant Bomb"
+   ]
+  },
+  {
+   "claim": "Le Panthéon (Hall of Fame) est corrompu, graphismes brouillés",
+   "sources": [
+    "Wikipédia",
+    "PokeCommunity"
+   ]
+  },
+  {
+   "claim": "Nintendo Power (mai 1999) avertit qu'un contact pourrait effacer la partie",
+   "sources": [
+    "Wikipédia",
+    "Den of Geek"
+   ]
+  },
+  {
+   "claim": "L'astuce a quand même été publiée dans des magazines et guides",
+   "sources": [
+    "Wikipédia",
+    "Den of Geek"
+   ]
+  },
+  {
+   "claim": "Méthode absente des versions japonaises Rouge, Vert et Bleu",
+   "sources": [
+    "Bulbapedia",
+    "TCRF"
+   ]
+  }
  ]
 }
