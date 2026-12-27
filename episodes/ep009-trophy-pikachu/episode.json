@@ -134,7 +134,7 @@
    "bg": "city",
    "title": "JAPON",
    "sub": "Juin 1997",
-   "at": 12
+   "at": 14
   },
   {
    "id": "tournoi",
@@ -296,9 +296,6 @@
    "music": "secret",
    "type": "macro",
    "tcg": "trophee-1999",
-   "headline": [
-    "1999"
-   ],
    "start": [
     0.08,
     0.23,
