@@ -46,7 +46,7 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 | 9 | Contrôle visuel | Regarder `out/<slug>/review/sheet.png` et `out/<slug>/miniature.png`. Rien ne doit passer sous les sous-titres (y 1230 à 1410) ni dans les marges réseaux. Corriger `episode.json` et relancer l'étape 8 si besoin. |
 | 10 | Hébergement | `python3 scripts/media.py push <slug> --keep <vidéos encore programmées>`. Pour `--keep` : les fichiers `epXXX-*.mp4` des publications encore en attente dans Buffer. |
 | 11 | Créneaux | Écrire les dates programmées dans un fichier (format en tête de `scripts/next_slots.py`), puis lancer `python3 scripts/next_slots.py <fichier>`. Il renvoie le prochain jour libre (`editorial/slots.json`) et l'heure de chaque réseau ce jour-là. Ne jamais choisir une date à la main. |
-| 12 | Programmation | `upload_asset` avec l'URL de la vidéo (branche `media`, ajouter `?v=N` pour un remplacement), attendre le statut « ready » (`list_assets`), puis `python3 scripts/buffer_payloads.py <slug> --youtube … --tiktok … --facebook … --asset <id>`, puis `create_post` × 3 avec exactement ces paramètres |
+| 12 | Programmation | `python3 scripts/buffer_payloads.py <slug> --youtube … --tiktok … --facebook …`, puis `create_post` × 3 avec exactement ces paramètres. Si l'URL de la vidéo est refusée : voir `--asset` en tête du script. Remplacer une vidéo : `edit_post` avec `?v=N`, sans `dueAt` ni `mode` |
 | 13 | Archivage | Voir la liste ci-dessous. |
 | 14 | Notification | Titre, catégorie, dates de diffusion par réseau, durée, QA. En cas d'échec : l'étape et l'erreur. |
 
