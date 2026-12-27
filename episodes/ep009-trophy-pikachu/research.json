@@ -1,0 +1,144 @@
+{
+ "facts": [
+  {
+   "claim": "Une carte jamais vendue en booster : elle récompensait un résultat en tournoi",
+   "proofs": [
+    {
+     "source": "Polkastarter",
+     "url": "https://polkastarter.com/blog/trophy-pikachu-goldin-30th-anniversary-auction",
+     "quote": "This card was not sold in packs. It was a prize for winning the first official Pokémon TCG tournament"
+    },
+    {
+     "source": "Tokyo Card Concierge",
+     "url": "https://tokyocardconcierge.com/blogs/journal/gold-trophy-pikachu-goldin-30th-anniversary-auction",
+     "quote": "Trophy Pikachu cards were not sold in shops."
+    }
+   ]
+  },
+  {
+   "claim": "Premier tournoi officiel du jeu de cartes : juin 1997, au Japon",
+   "proofs": [
+    {
+     "source": "Université de Toronto (Omeka)",
+     "url": "https://omeka.ischool.utoronto.ca/exhibits/show/pokemontrophycards/trophy-pikachu",
+     "quote": "The very first official Pokémon TCG tournament took place on June 14–15, 1997, at the Makuhari Messe Event Hall in Chiba, Japan"
+    },
+    {
+     "source": "Polkastarter",
+     "url": "https://polkastarter.com/blog/trophy-pikachu-goldin-30th-anniversary-auction",
+     "quote": "held at Makuhari Messe in Chiba, Japan, in June 1997"
+    }
+   ]
+  },
+  {
+   "claim": "Or pour les champions, argent pour les deuxièmes, bronze pour les troisièmes",
+   "proofs": [
+    {
+     "source": "Tokyo Card Concierge",
+     "url": "https://tokyocardconcierge.com/blogs/journal/gold-trophy-pikachu-goldin-30th-anniversary-auction",
+     "quote": "gold for first, silver for second and bronze for third"
+    },
+    {
+     "source": "Carte (image)",
+     "image": "pikachu-trophee-2",
+     "quote": "No.2, podium 2, coupe argentée"
+    }
+   ]
+  },
+  {
+   "claim": "La coupe est plus petite à chaque place perdue",
+   "proofs": [
+    {
+     "source": "Carte n° 1 (image)",
+     "image": "pikachu-trophee-1",
+     "quote": "coupe plus large que Pikachu, brandie d'une main"
+    },
+    {
+     "source": "Carte n° 3 (image)",
+     "image": "pikachu-trophee-3",
+     "quote": "petite coupe tenue entre les pattes"
+    }
+   ]
+  },
+  {
+   "claim": "Le texte de la carte : champion reconnu, entrée prioritaire au tournoi officiel sur présentation de la carte",
+   "proofs": [
+    {
+     "source": "Université de Toronto (Omeka)",
+     "url": "https://omeka.ischool.utoronto.ca/exhibits/show/pokemontrophycards/trophy-pikachu",
+     "quote": "By presenting this card, you may gain preferential entry into the Pokémon Card Game Official Tournament."
+    },
+    {
+     "source": "Carte (image)",
+     "image": "pikachu-trophee-1",
+     "quote": "優勝者であることをここに認定し … このカードを提示することによって、ポケモンカードゲーム公式大会へ、優先的にエントリーできる。"
+    }
+   ]
+  },
+  {
+   "claim": "1999 : la carte Mewtwo « Secret Super Battle » donne accès à une finale dont le lieu est secret",
+   "proofs": [
+    {
+     "source": "Université de Toronto (Omeka)",
+     "url": "https://omeka.ischool.utoronto.ca/exhibits/show/pokemontrophycards/1999-challenge-road--ssb-tmb",
+     "quote": "the finals were held at a secret location in Japan"
+    },
+    {
+     "source": "Kotaku",
+     "url": "https://kotaku.com/the-top-10-most-valuable-pokemon-cards-in-history-1847225621/7",
+     "quote": "Players could only find out about the location after winning one of these cards"
+    },
+    {
+     "source": "Carte (image)",
+     "image": "trophee-1999",
+     "quote": "このカードを所持する者は、シークレットスーパーバトル日本一決定戦への参加権があることを証明する。"
+    }
+   ]
+  },
+  {
+   "claim": "2004 : la carte des championnats du monde invite son gagnant à revenir en 2005",
+   "proofs": [
+    {
+     "source": "Poképédia",
+     "url": "https://www.pokepedia.fr/No.1_Trainer_(World_Championships_2004)",
+     "quote": "2004"
+    },
+    {
+     "source": "Carte (image)",
+     "image": "trophee-2004",
+     "quote": "If you won this card at the 2004 Pokémon Trading Card Game World Championships, you may return to battle the best in 2005."
+    }
+   ]
+  },
+  {
+   "claim": "Octobre 2026 : un Pikachu en or de 1997 noté PSA 8 se vend 3 080 500 $",
+   "proofs": [
+    {
+     "source": "Polkastarter",
+     "url": "https://polkastarter.com/blog/trophy-pikachu-goldin-30th-anniversary-auction",
+     "quote": "sold for $3,080,500 in Goldin's 2026 Pokémon 30th Anniversary Auction"
+    },
+    {
+     "source": "PriceCharting",
+     "url": "https://www.pricecharting.com/game/pokemon-japanese-promo/trophy-pikachu-gold-1",
+     "quote": "$3,080,500.00"
+    }
+   ]
+  },
+  {
+   "claim": "Mars 2026 : un autre exemplaire, aussi PSA 8, s'était vendu 982 100 $ (3,14 fois moins)",
+   "proofs": [
+    {
+     "source": "Polkastarter",
+     "url": "https://polkastarter.com/blog/trophy-pikachu-goldin-30th-anniversary-auction",
+     "quote": "Another PSA 8 copy of the same card sold for $982,100 at Goldin in March 2026"
+    },
+    {
+     "source": "Tokyo Card Concierge",
+     "url": "https://tokyocardconcierge.com/blogs/journal/gold-trophy-pikachu-goldin-30th-anniversary-auction",
+     "quote": "US$982,100 at Goldin in March 2026"
+    }
+   ]
+  }
+ ]
+}

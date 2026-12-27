@@ -1,133 +1,97 @@
 {
- "total": 2311,
- "stampFrom": 153,
- "endCard": 2193,
+ "total": 2017,
+ "stampFrom": 123,
+ "endCard": 1885,
  "scenes": [
   {
-   "id": "hook",
-   "type": "hook",
+   "id": "accroche",
+   "type": "macro",
    "from": 0,
-   "dur": 84
-  },
-  {
-   "id": "gagner",
-   "type": "battle",
-   "from": 84,
-   "dur": 92
+   "dur": 141
   },
   {
    "id": "japon",
    "type": "place",
-   "from": 176,
-   "dur": 98
+   "from": 141,
+   "dur": 86
   },
   {
-   "id": "makuhari",
-   "type": "place",
-   "from": 274,
-   "dur": 80
-  },
-  {
-   "id": "premier",
-   "type": "booster",
-   "from": 354,
+   "id": "tournoi",
+   "type": "battle",
+   "from": 227,
    "dur": 102
   },
   {
-   "id": "coupe",
-   "type": "myth",
-   "from": 456,
-   "dur": 117
-  },
-  {
-   "id": "trophee",
-   "type": "pokemon",
-   "from": 573,
-   "dur": 75
-  },
-  {
    "id": "podium",
-   "type": "compare",
-   "from": 648,
-   "dur": 159
+   "type": "stack",
+   "from": 329,
+   "dur": 198
   },
   {
-   "id": "arita",
-   "type": "quote",
-   "from": 807,
-   "dur": 105
+   "id": "coupes",
+   "type": "macro",
+   "from": 527,
+   "dur": 123
   },
   {
-   "id": "dracaufeu",
+   "id": "texte",
+   "type": "macro",
+   "from": 650,
+   "dur": 112
+  },
+  {
+   "id": "traduit",
+   "type": "macro",
+   "from": 762,
+   "dur": 203
+  },
+  {
+   "id": "coupefile",
    "type": "card",
-   "from": 912,
-   "dur": 79
-  },
-  {
-   "id": "pouvoir",
-   "type": "card",
-   "from": 991,
-   "dur": 101
-  },
-  {
-   "id": "priorite",
-   "type": "place",
-   "from": 1092,
-   "dur": 138
-  },
-  {
-   "id": "quatre",
-   "type": "counter",
-   "from": 1230,
-   "dur": 170
+   "from": 965,
+   "dur": 76
   },
   {
    "id": "mewtwo",
-   "type": "card",
-   "from": 1400,
-   "dur": 114
+   "type": "macro",
+   "from": 1041,
+   "dur": 192
   },
   {
-   "id": "sept",
-   "type": "counter",
-   "from": 1514,
-   "dur": 84
-  },
-  {
-   "id": "finale",
+   "id": "lieu",
    "type": "place",
-   "from": 1598,
-   "dur": 116
+   "from": 1233,
+   "dur": 64
   },
   {
-   "id": "encheres",
-   "type": "place",
-   "from": 1714,
-   "dur": 73
+   "id": "monde",
+   "type": "macro",
+   "from": 1297,
+   "dur": 93
   },
   {
-   "id": "prix1",
+   "id": "message",
+   "type": "macro",
+   "from": 1390,
+   "dur": 135
+  },
+  {
+   "id": "vente",
    "type": "card",
-   "from": 1787,
-   "dur": 162
+   "from": 1525,
+   "dur": 218
   },
   {
-   "id": "prix2",
-   "type": "counter",
-   "from": 1949,
-   "dur": 121
-  },
-  {
-   "id": "gagnee",
-   "type": "pokemon",
-   "from": 2070,
-   "dur": 69
+   "id": "triple",
+   "type": "compare",
+   "from": 1743,
+   "dur": 111
   },
   {
    "id": "outro",
    "type": "outro",
-   "from": 2139,
-   "dur": 172
+   "from": 1854,
+   "dur": 163
   }
  ]
 }

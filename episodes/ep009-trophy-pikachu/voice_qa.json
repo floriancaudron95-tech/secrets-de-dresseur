@@ -1,5 +1,33 @@
 {
- "transcript": "Cette carte Pikachu, tu ne pouvais pas l'acheter. Pour l'avoir, il fallait gagner un tournoi. Japon, juin 1997. À Makuhari, près de Tokyo, se joue le tout premier tournoi officiel du jeu de cartes Pokémon. Les meilleurs ne repartent pas avec une coupe, mais avec une carte. Dessus, Pikachu brandit un trophée, en or pour le premier, en argent pour le deuxième, en bronze pour le troisième. Son dessinateur ? Mitsuhiro Arita, qui a aussi signé le célèbre Dracaufeu du set de base. Et la carte cache un pouvoir dans la vraie vie. Son texte promet au champion une entrée prioritaire à un tournoi officiel. Combien de Pikachu en or ? Selon PSA, quatre seulement ont été remis ce week-end-là. Deux ans plus tard, nouvelle carte de champion avec Mewtwo. Sept exemplaires pour sept vainqueurs régionaux. C'était leur ticket pour la finale, le Secret Super Battle. Et aujourd'hui ? En mars 2026, un Pikachu en or noté 8 sur 10 se vend 982 100 dollars. Sept mois plus tard, à la même note, plus de 3 millions. Une carte qu'on ne pouvait que gagner. Et toi, tu l'aurais gardée ou vendue ?",
- "ratio": 1.0,
- "diffs": []
+ "transcript": "Cette carte Pikachu, tu ne pouvais pas l'acheter. Il fallait la gagner. Japon, juin 1997. C'est le tout premier tournoi officiel du jeu de cartes Pokémon. Les champions reçoivent un Pikachu avec une coupe en or, les deuxièmes en argent, les troisièmes en bronze. Et regarde bien, à chaque place perdue, la coupe rapetisse. Mais le vrai secret est écrit juste en dessous. On traduit ? Ici, champion. Là, en présentant cette carte, tu entres en priorité au tournoi officiel. Ta carte, c'est aussi ton coupe-file. 1999. Encore plus fort avec Mewtwo. Sa carte t'ouvre les portes d'une finale dont le lieu est tenu secret. 2004, championnat du monde. Pikachu revient avec un message : « Si tu as gagné cette carte, reviens te battre l'an prochain ». Et le Pikachu en or de 1997 ? En octobre 2026, l'un d'eux se vend plus de 3 millions de dollars, plus du triple d'un autre à la même note, sept mois plus tôt. Et toi, tu l'aurais gardé ou vendu ?",
+ "ratio": 0.9818181818181818,
+ "diffs": [
+  [
+   "replace",
+   [
+    "championnats"
+   ],
+   [
+    "championnat"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "gardée"
+   ],
+   [
+    "gardé"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "vendue"
+   ],
+   [
+    "vendu"
+   ]
+  ]
+ ]
 }

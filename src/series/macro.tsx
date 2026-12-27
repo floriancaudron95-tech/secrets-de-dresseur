@@ -41,10 +41,11 @@ export const Macro: React.FC<{x: SceneCtx}> = ({x}) => {
   const head: string[] | undefined = s.headline;
   const spots: (Spot & {t: number})[] = [{at: undefined, rect: s.start as Rect | undefined, t: -99, frame: false}, ...((s.spots ?? []) as Spot[]).map((q) => ({...q, t: x.beat(q.at, 0.3)}))];
   // cadrage d'un rectangle : centre visé et largeur de l'image à l'écran
-  const viewH = head ? 640 : 720, cyView = head ? 780 : 690;
+  const two = (head?.length ?? 0) > 1;
+  const viewH = head ? 640 : 720, cyView = two ? 805 : head ? 780 : 690;
   const pose = (r: Rect = FULL) => {
     const full = r[2] >= 0.99;
-    const W = full ? Math.min(VIEW.w * 0.76, (head ? 830 : 930) / ratio) : Math.min(VIEW.w / r[2], viewH * 0.62 / (r[3] * ratio), 4200);
+    const W = full ? Math.min(VIEW.w * 0.76, (two ? 730 : head ? 830 : 930) / ratio) : Math.min(VIEW.w / r[2], viewH * 0.62 / (r[3] * ratio), 4200);
     return {W, px: r[0] + r[2] / 2, py: r[1] + r[3] / 2, cy: full ? cyView : cyView - 60, full: full ? 1 : 0};
   };
   let p = pose(spots[0].rect), cur = 0;

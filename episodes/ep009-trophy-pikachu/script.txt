@@ -1,12 +1,12 @@
-# Secrets de Dresseur — Les Pikachu trophées
+# Secrets de Dresseur — Pikachu trophée (v2 : on lit la vraie carte à l'écran)
 # Balisage : {affiché|prononcé} · [tag] = direction de jeu (non affichée)
 # <0.6> = silence ajouté (secondes) · une ligne = un paragraphe
-[curious] Cette carte Pikachu, tu ne pouvais pas l'acheter. <0.2> Pour l'avoir, il fallait gagner un tournoi ! <0.45>
-Japon, juin {1997|mille neuf cent quatre-vingt-dix-sept}. <0.2> À Makuhari, près de Tokyo, se joue le tout premier tournoi officiel du jeu de cartes Pokémon. <0.3>
-Les meilleurs ne repartent pas avec une coupe, mais avec une carte. <0.2> Dessus, Pikachu brandit un trophée : en or pour le premier, en argent pour le deuxième, en bronze pour le troisième. <0.3>
-Son dessinateur ? <0.15> Mitsuhiro Arita, qui a aussi signé le célèbre Dracaufeu du Set de Base. <0.3>
-[whispers] Et la carte cache un pouvoir... <0.2> dans la vraie vie ! Son texte promet au champion une entrée prioritaire à un tournoi officiel. <0.3>
-Combien de Pikachu en or ? <0.2> Selon {PSA|P S A}, quatre seulement ont été remis ce week-end-là. <0.3>
-Deux ans plus tard, nouvelle carte de champion, avec {Mewtwo|Miou-tou}. <0.2> Sept exemplaires, pour sept vainqueurs régionaux. <0.2> C'était leur ticket pour la finale : le « Secret Super Battle ». <0.3>
-[excited] Et aujourd'hui ? <0.2> En mars {2026|deux mille vingt-six}, un Pikachu en or noté {8|huit} sur {10|dix} se vend {982 100|neuf cent quatre-vingt-deux mille cent} dollars. <0.3> Sept mois plus tard, à la même note... <0.3> plus de {3|trois} millions ! <0.3>
-Une carte qu'on ne pouvait que gagner. <0.2> [playfully] Et toi, tu l'aurais gardée, ou vendue ?
+[mischievously] Cette carte Pikachu, tu ne pouvais pas l'acheter. <0.15> Il fallait la gagner ! <0.35>
+[curious] Japon, juin {1997.|mille neuf cent quatre-vingt-dix-sept.} <0.15> C'est le tout premier tournoi officiel du jeu de cartes Pokémon. <0.25>
+Les champions reçoivent un Pikachu avec une coupe en or. <0.2> Les deuxièmes, en argent. <0.2> Les troisièmes, en bronze. <0.2> [playfully] Et regarde bien : à chaque place perdue, la coupe rapetisse ! <0.3>
+[whispers] Mais le vrai secret est écrit juste en dessous. <0.2> On traduit ? <0.25>
+Ici : « champion ». <0.2> Là : « en présentant cette carte »... <0.25> [excited] « tu entres en priorité au tournoi officiel » ! <0.2> Ta carte, c'est aussi ton coupe-file. <0.3>
+{1999.|Mille neuf cent quatre-vingt-dix-neuf.} <0.15> Encore plus fort, avec {Mewtwo.|Miou-tou.} <0.15> Sa carte t'ouvre les portes d'une finale... <0.2> [whispers] dont le lieu est tenu secret ! <0.3>
+[curious] {2004,|Deux mille quatre,} championnats du monde. <0.15> Pikachu revient, avec un message : si tu as gagné cette carte, reviens te battre l'an prochain. <0.3>
+[excited] Et le Pikachu en or de {1997 ?|mille neuf cent quatre-vingt-dix-sept ?} <0.2> En octobre {2026,|deux mille vingt-six,} l'un d'eux se vend plus de {3|trois} millions de dollars. <0.2> Plus du triple d'un autre, à la même note, sept mois plus tôt ! <0.3>
+[playfully] Et toi, tu l'aurais gardée, ou vendue ?
