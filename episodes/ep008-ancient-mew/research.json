@@ -1,0 +1,31 @@
+{"facts": [
+ {"claim": "La carte est écrite en runes, mais la langue est l'anglais", "proofs": [
+  {"source": "Poképédia", "url": "https://www.pokepedia.fr/Mew_Antique_(Promo)", "quote": "Cette carte est écrite en utilisant des runes . Néanmoins, le langage reste l'anglais"},
+  {"source": "Screen Rant", "url": "https://screenrant.com/pokemon-tcg-ancient-mew-promo-card-value-rarity/", "quote": "its text is written in runes"},
+  {"source": "Carte (image)", "image": "mew-antique", "quote": "runes lisant MEW, HP 30, PSYCHE 40, NEW SPECIES, LITTLE GOD... OR EVIL"}]},
+ {"claim": "Distribuée au cinéma avec une place pour Pokémon 2 (une des quatre cartes offertes)", "proofs": [
+  {"source": "Poképédia", "url": "https://www.pokepedia.fr/Mew_Antique_(Promo)", "quote": "l'une des quatre distribuées au cinéma pour l'achat d'une place pour le film Pokémon 2"},
+  {"source": "Screen Rant", "url": "https://screenrant.com/pokemon-tcg-ancient-mew-promo-card-value-rarity/", "quote": "Certain movie theaters would give out these cards when tickets were sold"}]},
+ {"claim": "Sortie du film en France le 20 décembre 2000", "proofs": [
+  {"source": "Poképédia", "url": "https://www.pokepedia.fr/Pok%C3%A9mon_2_:_Le_pouvoir_est_en_toi", "quote": "France : 20 décembre 2000 au cinéma"},
+  {"source": "Wikipédia", "url": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon_2_:_Le_pouvoir_est_en_toi", "quote": "Europe : 20 décembre 2000"}]},
+ {"claim": "Une carte jointe invitait à venir à la Ligue pour pouvoir la décoder", "proofs": [
+  {"source": "Carton français (image)", "image": "mew-antique-carton", "quote": "Tu y recevras un tapis de jeu inédit qui te permettra de décoder cette carte mystérieuse"},
+  {"source": "Poképédia", "url": "https://www.pokepedia.fr/Mew_Antique_(Promo)", "quote": "accompagnée d'une carte indiquant d'aller traduire la carte à la Ligue Pokémon"},
+  {"source": "Screen Rant", "url": "https://screenrant.com/pokemon-tcg-ancient-mew-promo-card-value-rarity/", "quote": "Wizards of the Coast providing a translation sheet at events"}]},
+ {"claim": "30 PV ; attaque « Psyche », traduite officiellement Psyko-Griffe", "proofs": [
+  {"source": "Poképédia", "url": "https://www.pokepedia.fr/Mew_Antique_(Promo)", "quote": "la traduction officielle française pour cette carte"},
+  {"source": "Carte (image)", "image": "mew-antique", "quote": "HP 30 / PSYCHE 40 en runes"}]},
+ {"claim": "« New species. Little god... or evil » : nouvelle espèce, petit dieu ou diable", "proofs": [
+  {"source": "Poképédia", "url": "https://www.pokepedia.fr/Mew_Antique_(Promo)", "quote": "New species Little god... or evil"},
+  {"source": "Carte (image)", "image": "mew-antique", "quote": "texte du bas de la carte"}]},
+ {"claim": "Dans le film, elle est à l'origine de la collection de Gelardan (Lawrence III)", "proofs": [
+  {"source": "Poképédia", "url": "https://www.pokepedia.fr/Mew_Antique_(Promo)", "quote": "la carte qui a marqué le début de la collection de Gelardan"},
+  {"source": "Screen Rant", "url": "https://screenrant.com/pokemon-tcg-ancient-mew-promo-card-value-rarity/", "quote": "the reason that the antagonist, Lawrence III, started his collection"}]},
+ {"claim": "Premières versions japonaises : « Nintedo »", "proofs": [
+  {"source": "Poképédia", "url": "https://www.pokepedia.fr/Mew_Antique_(Promo)", "quote": "Au Japon, les premières versions de cette carte indiquaient Nintedo au lieu de Nintendo"},
+  {"source": "PriceCharting", "url": "https://www.pricecharting.com/game/pokemon-japanese-promo/ancient-mew-nintedo-error", "quote": "Ancient Mew [Nintedo Error]"}]},
+ {"claim": "Inutilisable en tournoi officiel", "proofs": [
+  {"source": "Poképédia", "url": "https://www.pokepedia.fr/Mew_Antique_(Promo)", "quote": "Carte non utilisable dans les tournois officiels"},
+  {"source": "Annonce eBay (extrait)", "url": "https://www.ebay.com/itm/176551493648", "excerpt": "Movie Promo, Not Tournament Legal"}]}
+]}

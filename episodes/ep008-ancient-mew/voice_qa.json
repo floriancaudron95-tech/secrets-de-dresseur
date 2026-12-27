@@ -1,23 +1,24 @@
 {
- "transcript": "En 2000, aux États-Unis, un billet de cinéma pouvait te rapporter une carte Pokémon écrite dans une langue que personne ne savait lire. Son nom : Ancient Mew. Pendant la première semaine de « Pokémon 2 : Le pouvoir est en toi », les spectateurs la recevaient avec leur place. Au Japon, elle avait déjà été distribuée dans les cinémas en 1999 pour la sortie du même film. Mais regarde bien la carte. Ni anglais, ni japonais. Tout le texte est écrit avec d'étranges symboles. Ce sont des runes, des alphabets anciens d'Europe du Nord mélangés entre eux. Une fois déchiffrés, on peut y lire « Mew, nouvelle espèce » et une question mystérieuse : « Petit dieu ou démon ? » Les toutes premières cartes japonaises cachent aussi une erreur. Sur la bordure, il est écrit « Ninetedo ». Il manque un N ! Cette coquille est aujourd'hui recherchée par les collectionneurs. Et combien vaut une Ancient Mew ? Selon son état, de quelques dizaines à quelques centaines de dollars. Et en 2019, elle a même été réimprimée au Japon pour le film « Mewtwo Contre-Attaque Évolution ». Et toi, tu l'as eue, ta carte aux runes ?",
- "ratio": 0.9891304347826086,
+ "transcript": "Cette carte Pokémon est écrite en anglais et pourtant, tu ne peux pas la lire. Regarde en haut, à gauche, trois signes : M, E, W, Mew. Ce sont des runes, de vieilles lettres du nord de l'Europe. France, Noël 2000. Avec ta place pour le deuxième film Pokémon, tu pouvais recevoir cette Mew antique. Et un petit mot : « Viens à la ligue, tu auras de quoi décoder cette carte mystérieuse. » Alors, on la décode ? En haut à droite, 30 points de vie. Au milieu, l'attaque : Psyqui. En français : Psychogriffe. Et tout en bas, le message le plus étrange : « Nouvelle espèce, petit dieu ou diable ? » Dans le film, c'est même cette carte qui a lancé la collection du méchant, Gelardan. Et au Japon, les premières versions cachent une faute : « Nintedo », il manque un N. Mais le plus fou ? Une attaque, des points de vie et interdiction de la jouer en tournoi officiel. Et toi, tu l'avais déjà décodée ?",
+ "ratio": 0.9841269841269841,
  "diffs": [
   [
    "replace",
    [
-    "déchiffrées"
+    "psyche"
    ],
    [
-    "déchiffrés"
+    "psyqui"
    ]
   ],
   [
    "replace",
    [
-    "nintedo"
+    "psyko",
+    "griffe"
    ],
    [
-    "ninetedo"
+    "psychogriffe"
    ]
   ]
  ]
