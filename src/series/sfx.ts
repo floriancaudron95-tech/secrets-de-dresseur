@@ -102,6 +102,18 @@ const BY_TYPE: Record<string, (b: B) => void> = {
     add(tA, 'beep', 0.35);
     add(tA + 6, 'whoosh', 0.3);
   },
+  macro: ({s, beat, w, add}) => {
+    if (s.headline) add(0, 'boom', 0.4); else add(1, 'whoosh', 0.3);
+    ((s.spots ?? []) as {at?: number; text?: string; textAt?: number; letters?: number[]}[]).forEach((q) => {
+      const t = beat(q.at, 0.3); add(t - 5, 'whoosh', 0.32);
+      if (!q.text) return;
+      const tT = num(q.textAt) ? w(q.textAt as number) : t + 10;
+      if (q.letters) q.letters.forEach((l) => add(w(l), 'pop', 0.45));
+      else [...q.text].slice(0, 12).forEach((_, k) => { if (k % 2 === 0) add(tT + k * 2, 'type', 0.22); });
+      add((q.letters ? w(q.letters[q.letters.length - 1]) : tT + q.text.length * 2) + 6, 'sparkle', 0.4);
+    });
+  },
+  stack: ({s, beat, add}) => { const c = (s.cards ?? []) as {at?: number}[]; c.forEach((q, k) => add(beat(q.at, 0.04 + k * (0.55 / c.length)), 'whoosh', 0.35)); },
   outro: ({s, w, add}) => {
     if (s.verdict) add(2, 'stamp', 0.6);
     const pEnd = num(s.card) ? Math.max(12, w(s.card)) : 36;
@@ -129,7 +141,7 @@ export function planSfx(spec: EpisodeSpec, words: Words): {fps: number; totalFra
     });
   });
   // signature de série : tampon #00X après l'accroche
-  push(tl.stampFrom, 'jingle', 0.62, 3.4);
+  push(tl.stampFrom, 'jingle', (spec.v ?? 1) >= 2 ? 0.4 : 0.62, (spec.v ?? 1) >= 2 ? 2 : 3.4);
   // un seul bruitage d'un même nom par image, et pas de doublon serré (< 2 images)
   cues.sort((a, b) => a.at - b.at);
   const out: Cue[] = [];

@@ -31,6 +31,10 @@ export type EpisodeSpec = {
   title: string;            // titre long (métadonnées)
   stamp: string;            // titre du tampon, 2 à 4 mots en capitales
   accent: AccentName;
+  /** version du langage visuel : 2 = tampon discret, images réelles en grand, rythme resserré (contrôles renforcés) */
+  v?: number;
+  /** images de cartes absentes de pokemontcg.io / TCGdex : {nom: {url}} (scripts/fetch_cards.py) */
+  cards?: Record<string, {url: string; page?: string}>;
   category: 'cartes' | 'jeux' | 'origines' | 'anime' | 'pop';
   fps: number;
   tail: number;
@@ -42,7 +46,7 @@ export type EpisodeSpec = {
   /** sous-titres : mot en minuscules → nom | nombre | vedette | alerte */
   keywords: Record<string, 'nom' | 'nombre' | 'vedette' | 'alerte'>;
   scenes: SceneSpec[];
-  thumbnail: {pokemon?: number; lines: string[]; banner: string; bannerHighlight?: string; bg?: string};
+  thumbnail: {pokemon?: number; tcg?: string; lines: string[]; banner: string; bannerHighlight?: string; bg?: string};
 };
 
 export type Words = {duration: number; words: {text: string; start: number; end: number; para?: number}[]};

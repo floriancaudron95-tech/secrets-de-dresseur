@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
-"""Télécharge les images réelles des cartes citées par un épisode (champ « tcg » d'episode.json,
-identifiant pokemontcg.io, ex. « base1-4 » = Dracaufeu du Set de Base) vers public/cards/<id>.png.
+"""Télécharge les images réelles des cartes citées par un épisode (champ « tcg ») vers public/cards/<id>.png.
   python3 scripts/fetch_cards.py ep004-charizard-1st-edition
-Trouver un identifiant : https://api.pokemontcg.io/v2/cards?q=name:charizard set.id:base1
-Les images sont des visuels officiels (© Nintendo / Creatures / GAME FREAK), utilisées pour illustrer le propos."""
-import json, os, sys, time, urllib.request
+  python3 scripts/fetch_cards.py --find "mew" [fr|en|ja]     cherche des cartes (TCGdex) : identifiant, nom, image
+Ordre de recherche : 1. déjà là ; 2. bloc « cards » d'episode.json : {"mew-antique": {"url": "https://…png", "page": "https://…"}} ;
+3. pokemontcg.io (ex. « base1-4 ») ; 4. TCGdex (« fr:base1-4 », « ja:PMCG1-006 » : version dans cette langue).
+Les petites images sont agrandies (Lanczos + netteté) pour supporter les gros plans du gabarit macro.
+Visuels officiels (© Nintendo / Creatures / GAME FREAK), utilisés pour illustrer le propos."""
+import io, json, os, sys, time, urllib.parse, urllib.request
+from PIL import Image, ImageFilter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-API = "https://api.pokemontcg.io/v2/cards/"
+DST = os.path.join(ROOT, "public", "cards")
 
 
 def collect(o, out):
@@ -20,26 +23,52 @@ def collect(o, out):
     return out
 
 
-def get(url):
-    for attempt in range(4):
+def get(url, tries=3):
+    for k in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "secrets-de-dresseur"}), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "secrets-de-dresseur/2.0"}), timeout=40) as r:
                 return r.read()
-        except Exception as e:
-            if attempt == 3: raise
-            time.sleep(2 ** (attempt + 1))
+        except Exception:
+            if k == tries - 1: raise
+            time.sleep(2 ** (k + 1))
 
 
-slug = sys.argv[1]
-spec = json.load(open(os.path.join(ROOT, "episodes", slug, "episode.json")))
-ids = sorted(collect(spec["scenes"], set()))
-os.makedirs(os.path.join(ROOT, "public", "cards"), exist_ok=True)
-for cid in ids:
-    dst = os.path.join(ROOT, "public", "cards", f"{cid}.png")
-    if os.path.exists(dst):
-        print(f"carte {cid} : déjà là"); continue
-    meta = json.loads(get(API + cid))["data"]
-    data = get(meta["images"]["large"])
-    open(dst, "wb").write(data)
-    print(f"carte {cid} : {meta['name']} ({meta['set']['name']}) -> {dst}")
-print(f"{len(ids)} carte(s) réelle(s)")
+def tcgdex(cid):
+    lang, _, i = cid.rpartition(":")
+    meta = json.loads(get(f"https://api.tcgdex.net/v2/{lang or 'en'}/cards/{urllib.parse.quote(i)}"))
+    if not meta.get("image"): raise RuntimeError(f"TCGdex connaît {cid} ({meta.get('name')}) mais n'a pas d'image")
+    return get(meta["image"] + "/high.png"), f"TCGdex · {meta['name']} ({meta['set']['name']})"
+
+
+def ptcg(cid):
+    meta = json.loads(get("https://api.pokemontcg.io/v2/cards/" + cid, 2))["data"]
+    return get(meta["images"]["large"]), f"pokemontcg.io · {meta['name']} ({meta['set']['name']})"
+
+
+def main():
+    if sys.argv[1] == "--find":
+        lang = sys.argv[3] if len(sys.argv) > 3 else "fr"
+        for c in json.loads(get(f"https://api.tcgdex.net/v2/{lang}/cards?name={urllib.parse.quote(sys.argv[2])}")):
+            print(f"{lang}:{c['id']:<16} {c['name']:<28} {'image' if c.get('image') else '—'}")
+        return
+    spec = json.load(open(os.path.join(ROOT, "episodes", sys.argv[1], "episode.json")))
+    ids = sorted(collect([spec["scenes"], spec.get("thumbnail", {})], set()))
+    os.makedirs(DST, exist_ok=True)
+    for cid in ids:
+        dst = os.path.join(DST, cid + ".png")
+        if os.path.exists(dst): print(f"carte {cid} : déjà là"); continue
+        custom = spec.get("cards", {}).get(cid)
+        if custom: data, name = get(custom["url"]), custom.get("page", custom["url"])
+        elif ":" in cid: data, name = tcgdex(cid)
+        else:
+            try: data, name = ptcg(cid)
+            except Exception as e: print(f"pokemontcg.io : {e} ; essai TCGdex"); data, name = tcgdex(cid)
+        im = Image.open(io.BytesIO(data)).convert("RGBA")
+        if im.width < 1000:
+            im = im.resize((1500, round(1500 * im.height / im.width)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2.2, 90, 2))
+        im.save(dst, optimize=True)
+        print(f"carte {cid} : {name} -> {im.width}×{im.height}")
+    print(f"{len(ids)} carte(s) réelle(s)")
+
+
+main()

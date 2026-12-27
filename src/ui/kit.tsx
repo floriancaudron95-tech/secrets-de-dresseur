@@ -133,6 +133,19 @@ export const EpisodeStamp: React.FC<{from: number; dur: number; num: string; tit
   );
 };
 
+/** Signature v2 : étiquette compacte en haut de l'écran ; l'image du récit reste visible (la v1 masquait tout au moment où l'on décroche). */
+export const EpisodeTag: React.FC<{from: number; title: string; accent: string; dur?: number}> = ({from, title, accent, dur = 54}) => {
+  const f = useCurrentFrame() - from;
+  if (f < 0 || f > dur) return null;
+  const y = -260 * (1 - backOut(lin(f, 0, 9))) - 320 * easeIn(lin(f, dur - 8, dur));
+  return (
+    <div style={{position: 'absolute', left: 0, right: 0, top: 226, transform: `translateY(${y}px)`, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+      <div style={{background: C.nuit, border: `${PX}px solid ${accent}`, padding: '16px 26px 12px', fontFamily: FONT.titre, fontSize: 28, color: C.or}}>SECRETS DE <span style={{color: C.craie}}>DRESSEUR</span></div>
+      <div style={{background: accent, padding: '8px 22px', fontFamily: FONT.jeu, fontWeight: 700, fontSize: 40, color: C.nuit}}>{title}</div>
+    </div>
+  );
+};
+
 /** Petit rappel de la série en haut à droite. */
 export const BrandBug: React.FC<{num: string; hideFrom?: number[][]}> = ({num, hideFrom = []}) => {
   const f = useCurrentFrame();

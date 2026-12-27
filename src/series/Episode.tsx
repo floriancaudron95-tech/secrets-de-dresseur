@@ -3,16 +3,16 @@
 //  (passés en props par scripts/build.sh). Aucune ligne de code à écrire par épisode.
 // ─────────────────────────────────────────────────────────────
 import React, {useMemo} from 'react';
-import {AbsoluteFill, Audio, CalculateMetadataFunction, Sequence, staticFile} from 'remotion';
+import {AbsoluteFill, Audio, CalculateMetadataFunction, Img, Sequence, staticFile} from 'remotion';
 import {C, FONT, KW, PX} from '../brand/theme';
 import {rays, sparkle, stars} from '../engine/art';
 import {Preload} from '../engine/assets';
 import {PixelStage} from '../engine/PixelStage';
 import {dither, rect, hash, variant, vgrad} from '../engine/pixel';
-import {EpisodeStamp, LcdOverlay, PixelWipe, pixelOutline, SeriesLogo} from '../ui/kit';
+import {EpisodeStamp, EpisodeTag, LcdOverlay, PixelWipe, pixelOutline, SeriesLogo} from '../ui/kit';
 import {Subtitles} from '../ui/Subtitles';
 import {backdrop} from './backdrops';
-import {ACCENTS, episodeImages, EpisodeSpec, front, frontPath, makeTimeline, sceneCtx, Words} from './core';
+import {ACCENTS, cardPath, episodeImages, EpisodeSpec, front, frontPath, makeTimeline, sceneCtx, Words} from './core';
 import {TEMPLATES} from './templates';
 
 export type EpisodeProps = {spec: EpisodeSpec | null; words: Words | null; withAudio?: boolean; showSafe?: boolean};
@@ -52,7 +52,7 @@ export const SeriesEpisode: React.FC<EpisodeProps> = ({spec, words, withAudio = 
         })}
         <LcdOverlay opacity={0.06} />
         {tl.scenes.slice(1).map((s, k) => (s.wipe === false ? null : <PixelWipe key={'w' + s.id} at={s.from} half={6} accent={wipeCols[k % wipeCols.length]} dir={k % 2 ? -1 : 1} />))}
-        <EpisodeStamp from={tl.stampFrom} dur={Math.max(30, stampDur)} num={num} title={spec.stamp} accent={a.main} />
+        {(spec.v ?? 1) >= 2 ? <EpisodeTag from={tl.stampFrom} title={spec.stamp} accent={a.main} /> : <EpisodeStamp from={tl.stampFrom} dur={Math.max(30, stampDur)} num={num} title={spec.stamp} accent={a.main} />}
         <Subtitles words={tl.words} fps={tl.fps} keywords={spec.keywords} palette={palette} hide={[[tl.endCard, tl.total]]} />
         {showSafe ? <SafeZones /> : null}
         {withAudio ? (
@@ -85,7 +85,7 @@ export const SeriesThumbnail: React.FC<{spec: EpisodeSpec | null}> = ({spec}) =>
   if (!spec) return <Missing />;
   const a = ACCENTS[spec.accent] ?? ACCENTS.rose;
   const t = spec.thumbnail;
-  const id = t.pokemon;
+  const id = t.tcg ? undefined : t.pokemon;
   const draw = (c: CanvasRenderingContext2D) => {
     if (t.bg) { backdrop(c, t.bg, 0, a, {scroll: 100}); dither(c, 0, 0, 180, 320, C.nuit, 0.45); }
     else vgrad(c, 0, 0, 180, 320, ['#0d0b26', C.nuit, a.dark, a.main]);
@@ -123,6 +123,7 @@ export const SeriesThumbnail: React.FC<{spec: EpisodeSpec | null}> = ({spec}) =>
     <Preload images={id ? [frontPath(id)] : []}>
       <AbsoluteFill style={{background: C.nuit}}>
         <PixelStage draw={draw} />
+        {t.tcg ? <Img src={staticFile(cardPath(t.tcg))} style={{position: 'absolute', left: 310, top: 800, width: 460, borderRadius: 20, transform: 'rotate(4deg)', boxShadow: '0 0 0 8px #12122a, 14px 18px 0 rgba(0,0,0,0.5)'}} /> : null}
         <div style={{position: 'absolute', left: 0, right: 0, top: 262, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 28}}>
           <SeriesLogo scale={0.82} />
         </div>

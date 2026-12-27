@@ -53,6 +53,11 @@ if os.path.exists(pub):
 else:
     check("publication", False, "publish.json absent")
 
+# Recherche vérifiable (v2) : chaque fait prouvé par une citation retrouvée dans la page (scripts/research.py)
+if json.load(open(os.path.join(d, "episode.json"))).get("v", 1) >= 2:
+    r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "research.py"), "verify", slug], capture_output=True, text=True)
+    check("preuves", r.returncode == 0, (r.stdout.strip().splitlines() or [r.stderr[-200:]])[-1])
+
 ok = all(c["ok"] for c in checks if c["blocking"])
 json.dump({"slug": slug, "ok": ok, "checks": checks}, open(os.path.join(ROOT, "out", slug, "qa.json"), "w"), ensure_ascii=False, indent=1)
 for c in checks:

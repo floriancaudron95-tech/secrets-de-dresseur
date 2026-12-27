@@ -13,7 +13,7 @@ const spec: EpisodeSpec = JSON.parse(readFileSync(join(dir, 'episode.json'), 'ut
 const words: Words = JSON.parse(readFileSync(join(dir, 'words.json'), 'utf8'));
 
 // ── contrôles de cohérence du storyboard ──
-const TYPES = ['hook', 'place', 'pokemon', 'card', 'booster', 'counter', 'chart', 'quote', 'console', 'battle', 'myth', 'compare', 'grid', 'tv', 'outro'];
+const TYPES = ['hook', 'place', 'pokemon', 'card', 'booster', 'counter', 'chart', 'quote', 'console', 'battle', 'myth', 'compare', 'grid', 'tv', 'outro', 'macro', 'stack'];
 const errors: string[] = [];
 const n = words.words.length;
 const WORD_KEYS = ['word', 'reveal', 'glitch', 'textAt', 'at', 'flip', 'slabAt', 'priceAt', 'open', 'until', 'hit', 'faint', 'card', 'sourceAt'];
@@ -34,7 +34,7 @@ spec.scenes.forEach((s, k) => {
 });
 spec.scenes.forEach((s, k) => {
   const next = spec.scenes[k + 1]?.word ?? n;
-  const nested = [...(s.focus ?? []), ...(s.stamps ?? []), ...(s.items ?? [])] as {at?: number}[];
+  const nested = [...(s.focus ?? []), ...(s.stamps ?? []), ...(s.items ?? []), ...(s.spots ?? []), ...(s.cards ?? []), ...((s.spots ?? []) as {textAt?: number; letters?: number[]}[]).flatMap((q) => [{at: q.textAt}, ...(q.letters ?? []).map((at) => ({at}))])] as {at?: number}[];
   nested.forEach((q) => { if (typeof q.at === 'number' && (q.at < s.word || q.at >= next)) errors.push(`scène ${s.id} : repère ${q.at} hors de la scène`); });
 });
 if (spec.scenes[spec.scenes.length - 1]?.type !== 'outro') errors.push('la dernière scène doit être « outro »');
@@ -45,6 +45,26 @@ tl.scenes.forEach((s) => {
   if (d < 45) errors.push(`scène ${s.id} : ${d} images seulement (< 1,5 s)`);
   if (d > 300) errors.push(`scène ${s.id} : ${(d / 30).toFixed(1)} s (> 10 s, trop statique)`);
 });
+// ── langage visuel v2 : rythme, accroche lisible sans le son, images réelles, textes qui tiennent ──
+if ((spec.v ?? 1) >= 2) {
+  const first = spec.scenes[0];
+  if (!first.headline) errors.push('v2 : la première scène doit avoir « headline » (accroche lisible sans le son)');
+  if (tl.stampFrom > 6.5 * 30) errors.push(`v2 : accroche trop longue (${(tl.stampFrom / 30).toFixed(1)} s, max 6,5 s)`);
+  let real = 0;
+  tl.scenes.forEach((s) => {
+    if (s.type === 'macro' || s.type === 'stack' || s.tcg) real += s.dur;
+    const beats = [0, ...[...(s.spots ?? []), ...(s.cards ?? []), ...(s.items ?? []), ...(s.stamps ?? []), s].flatMap((q: {at?: number; textAt?: number; letters?: number[]; reveal?: number; flip?: number; hit?: number; slabAt?: number; priceAt?: number; until?: number}) => [q.at, q.textAt, q.reveal, q.flip, q.hit, q.slabAt, q.priceAt, q.until, ...(q.letters ?? [])])
+      .filter((v): v is number => typeof v === 'number').map((v) => tl.wf(v) - s.from), s.type === 'outro' ? tl.endCard - s.from : s.dur].sort((p, q) => p - q);
+    const gap = Math.max(...beats.slice(1).map((b, k) => b - beats[k]));
+    if (gap > 120) errors.push(`v2 : scène ${s.id} : ${(gap / 30).toFixed(1)} s sans événement visuel (max 4 s)`);
+    if (s.sub && String(s.sub).length > 25) errors.push(`v2 : scène ${s.id} : « ${s.sub} » trop long (25 caractères max)`);
+    if (s.type === 'console') (s.lines ?? []).forEach((l: string) => { if (l.length > 8) errors.push(`v2 : scène ${s.id} : ligne de console « ${l} » coupée (8 max)`); });
+    if (s.type === 'place' && s.bg === 'mystery') errors.push(`v2 : scène ${s.id} : décor « mystery » vide à l'écran`);
+  });
+  const share = real / tl.total;
+  if (spec.category === 'cartes' && share < 0.45) errors.push(`v2 : vraies cartes à l'écran ${Math.round(share * 100)} % du temps (min 45 %)`);
+  console.log(`v2 : images réelles ${Math.round(share * 100)} % · accroche ${(tl.stampFrom / 30).toFixed(1)} s`);
+}
 if (errors.length) { console.error('Storyboard invalide :\n  ' + errors.join('\n  ')); process.exit(1); }
 
 const plan = planSfx(spec, words);
