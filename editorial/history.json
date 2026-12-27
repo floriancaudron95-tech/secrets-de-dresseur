@@ -103,6 +103,19 @@
     "facebook": "2026-12-30T12:00:00+01:00"
    },
    "ai_label": true
+  },
+  {
+   "num": 9,
+   "slug": "ep009-trophy-pikachu",
+   "category": "cartes",
+   "topic": "trophy-pikachu",
+   "title": "La carte Pikachu impossible à acheter : il fallait gagner un tournoi",
+   "published": {
+    "youtube": "2027-01-02T16:00:00+01:00",
+    "tiktok": "2027-01-02T19:00:00+01:00",
+    "facebook": "2027-01-02T12:00:00+01:00"
+   },
+   "ai_label": true
   }
  ]
 }
