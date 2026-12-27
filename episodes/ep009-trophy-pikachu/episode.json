@@ -1,0 +1,32 @@
+{
+ "episode": "ep009", "num": 9, "slug": "ep009-trophy-pikachu",
+ "title": "La carte Pikachu impossible à acheter : il fallait gagner un tournoi",
+ "stamp": "LE PIKACHU TROPHÉE", "accent": "or", "category": "cartes",
+ "fps": 30, "tail": 3.2, "lead": 0.15, "hookEnd": 14, "hits": [14, 111, 172],
+ "keywords": {"pikachu": "vedette", "japon": "nom", "makuhari": "nom", "tokyo": "nom", "pokémon": "nom", "1997": "nombre", "2026": "nombre", "or": "vedette", "argent": "vedette", "bronze": "vedette", "arita": "nom", "mitsuhiro": "nom", "dracaufeu": "vedette", "pouvoir": "vedette", "psa": "nom", "quatre": "nombre", "mewtwo": "vedette", "sept": "nombre", "secret": "vedette", "8": "nombre", "10": "nombre", "982": "nombre", "100": "nombre", "3": "nombre", "millions": "nombre", "gagner": "alerte"},
+ "scenes": [
+  {"id": "hook", "word": 0, "music": "hook", "type": "hook", "object": "card", "card": {"pokemon": 25, "element": "electrik", "name": "PIKACHU"}, "reveal": 2, "text": "PAS À VENDRE", "textAt": 6},
+  {"id": "gagner", "word": 8, "music": "hype", "type": "battle", "foe": 6, "ally": 25, "text": "Il faut GAGNER !", "textAt": 11, "hit": 12},
+  {"id": "japon", "word": 15, "music": "context", "type": "place", "bg": "city", "title": "JAPON", "sub": "Juin 1997", "at": 15},
+  {"id": "makuhari", "word": 18, "music": "context", "type": "place", "bg": "stage", "title": "MAKUHARI", "sub": "Près de Tokyo", "at": 19},
+  {"id": "premier", "word": 27, "music": "playful", "type": "booster", "color": "#f2b632", "open": 29, "reveal": 33, "rare": 25},
+  {"id": "coupe", "word": 35, "music": "secret", "type": "myth", "claim": "Le prix : une coupe", "verdict": "NON, UNE CARTE", "at": 43},
+  {"id": "trophee", "word": 47, "music": "build", "type": "pokemon", "pokemon": 25, "bg": "night", "reveal": 48, "label": "PIKACHU", "role": "Il brandit un trophée"},
+  {"id": "podium", "word": 52, "music": "triumph", "type": "compare", "title": "LE PODIUM", "items": [
+   {"pokemon": 25, "label": "OR", "value": "N° 1", "at": 53}, {"pokemon": 25, "label": "ARGENT", "value": "N° 2", "at": 58}, {"pokemon": 25, "label": "BRONZE", "value": "N° 3", "at": 63}]},
+  {"id": "arita", "word": 67, "music": "context", "type": "quote", "name": "MITSUHIRO ARITA", "role": "Illustrateur", "bg": "office", "at": 69},
+  {"id": "dracaufeu", "word": 75, "music": "hype", "type": "card", "tcg": "base1-4", "pokemon": 6, "element": "feu", "name": "DRACAUFEU", "holo": true, "flip": 76},
+  {"id": "pouvoir", "word": 82, "music": "secret", "type": "card", "pokemon": 25, "element": "electrik", "name": "PIKACHU", "flip": false, "stamps": [{"text": "POUVOIR RÉEL", "at": 90, "ok": true}]},
+  {"id": "priorite", "word": 92, "music": "build", "type": "place", "bg": "stage", "title": "ENTRÉE PRIORITAIRE", "sub": "À un tournoi officiel", "at": 97, "source": "Traduction : Bulbapedia", "sourceAt": 99},
+  {"id": "quatre", "word": 104, "music": "secret", "type": "counter", "value": 4, "suffix": " CARTES", "label": "Pikachu en or, juin 1997", "at": 111, "until": 112, "pokemon": 25, "source": "Source : PSA", "sourceAt": 112},
+  {"id": "mewtwo", "word": 118, "music": "context", "type": "card", "pokemon": 150, "element": "psy", "name": "MEWTWO", "holo": true, "flip": 122, "stamps": [{"text": "1999", "at": 127, "ok": true}]},
+  {"id": "sept", "word": 128, "music": "build", "type": "counter", "value": 7, "suffix": " CARTES", "label": "Sept vainqueurs régionaux", "at": 128, "until": 129, "pokemon": 150},
+  {"id": "finale", "word": 134, "music": "secret", "type": "place", "bg": "night", "title": "SECRET SUPER BATTLE", "sub": "Le ticket pour la finale", "at": 136},
+  {"id": "encheres", "word": 144, "music": "context", "type": "place", "bg": "shop", "sign": "ENCHÈRES", "title": "AUX ENCHÈRES", "sub": "Mars 2026", "at": 146},
+  {"id": "prix1", "word": 149, "music": "hype", "type": "card", "pokemon": 25, "element": "electrik", "name": "PIKACHU", "flip": false, "slab": {"label": "PSA", "grade": "8"}, "slabAt": 153, "price": "982 100 $", "priceAt": 159},
+  {"id": "prix2", "word": 161, "music": "triumph", "type": "counter", "value": 3080500, "suffix": " $", "label": "Octobre 2026, même note", "at": 168, "until": 172, "coins": true, "source": "Goldin, 25 octobre 2026", "sourceAt": 170},
+  {"id": "gagnee", "word": 173, "music": "playful", "type": "pokemon", "pokemon": 25, "bg": "stage", "reveal": 174, "label": "PIKACHU", "role": "Le trophée des champions"},
+  {"id": "outro", "word": 180, "music": "outro", "type": "outro", "question": "Et toi, tu l'aurais gardée, ou vendue ?", "card": 186, "pokemon": 25, "verdict": "À GAGNER"}
+ ],
+ "thumbnail": {"pokemon": 25, "lines": ["IMPOSSIBLE", "DE", "L'ACHETER"], "banner": "Le secret du PIKACHU TROPHÉE", "bannerHighlight": "PIKACHU TROPHÉE"}
+}

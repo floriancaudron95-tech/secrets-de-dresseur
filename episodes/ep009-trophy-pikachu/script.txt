@@ -1,0 +1,12 @@
+# Secrets de Dresseur — Les Pikachu trophées
+# Balisage : {affiché|prononcé} · [tag] = direction de jeu (non affichée)
+# <0.6> = silence ajouté (secondes) · une ligne = un paragraphe
+[curious] Cette carte Pikachu, tu ne pouvais pas l'acheter. <0.2> Pour l'avoir, il fallait gagner un tournoi ! <0.45>
+Japon, juin {1997|mille neuf cent quatre-vingt-dix-sept}. <0.2> À Makuhari, près de Tokyo, se joue le tout premier tournoi officiel du jeu de cartes Pokémon. <0.3>
+Les meilleurs ne repartent pas avec une coupe, mais avec une carte. <0.2> Dessus, Pikachu brandit un trophée : en or pour le premier, en argent pour le deuxième, en bronze pour le troisième. <0.3>
+Son dessinateur ? <0.15> Mitsuhiro Arita, qui a aussi signé le célèbre Dracaufeu du Set de Base. <0.3>
+[whispers] Et la carte cache un pouvoir... <0.2> dans la vraie vie ! Son texte promet au champion une entrée prioritaire à un tournoi officiel. <0.3>
+Combien de Pikachu en or ? <0.2> Selon {PSA|P S A}, quatre seulement ont été remis ce week-end-là. <0.3>
+Deux ans plus tard, nouvelle carte de champion, avec {Mewtwo|Miou-tou}. <0.2> Sept exemplaires, pour sept vainqueurs régionaux. <0.2> C'était leur ticket pour la finale : le « Secret Super Battle ». <0.3>
+[excited] Et aujourd'hui ? <0.2> En mars {2026|deux mille vingt-six}, un Pikachu en or noté {8|huit} sur {10|dix} se vend {982 100|neuf cent quatre-vingt-deux mille cent} dollars. <0.3> Sept mois plus tard, à la même note... <0.3> plus de {3|trois} millions ! <0.3>
+Une carte qu'on ne pouvait que gagner. <0.2> [playfully] Et toi, tu l'aurais gardée, ou vendue ?
