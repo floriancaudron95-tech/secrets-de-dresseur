@@ -36,11 +36,12 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 | 0 | Mise à jour + dépendances | `git pull` puis `bash scripts/bootstrap.sh` |
 | 1 | Place dans les files Buffer | `list_posts` (statut programmé) sur les 3 canaux de `editorial/slots.json`. Si un canal a déjà ≥ 7 publications programmées, arrêter sans rien produire (pas de notification). Puis lancer tout de suite l'étape 11 (`next_slots.py`) : si elle renvoie `"enough": true` (au moins 2 épisodes déjà programmés à venir), arrêter aussi sans rien produire ni notifier. |
 | 2 | Sujet | `python3 scripts/next_topic.py` (catégorie la plus en retard sur 50/25/10/10/5). S'il reste moins de 6 sujets « idée », ou aucun dans la catégorie demandée : chercher de nouvelles anecdotes vérifiables (WebSearch) et les ajouter à `editorial/backlog.json` (même format, statut « idée ») avant de continuer. |
-| 3 | Recherche | WebSearch / WebFetch : établir 5 à 10 faits, chacun avec ≥ 2 sources. Les rumeurs sont gardées si elles sont présentées comme telles (voir les règles), sinon écartées. |
+| 3 | Recherche | Voir « Recherche vérifiable ». Lire les vraies pages (`python3 scripts/research.py read <url> [mots]`), écrire `episodes/<slug>/research.json`, puis `python3 scripts/research.py verify <slug>` doit dire OK **avant** d'écrire le script. |
 | 4 | Script | `episodes/<slug>/script.txt` (voir plus bas) |
-| 5 | Voix | `python3 scripts/voice.py <slug> --takes 2 --target 82`. Scribe doit être ≥ 0,97. Sinon corriger la prononciation `{affiché\|prononcé}` et relancer une fois. |
+| 5 | Voix | `python3 scripts/voice.py <slug> --takes 2 --target 62`. Scribe doit être ≥ 0,97. Sinon corriger la prononciation `{affiché\|prononcé}` et relancer une fois. |
 | 6 | Storyboard | `python3 scripts/words.py <slug>` puis écrire `episodes/<slug>/episode.json` |
 | 7 | Métadonnées | `episodes/<slug>/publish.json` |
+| 7 bis | Aperçu | `bash scripts/check_frames.sh <slug> 0 60 130 …` (une image par repère visuel) puis regarder `out/<slug>/frames/planche.png` et corriger. Le rendu complet ne se lance qu'une fois l'aperçu propre. |
 | 8 | Fabrication | `bash scripts/build.sh <slug>`, qui enchaîne : sprites et cartes réelles → contrôles du storyboard → musique → bruitages → rendu → mastering → planche → QA |
 | 9 | Contrôle visuel | Regarder `out/<slug>/review/sheet.png` et `out/<slug>/miniature.png`. Rien ne doit passer sous les sous-titres (y 1230 à 1410) ni dans les marges réseaux. Corriger `episode.json` et relancer l'étape 8 si besoin. |
 | 10 | Hébergement | `python3 scripts/media.py push <slug> --keep <vidéos encore programmées>`. Pour `--keep` : les fichiers `epXXX-*.mp4` des publications encore en attente dans Buffer. |
@@ -54,16 +55,34 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 - Ajouter l'épisode à `editorial/history.json`, avec ses dates par réseau.
 - Faire un commit de `episodes/<slug>/` (sans les .wav), puis `git push origin main`.
 
+## Langage visuel v2 (obligatoire : `"v": 2` dans `episode.json`)
+
+**Pourquoi.** Les statistiques de décembre 2026 : sur TikTok, 6 à 12 s regardées sur environ 80 s. Tout se joue dans les premières secondes. Épisode modèle : `episodes/ep008-ancient-mew`.
+
+- **Montrer l'objet réel, en grand.** Gabarit `macro` : la caméra se promène sur la vraie carte, cadre un détail et affiche sa lecture (`text`, ou `letters` pour un décodage lettre à lettre). `stack` : éventail de vraies cartes.
+- **Accroche lisible sans le son.** La première scène a un `headline` de 1 ou 2 lignes (≤ 18 caractères), présent dès l'image 0.
+- **Aucun temps mort.** Un événement visuel au moins toutes les 4 s. Enchaîner deux `macro` sur la même carte avec `"wipe": false` et `start` = dernier cadre.
+- **Trouver les images** : `python3 scripts/fetch_cards.py --find "nom" [fr|en|ja]` (TCGdex), pokemontcg.io, ou l'image de Poképédia dans le bloc `cards` d'`episode.json` (`url`, `page`, `crop`). `crop` sert à écarter un logo officiel.
+- `scripts/cues.ts` bloque : pas de `headline`, accroche > 6,5 s, 4 s sans événement, moins de 45 % de vraies cartes (catégorie cartes), textes trop longs pour leur cadre, décor vide.
+- Avant de choisir l'angle, lire les statistiques (`list_posts`, statut `sent`, `includeMetrics: true`) : s'inspirer des épisodes les plus vus et de la durée moyenne regardée.
+
+## Recherche vérifiable (`research.json`)
+
+- Chaque fait du script a 2 sources différentes, dont au moins une **citation exacte retrouvée dans la page** par `research.py` (ou l'image de l'objet lui-même). Un extrait de moteur de recherche (`excerpt`) ne compte que comme deuxième source.
+- Ne jamais citer une page qu'on n'a pas lue. Ne jamais déduire : si l'image ou la page contredit le script, le script a tort.
+- Pages lisibles : Poképédia, Wikipédia, Screen Rant, PriceCharting, TCRF, Nintendo Life, Kotaku, archive.org (magazines d'époque). Bulbapedia et PSA refusent les robots : ne pas contourner, passer par la recherche.
+- Chercher aussi l'angle français (date de sortie en France, traduction, objets distribués ici) : c'est ce que les autres comptes n'ont pas.
+
 ## Script (`script.txt`)
 
 **Longueur et structure**
-- 190 à 230 mots, soit 75 à 90 s de voix. La vidéo finale doit durer entre 60 et 95 s.
+- 150 à 175 mots, soit 58 à 68 s de voix. La vidéo finale doit durer entre 60 et 72 s.
 - Structure de `CHARTE.md` :
-  - accroche choc (0–4 s) ;
-  - contexte (4–20 s) ;
-  - développement (20–50 s) ;
-  - révélation (50–75 s) ;
-  - conclusion avec une question au spectateur (75–90 s).
+  - accroche (0–5 s) : un paradoxe ou un défi au spectateur, à la deuxième personne, visible dans l'image ;
+  - première preuve tout de suite (5–12 s), avant tout contexte ;
+  - développement avec une récompense toutes les 8 à 10 s environ ;
+  - la meilleure surprise dans le dernier tiers ;
+  - une question courte.
 
 **Balisage**
 - `{affiché|prononcé}` : nombres en toutes lettres, noms japonais phonétiques (Mew → `{Mew|Miou}`).

@@ -35,7 +35,7 @@ export const Banner: React.FC<{from: number; dur: number; title: string; sub?: s
   return (
     <Panel x={60} y={y} w={sub ? 640 : 560} h={sub ? 156 : 108} fill={C.encre} inner={accent} edge={C.nuit}>
       <div style={{fontFamily: FONT.jeu, fontWeight: 700, fontSize: 46, color: C.craie, lineHeight: '52px', letterSpacing: 1, whiteSpace: 'nowrap'}}>{title}</div>
-      {sub ? <div style={{fontFamily: FONT.titre, fontSize: 24, color: accent, marginTop: 14, whiteSpace: 'nowrap'}}>{sub}</div> : null}
+      {sub ? <div style={{fontFamily: FONT.titre, fontSize: 24, color: C.or, marginTop: 14, whiteSpace: 'nowrap'}}>{sub}</div> : null}
     </Panel>
   );
 };

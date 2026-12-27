@@ -8,7 +8,7 @@
 | Élément | Règle |
 |---|---|
 | Nom | **SECRETS DE DRESSEUR** (logo sur deux lignes : « SECRETS DE » en or, « DRESSEUR » en craie) |
-| Numérotation | Aucune, ni à l'écran ni dans les textes publiés : chaque épisode est indépendant et republiable à tout moment. Après l'accroche, tampon « DOSSIER SECRET » + titre de l'épisode. (Les numéros `epXXX` ne servent qu'en interne, pour les dossiers et l'historique.) |
+| Numérotation | Aucune, ni à l'écran ni dans les textes publiés : chaque épisode est indépendant et republiable à tout moment. Après l'accroche, étiquette compacte en haut (v2 : logo + titre, l'image reste visible ; l'ancien tampon plein écran « DOSSIER SECRET » ne sert plus qu'aux épisodes v1). (Les numéros `epXXX` ne servent qu'en interne, pour les dossiers et l'historique.) |
 | Titre d'épisode | 2 à 4 mots en capitales, dans le tampon (ex. « LE POKÉMON CACHÉ ») |
 | Accent d'épisode | 1 couleur dominante par épisode (ex. rose pour Mew) |
 | Fin d'épisode | Carte de fin : logo, question, « Dis-le en commentaire ! », « Abonne-toi pour d'autres secrets » (jamais d'annonce d'un épisode précis) |
@@ -47,7 +47,7 @@ Code de couleur des sous-titres : noms → or · chiffres et dates → lagon · 
 - Scène virtuelle de **180 × 320** pixels, agrandie **×6** au plus proche voisin, sans aucun flou → 1080 × 1920.
 - Caméra (cadrage, zoom, tremblement) gérée par le moteur. Elle ne sort jamais du décor : zoom minimal et bords prolongés.
 - Léger voile LCD (6 %) sur toute la vidéo.
-- Sprites des Pokémon : sprites officiels. Cartes citées : image réelle de la carte (pokemontcg.io). Décors, personnages, interfaces et objets : pixel art original.
+- Sprites des Pokémon : sprites officiels. Cartes citées : image réelle de la carte (pokemontcg.io, TCGdex, Poképédia). Décors, personnages, interfaces et objets : pixel art original.
 
 ## 5. Zones de sécurité (TikTok, Reels, Shorts, Facebook)
 
@@ -88,6 +88,7 @@ Code de couleur des sous-titres : noms → or · chiffres et dates → lagon · 
 
 - **Volet de pixels en diagonale** (« PixelWipe ») : blocs de 60 px, éclats de la couleur d'accent, ±6 images autour de la coupe.
 - Coupes internes : flash, glitch, zoom ou dézoom caméra.
+- Gros plans continus sur la vraie carte (v2, gabarit `macro`) : cadre de visée or, reste de la carte assombri.
 - Un changement visuel toutes les **2 à 4 s** : aucun plan fixe long, aucun mur de texte.
 
 ## 8. Signature sonore
@@ -109,7 +110,7 @@ Code de couleur des sous-titres : noms → or · chiffres et dates → lagon · 
 - La voix reste toujours au premier plan : marge médiane d'environ 20 dB avec le fond.
 - Master : −14 LUFS intégrés, crête vraie −1,5 dBTP.
 
-## 9. Structure narrative (75–90 s, toujours > 60 s)
+## 9. Structure narrative (v2 : 60 à 72 s ; le détail est dans `AUTOMATION.md`, le tableau ci-dessous décrit la v1)
 
 | Temps | Partie | Rôle |
 |---|---|---|

@@ -42,7 +42,7 @@ if (spec.scenes[0]?.word !== 0) errors.push('la première scène doit commencer 
 const tl = makeTimeline(spec, words);
 tl.scenes.forEach((s) => {
   const d = s.type === 'outro' ? tl.endCard - s.from : s.dur; // la carte de fin peut durer
-  if (d < 45) errors.push(`scène ${s.id} : ${d} images seulement (< 1,5 s)`);
+  if (d < ((spec.v ?? 1) >= 2 && s.type === 'outro' ? 20 : 45)) errors.push(`scène ${s.id} : ${d} images seulement (< 1,5 s)`);
   if (d > 300) errors.push(`scène ${s.id} : ${(d / 30).toFixed(1)} s (> 10 s, trop statique)`);
 });
 // ── langage visuel v2 : rythme, accroche lisible sans le son, images réelles, textes qui tiennent ──

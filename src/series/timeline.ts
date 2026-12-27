@@ -34,7 +34,7 @@ export type EpisodeSpec = {
   /** version du langage visuel : 2 = tampon discret, images réelles en grand, rythme resserré (contrôles renforcés) */
   v?: number;
   /** images de cartes absentes de pokemontcg.io / TCGdex : {nom: {url}} (scripts/fetch_cards.py) */
-  cards?: Record<string, {url: string; page?: string}>;
+  cards?: Record<string, {url: string; page?: string; crop?: number[]}>;
   category: 'cartes' | 'jeux' | 'origines' | 'anime' | 'pop';
   fps: number;
   tail: number;

@@ -64,6 +64,8 @@ def main():
             try: data, name = ptcg(cid)
             except Exception as e: print(f"pokemontcg.io : {e} ; essai TCGdex"); data, name = tcgdex(cid)
         im = Image.open(io.BytesIO(data)).convert("RGBA")
+        if custom and custom.get("crop"):  # [x, y, l, h] en fractions : écarte un logo officiel, par exemple
+            x, y, l, h = custom["crop"]; im = im.crop((round(x * im.width), round(y * im.height), round((x + l) * im.width), round((y + h) * im.height)))
         if im.width < 1000:
             im = im.resize((1500, round(1500 * im.height / im.width)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2.2, 90, 2))
         im.save(dst, optimize=True)

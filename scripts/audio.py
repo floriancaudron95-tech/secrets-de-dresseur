@@ -380,12 +380,16 @@ def build_music(ep):
         place(buf, d_crash(), hit(i), 0.5 * g); place(buf, d_kick(0.5), hit(i), 0.8 * g)
     # respirations : la musique s'efface sous le jingle d'épisode et sous la carte de fin
     stamp = (round(ws(hook_end)['end'] * fps) + 4) / fps
+    v2 = board.get('v', 1) >= 2
     for a_, b_ in ((stamp - 0.05, resume - 0.02), (endcard - 0.1, total + 1)):
         if b_ - a_ < 0.3: continue
         ia, ib = int(a_ * SR), min(int(b_ * SR), len(buf)); fo = int(0.12 * SR)
-        buf[ia:ib] *= 0.0
-        buf[ia - fo:ia] *= np.linspace(1, 0, fo)[:, None]
-        if ib < int(total * SR): buf[ib:ib + fo] *= np.linspace(0, 1, fo)[:, None]
+        low = 0.0
+        if v2 and a_ < endcard - 0.2:  # étiquette v2 : la musique s'efface à moitié, 2 s, sans casser l'élan
+            low, ib = 0.4, min(ib, ia + int(2.0 * SR))
+        buf[ia:ib] *= low
+        buf[ia - fo:ia] *= np.linspace(1, low, fo)[:, None]
+        if ib < int(total * SR): buf[ib:ib + fo] *= np.linspace(low, 1, fo)[:, None]
     # fondu de fin
     end = int(total * SR); fade = int(1.2 * SR)
     buf[end - fade:end] *= np.linspace(1, 0, fade)[:, None]; buf[end:] = 0

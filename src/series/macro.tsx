@@ -81,7 +81,7 @@ export const Macro: React.FC<{x: SceneCtx}> = ({x}) => {
         </div>
       </AbsoluteFill>
       {showFrame ? <div style={{position: 'absolute', left: fx - pad, top: fy - pad, width: fw + pad * 2, height: fh + pad * 2, border: `${PX}px solid ${C.or}`, boxShadow: `0 0 0 3000px rgba(18,18,42,${0.62 * lin(age, 6, 13)})`}} /> : null}
-      <div style={{position: 'absolute', left: 0, right: 0, top: 1130, bottom: 0, background: `linear-gradient(transparent, ${C.nuit} 130px)`}} />
+      <div style={{position: 'absolute', left: 0, right: 0, top: 1130, bottom: 0, background: 'linear-gradient(transparent, rgba(18,18,42,0.88) 120px, rgba(18,18,42,0.88) 300px, rgba(18,18,42,0.5) 460px)'}} />
       {q.text && r ? (
         <div style={{position: 'absolute', left: 0, right: 0, top: tileY, display: 'flex', justifyContent: 'center', gap: 8}}>
           {chars.map((ch, k) => {
@@ -94,7 +94,7 @@ export const Macro: React.FC<{x: SceneCtx}> = ({x}) => {
       ) : null}
       {q.sub && f >= tT + 8 ? <div style={{position: 'absolute', left: 40, right: 40, top: (q.text && r ? tileY + size * 1.16 + 18 : 1090), textAlign: 'center', fontFamily: FONT.jeu, fontWeight: 700, fontSize: 48, color: C.craie, textShadow: pixelOutline(C.nuit, 5, 4), opacity: lin(f, tT + 8, tT + 14)}}>{q.sub}</div> : null}
       {q.text && !r ? <BigText text={q.text} x={540} y={1120} size={Math.min(84, Math.floor(920 / q.text.length))} from={tT} /> : null}
-      {head ? <Headline lines={head} /> : null}
+      {head && f < x.tl.stampFrom - s.from || (head && s.from > x.tl.stampFrom) ? <Headline lines={head!} /> : null}
       {s.source ? <SourceTag from={x.beat(s.sourceAt, 0.25)} to={dur - 2} text={s.source} y={1190} /> : null}
     </AbsoluteFill>
   );
@@ -104,7 +104,7 @@ export const Stack: React.FC<{x: SceneCtx}> = ({x}) => {
   const f = useCurrentFrame();
   const {s} = x;
   const cards: {tcg: string; at?: number; label?: string}[] = (s.cards ?? []).slice(0, 5);
-  const n = cards.length, W = n > 3 ? 400 : 470;
+  const n = cards.length, W = n > 3 ? 400 : n > 2 ? 470 : 560;
   return (
     <AbsoluteFill>
       <Bg x={x} />
@@ -114,7 +114,7 @@ export const Stack: React.FC<{x: SceneCtx}> = ({x}) => {
         const im = img(cardPath(c.tcg)), o = k - (n - 1) / 2;
         const last = k === n - 1 || f < x.beat(cards[k + 1]?.at, 0.04 + (k + 1) * (0.55 / n));
         return (
-          <div key={k} style={{position: 'absolute', left: 540 - W / 2 + o * (560 / n), top: 380 + Math.abs(o) * 34 + (1 - e) * 1100, width: W, transform: `rotate(${o * 8}deg) scale(${last ? 1.06 : 1})`, zIndex: last ? 9 : k}}>
+          <div key={k} style={{position: 'absolute', left: 540 - W / 2 + o * (n > 2 ? 200 : 330), top: (n > 2 ? 380 : 290) + Math.abs(o) * 34 + (1 - e) * 1100, width: W, transform: `rotate(${o * 8}deg) scale(${last ? 1.06 : 1})`, zIndex: last ? 9 : k}}>
             <Img src={staticFile(cardPath(c.tcg))} style={{width: W, height: (W * im.height) / im.width, borderRadius: W * 0.045, boxShadow: '0 16px 0 rgba(0,0,0,0.4)'}} />
           </div>
         );
