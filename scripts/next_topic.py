@@ -5,6 +5,10 @@
 import json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 b = json.load(open(os.path.join(ROOT, "editorial", "backlog.json")))
+ready = next((t for t in b["topics"] if t["status"] == "prêt"), None)
+if ready:  # épisode déjà fabriqué, pas encore programmé
+    print(json.dumps({"reprendre": ready, "consigne": "ne rien produire, reprendre à l'étape 11"}, ensure_ascii=False, indent=1))
+    raise SystemExit
 h = json.load(open(os.path.join(ROOT, "editorial", "history.json")))["episodes"]
 n = len(h)
 count = {c: sum(1 for e in h if e["category"] == c) for c in b["mix"]}
@@ -17,7 +21,4 @@ for cat in deficit:
                           "mix_actuel": count, "ordre_des_besoins": deficit}, ensure_ascii=False, indent=1))
         break
 else:
-    _b = json.load(open(os.path.join(ROOT, "editorial", "backlog.json")))
-    _r = [x for x in (_b if isinstance(_b, list) else _b.get("topics", [])) if x.get("status") == "prêt"]
-    if _r: print(json.dumps({"reprendre": _r[0], "consigne": "épisode déjà fabriqué : ne rien produire, reprendre à l'étape 11"}, ensure_ascii=False, indent=1)); raise SystemExit
     print("backlog vide : ajouter des sujets")
