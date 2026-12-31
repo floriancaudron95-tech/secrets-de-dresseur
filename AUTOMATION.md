@@ -61,6 +61,7 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 
 - **Montrer l'objet réel, en grand.** Gabarit `macro` : la caméra se promène sur la vraie carte, cadre un détail et affiche sa lecture (`text`, ou `letters` pour un décodage lettre à lettre). `stack` : éventail de vraies cartes.
 - **Accroche lisible sans le son.** La première scène a un `headline` de 1 ou 2 lignes (≤ 18 caractères), présent dès l'image 0.
+- **Sans carte (jeux, origines, anime…)** : montrer l'idée par le mouvement. `fit` : une cartouche qui se remplit de blocs, puis tout se compresse (accepte `headline` pour l'accroche). `race` : deux Pokémon font la course (avant / après). Champs dans `src/series/diagrams.tsx`. Modèle : `episodes/ep010-gold-silver-compression`.
 - **Aucun temps mort.** Un événement visuel au moins toutes les 4 s. Enchaîner deux `macro` sur la même carte avec `"wipe": false` et `start` = dernier cadre.
 - **Trouver les images** : `python3 scripts/fetch_cards.py --find "nom" [fr|en|ja]` (TCGdex), pokemontcg.io, ou l'image de Poképédia dans le bloc `cards` d'`episode.json` (`url`, `page`, `crop`). `crop` sert à écarter un logo officiel.
 - `scripts/cues.ts` bloque : pas de `headline`, accroche > 6,5 s, 4 s sans événement, moins de 45 % de vraies cartes (catégorie cartes), textes trop longs pour leur cadre, décor vide.
@@ -163,6 +164,8 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 
 **Problème côté Buffer.**
 - File pleine : attendre le prochain run.
+- « Automatic publishing to YouTube is not available on the Free plan » (depuis le 31/12/2026) : l'offre gratuite ne publie plus sur YouTube toute seule. Ne rien programmer, notifier. L'auteur doit choisir : offre payante, rappel manuel (« Notify Me »), ou YouTube à la main.
+- Épisode déjà fabriqué mais pas programmé (statut « prêt » dans `backlog.json`) : ne pas en produire un nouveau, reprendre à l'étape 11.
 - Autre erreur : notifier.
 
 **Le rendu échoue.** Lire l'erreur, corriger `episode.json` (champ manquant, index hors scène), puis relancer l'étape 8.

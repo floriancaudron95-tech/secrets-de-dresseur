@@ -1,0 +1,382 @@
+{
+ "fps": 30,
+ "totalFrames": 1974,
+ "cues": [
+  {
+   "at": 0,
+   "name": "boom",
+   "vol": 0.4
+  },
+  {
+   "at": 9,
+   "name": "drop",
+   "vol": 0.5
+  },
+  {
+   "at": 45,
+   "name": "drop",
+   "vol": 0.5
+  },
+  {
+   "at": 93,
+   "name": "stamp",
+   "vol": 0.5
+  },
+  {
+   "at": 110,
+   "name": "jingle",
+   "vol": 0.4,
+   "len": 2
+  },
+  {
+   "at": 144,
+   "name": "stamp",
+   "vol": 0.5
+  },
+  {
+   "at": 174,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 180,
+   "name": "battle",
+   "vol": 0.45
+  },
+  {
+   "at": 215,
+   "name": "blip",
+   "vol": 0.3
+  },
+  {
+   "at": 222,
+   "name": "boom",
+   "vol": 0.5
+  },
+  {
+   "at": 241,
+   "name": "drop",
+   "vol": 0.4
+  },
+  {
+   "at": 267,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 299,
+   "name": "whoosh",
+   "vol": 0.35
+  },
+  {
+   "at": 342,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 374,
+   "name": "drop",
+   "vol": 0.5
+  },
+  {
+   "at": 414,
+   "name": "drop",
+   "vol": 0.5
+  },
+  {
+   "at": 443,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 481,
+   "name": "select",
+   "vol": 0.35
+  },
+  {
+   "at": 527,
+   "name": "drop",
+   "vol": 0.5
+  },
+  {
+   "at": 534,
+   "name": "drop",
+   "vol": 0.5
+  },
+  {
+   "at": 554,
+   "name": "rise",
+   "vol": 0.3,
+   "len": 0.7
+  },
+  {
+   "at": 576,
+   "name": "boom",
+   "vol": 0.5
+  },
+  {
+   "at": 583,
+   "name": "sparkle",
+   "vol": 0.4
+  },
+  {
+   "at": 607,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 629,
+   "name": "whoosh",
+   "vol": 0.35
+  },
+  {
+   "at": 726,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 774,
+   "name": "select",
+   "vol": 0.35
+  },
+  {
+   "at": 846,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 856,
+   "name": "bubble",
+   "vol": 0.3
+  },
+  {
+   "at": 911,
+   "name": "stamp",
+   "vol": 0.55
+  },
+  {
+   "at": 914,
+   "name": "coin",
+   "vol": 0.3
+  },
+  {
+   "at": 947,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 953,
+   "name": "battle",
+   "vol": 0.45
+  },
+  {
+   "at": 985,
+   "name": "boom",
+   "vol": 0.5
+  },
+  {
+   "at": 1052,
+   "name": "blip",
+   "vol": 0.3
+  },
+  {
+   "at": 1081,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1089,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 1102,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 1105,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 1108,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 1111,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 1114,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 1117,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 1120,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 1123,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 1126,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 1129,
+   "name": "type",
+   "vol": 0.12,
+   "len": 0.2
+  },
+  {
+   "at": 1142,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1161,
+   "name": "whoosh",
+   "vol": 0.35
+  },
+  {
+   "at": 1227,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1235,
+   "name": "whoosh",
+   "vol": 0.3
+  },
+  {
+   "at": 1248,
+   "name": "glitch",
+   "vol": 0.4,
+   "len": 0.6
+  },
+  {
+   "at": 1277,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1333,
+   "name": "beep",
+   "vol": 0.4
+  },
+  {
+   "at": 1336,
+   "name": "whoosh",
+   "vol": 0.4
+  },
+  {
+   "at": 1369,
+   "name": "coin",
+   "vol": 0.5
+  },
+  {
+   "at": 1384,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1390,
+   "name": "battle",
+   "vol": 0.45
+  },
+  {
+   "at": 1421,
+   "name": "blip",
+   "vol": 0.3
+  },
+  {
+   "at": 1465,
+   "name": "boom",
+   "vol": 0.5
+  },
+  {
+   "at": 1487,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1513,
+   "name": "whoosh",
+   "vol": 0.35
+  },
+  {
+   "at": 1584,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1601,
+   "name": "drop",
+   "vol": 0.5
+  },
+  {
+   "at": 1635,
+   "name": "drop",
+   "vol": 0.5
+  },
+  {
+   "at": 1679,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1746,
+   "name": "select",
+   "vol": 0.35
+  },
+  {
+   "at": 1808,
+   "name": "wipe",
+   "vol": 0.32,
+   "len": 0.6
+  },
+  {
+   "at": 1843,
+   "name": "jingle_end",
+   "vol": 0.62,
+   "len": 4.2
+  }
+ ]
+}

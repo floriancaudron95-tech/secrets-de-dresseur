@@ -13,7 +13,7 @@ const spec: EpisodeSpec = JSON.parse(readFileSync(join(dir, 'episode.json'), 'ut
 const words: Words = JSON.parse(readFileSync(join(dir, 'words.json'), 'utf8'));
 
 // ── contrôles de cohérence du storyboard ──
-const TYPES = ['hook', 'place', 'pokemon', 'card', 'booster', 'counter', 'chart', 'quote', 'console', 'battle', 'myth', 'compare', 'grid', 'tv', 'outro', 'macro', 'stack'];
+const TYPES = ['hook', 'place', 'pokemon', 'card', 'booster', 'counter', 'chart', 'quote', 'console', 'battle', 'myth', 'compare', 'grid', 'tv', 'outro', 'macro', 'stack', 'fit', 'race'];
 const errors: string[] = [];
 const n = words.words.length;
 const WORD_KEYS = ['word', 'reveal', 'glitch', 'textAt', 'at', 'flip', 'slabAt', 'priceAt', 'open', 'until', 'hit', 'faint', 'card', 'sourceAt'];

@@ -1,0 +1,14 @@
+# Secrets de Dresseur — Or et Argent : la légende de la compression
+# Balisage : {affiché|prononcé} · [tag] = direction de jeu (non affichée)
+# <0.6> = silence ajouté (secondes) · une ligne = un paragraphe
+[mischievously] La plus belle légende de Pokémon Or et Argent est fausse. <0.15> Enfin... à moitié ! <0.35>
+[excited] Souviens-toi : tu bats la Ligue, tu crois avoir fini... <0.15> et là, tout Kanto s'ouvre à toi ! <0.3>
+[curious] La légende dit ceci. <0.15> La cartouche était pleine. <0.15> Alors un génie, Satoru {Iwata,|I-wata,} aurait compressé tout le jeu, pour faire rentrer Kanto. <0.3>
+Même dans Pokémon Ultra-Soleil, un personnage raconte cette histoire ! <0.3>
+Ce qui est vrai ? <0.15> {Iwata|I-wata} dirigeait un autre studio, {HAL.|Hal.} <0.15> Et oui, il a bien créé des outils de compression pour l'équipe. <0.25>
+[playfully] Il a même adapté les combats Pokémon sur Nintendo {64|soixante-quatre} en une semaine environ, <0.15> sans aucune notice ! <0.3>
+[whispers] Mais en {2023,|deux mille vingt-trois,} la chaîne {DidYouKnowGaming|Did You Know Gaming} fouille le code du jeu... <0.25> [excited] Surprise : son programme sert surtout à aller plus vite ! <0.2> Le combat démarre plus vite, le Pokémon apparaît plus vite. <0.3>
+Et ce code vient d'un autre jeu : {EarthBound !|Eurssbaounde !} <0.3>
+Kanto, lui, serait rentré sans ce tour de magie. <0.3>
+[curious] Et le génie ? <0.15> En {2002,|deux mille deux,} il devient président de Nintendo. <0.3>
+[playfully] Et toi, tu y croyais, à la légende ?

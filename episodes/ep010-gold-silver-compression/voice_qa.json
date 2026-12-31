@@ -1,0 +1,27 @@
+{
+ "transcript": "La plus belle légende de « Pokémon Or et Argent » est fausse. Enfin, à moitié. Souviens-toi, tu bats la ligue, tu crois avoir fini et là, tout Kanto s'ouvre à toi. La légende dit ceci : la cartouche était pleine. Alors un génie, Satoru Iwata, aurait compressé tout le jeu pour faire rentrer Kanto. Même dans « Pokémon Ultra Soleil », un personnage raconte cette histoire. Ce qui est vrai : Iwata dirigeait un autre studio, HAL. Eh oui, il a bien créé des outils de compression pour l'équipe. Il a même adapté les combats Pokémon sur Nintendo 64 en une semaine environ, sans aucune notice. Mais en 2023, la chaîne « Did You Know Gaming ? » fouille le code du jeu. Surprise ! Son programme sert surtout à aller plus vite. Le combat démarre plus vite, le Pokémon apparaît plus vite. Et ce code vient d'un autre jeu, « EarthBound ». Kanto, lui, serait rentré sans ce tour de magie. Et le génie ? En 2002, il devient président de Nintendo. Et toi, tu y croyais à la légende ?",
+ "ratio": 0.9792284866468842,
+ "diffs": [
+  [
+   "replace",
+   [
+    "et"
+   ],
+   [
+    "eh"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "didyouknowgaming"
+   ],
+   [
+    "did",
+    "you",
+    "know",
+    "gaming"
+   ]
+  ]
+ ]
+}

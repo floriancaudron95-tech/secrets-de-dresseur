@@ -1,0 +1,1003 @@
+{
+ "duration": 62.76997732426304,
+ "model": "eleven_v4",
+ "voice": "Florian",
+ "settings": {
+  "stability": 0.3,
+  "similarity_boost": 1.0
+ },
+ "seed": 152,
+ "pauses_added": 4.6499773242630384,
+ "words": [
+  {
+   "text": "La",
+   "start": 0.1,
+   "end": 0.2,
+   "para": 0
+  },
+  {
+   "text": "plus",
+   "start": 0.3,
+   "end": 0.46,
+   "para": 0
+  },
+  {
+   "text": "belle",
+   "start": 0.58,
+   "end": 0.78,
+   "para": 0
+  },
+  {
+   "text": "légende",
+   "start": 0.84,
+   "end": 1.26,
+   "para": 0
+  },
+  {
+   "text": "de",
+   "start": 1.3,
+   "end": 1.36,
+   "para": 0
+  },
+  {
+   "text": "Pokémon",
+   "start": 1.44,
+   "end": 1.86,
+   "para": 0
+  },
+  {
+   "text": "Or",
+   "start": 2.0,
+   "end": 2.14,
+   "para": 0
+  },
+  {
+   "text": "et",
+   "start": 2.18,
+   "end": 2.24,
+   "para": 0
+  },
+  {
+   "text": "Argent",
+   "start": 2.28,
+   "end": 2.64,
+   "para": 0
+  },
+  {
+   "text": "est",
+   "start": 2.84,
+   "end": 3.04,
+   "para": 0
+  },
+  {
+   "text": "fausse.",
+   "start": 3.1,
+   "end": 3.54,
+   "para": 0
+  },
+  {
+   "text": "Enfin...",
+   "start": 4.11,
+   "end": 4.45,
+   "para": 0
+  },
+  {
+   "text": "à",
+   "start": 4.79,
+   "end": 4.83,
+   "para": 0
+  },
+  {
+   "text": "moitié !",
+   "start": 4.89,
+   "end": 5.23,
+   "para": 0
+  },
+  {
+   "text": "Souviens-toi :",
+   "start": 6.16,
+   "end": 6.98,
+   "para": 1
+  },
+  {
+   "text": "tu",
+   "start": 7.02,
+   "end": 7.08,
+   "para": 1
+  },
+  {
+   "text": "bats",
+   "start": 7.16,
+   "end": 7.24,
+   "para": 1
+  },
+  {
+   "text": "la",
+   "start": 7.3,
+   "end": 7.36,
+   "para": 1
+  },
+  {
+   "text": "Ligue,",
+   "start": 7.4,
+   "end": 7.66,
+   "para": 1
+  },
+  {
+   "text": "tu",
+   "start": 7.88,
+   "end": 7.96,
+   "para": 1
+  },
+  {
+   "text": "crois",
+   "start": 8.02,
+   "end": 8.18,
+   "para": 1
+  },
+  {
+   "text": "avoir",
+   "start": 8.22,
+   "end": 8.42,
+   "para": 1
+  },
+  {
+   "text": "fini...",
+   "start": 8.48,
+   "end": 8.74,
+   "para": 1
+  },
+  {
+   "text": "et",
+   "start": 9.25,
+   "end": 9.31,
+   "para": 1
+  },
+  {
+   "text": "là,",
+   "start": 9.37,
+   "end": 9.47,
+   "para": 1
+  },
+  {
+   "text": "tout",
+   "start": 9.77,
+   "end": 9.89,
+   "para": 1
+  },
+  {
+   "text": "Kanto",
+   "start": 9.97,
+   "end": 10.31,
+   "para": 1
+  },
+  {
+   "text": "s'ouvre",
+   "start": 10.37,
+   "end": 10.57,
+   "para": 1
+  },
+  {
+   "text": "à",
+   "start": 10.61,
+   "end": 10.65,
+   "para": 1
+  },
+  {
+   "text": "toi !",
+   "start": 10.71,
+   "end": 10.89,
+   "para": 1
+  },
+  {
+   "text": "La",
+   "start": 11.75,
+   "end": 11.81,
+   "para": 2
+  },
+  {
+   "text": "légende",
+   "start": 11.87,
+   "end": 12.21,
+   "para": 2
+  },
+  {
+   "text": "dit",
+   "start": 12.27,
+   "end": 12.39,
+   "para": 2
+  },
+  {
+   "text": "ceci.",
+   "start": 12.45,
+   "end": 12.77,
+   "para": 2
+  },
+  {
+   "text": "La",
+   "start": 13.48,
+   "end": 13.54,
+   "para": 2
+  },
+  {
+   "text": "cartouche",
+   "start": 13.6,
+   "end": 13.92,
+   "para": 2
+  },
+  {
+   "text": "était",
+   "start": 13.98,
+   "end": 14.18,
+   "para": 2
+  },
+  {
+   "text": "pleine.",
+   "start": 14.22,
+   "end": 14.54,
+   "para": 2
+  },
+  {
+   "text": "Alors",
+   "start": 15.13,
+   "end": 15.29,
+   "para": 2
+  },
+  {
+   "text": "un",
+   "start": 15.33,
+   "end": 15.41,
+   "para": 2
+  },
+  {
+   "text": "génie,",
+   "start": 15.47,
+   "end": 15.75,
+   "para": 2
+  },
+  {
+   "text": "Satoru",
+   "start": 16.03,
+   "end": 16.43,
+   "para": 2
+  },
+  {
+   "text": "Iwata,",
+   "start": 16.55,
+   "end": 16.95,
+   "para": 2
+  },
+  {
+   "text": "aurait",
+   "start": 17.37,
+   "end": 17.55,
+   "para": 2
+  },
+  {
+   "text": "compressé",
+   "start": 17.61,
+   "end": 18.01,
+   "para": 2
+  },
+  {
+   "text": "tout",
+   "start": 18.17,
+   "end": 18.29,
+   "para": 2
+  },
+  {
+   "text": "le",
+   "start": 18.33,
+   "end": 18.41,
+   "para": 2
+  },
+  {
+   "text": "jeu,",
+   "start": 18.47,
+   "end": 18.59,
+   "para": 2
+  },
+  {
+   "text": "pour",
+   "start": 18.81,
+   "end": 18.91,
+   "para": 2
+  },
+  {
+   "text": "faire",
+   "start": 18.97,
+   "end": 19.07,
+   "para": 2
+  },
+  {
+   "text": "rentrer",
+   "start": 19.13,
+   "end": 19.39,
+   "para": 2
+  },
+  {
+   "text": "Kanto.",
+   "start": 19.43,
+   "end": 19.75,
+   "para": 2
+  },
+  {
+   "text": "Même",
+   "start": 20.61,
+   "end": 20.77,
+   "para": 3
+  },
+  {
+   "text": "dans",
+   "start": 20.81,
+   "end": 20.91,
+   "para": 3
+  },
+  {
+   "text": "Pokémon",
+   "start": 20.95,
+   "end": 21.29,
+   "para": 3
+  },
+  {
+   "text": "Ultra-Soleil,",
+   "start": 21.33,
+   "end": 21.95,
+   "para": 3
+  },
+  {
+   "text": "un",
+   "start": 22.15,
+   "end": 22.23,
+   "para": 3
+  },
+  {
+   "text": "personnage",
+   "start": 22.29,
+   "end": 22.69,
+   "para": 3
+  },
+  {
+   "text": "raconte",
+   "start": 22.77,
+   "end": 23.09,
+   "para": 3
+  },
+  {
+   "text": "cette",
+   "start": 23.13,
+   "end": 23.29,
+   "para": 3
+  },
+  {
+   "text": "histoire !",
+   "start": 23.31,
+   "end": 23.73,
+   "para": 3
+  },
+  {
+   "text": "Ce",
+   "start": 24.55,
+   "end": 24.63,
+   "para": 4
+  },
+  {
+   "text": "qui",
+   "start": 24.69,
+   "end": 24.77,
+   "para": 4
+  },
+  {
+   "text": "est",
+   "start": 24.81,
+   "end": 24.91,
+   "para": 4
+  },
+  {
+   "text": "vrai ?",
+   "start": 24.95,
+   "end": 25.59,
+   "para": 4
+  },
+  {
+   "text": "Iwata",
+   "start": 25.8,
+   "end": 26.16,
+   "para": 4
+  },
+  {
+   "text": "dirigeait",
+   "start": 26.24,
+   "end": 26.6,
+   "para": 4
+  },
+  {
+   "text": "un",
+   "start": 26.64,
+   "end": 26.72,
+   "para": 4
+  },
+  {
+   "text": "autre",
+   "start": 26.78,
+   "end": 27.0,
+   "para": 4
+  },
+  {
+   "text": "studio,",
+   "start": 27.04,
+   "end": 27.42,
+   "para": 4
+  },
+  {
+   "text": "HAL.",
+   "start": 27.76,
+   "end": 27.98,
+   "para": 4
+  },
+  {
+   "text": "Et",
+   "start": 28.55,
+   "end": 28.63,
+   "para": 4
+  },
+  {
+   "text": "oui,",
+   "start": 28.67,
+   "end": 28.79,
+   "para": 4
+  },
+  {
+   "text": "il",
+   "start": 29.05,
+   "end": 29.11,
+   "para": 4
+  },
+  {
+   "text": "a",
+   "start": 29.15,
+   "end": 29.21,
+   "para": 4
+  },
+  {
+   "text": "bien",
+   "start": 29.31,
+   "end": 29.49,
+   "para": 4
+  },
+  {
+   "text": "créé",
+   "start": 29.55,
+   "end": 29.79,
+   "para": 4
+  },
+  {
+   "text": "des",
+   "start": 29.85,
+   "end": 29.97,
+   "para": 4
+  },
+  {
+   "text": "outils",
+   "start": 30.01,
+   "end": 30.19,
+   "para": 4
+  },
+  {
+   "text": "de",
+   "start": 30.23,
+   "end": 30.29,
+   "para": 4
+  },
+  {
+   "text": "compression",
+   "start": 30.35,
+   "end": 30.77,
+   "para": 4
+  },
+  {
+   "text": "pour",
+   "start": 30.83,
+   "end": 30.93,
+   "para": 4
+  },
+  {
+   "text": "l'équipe.",
+   "start": 30.95,
+   "end": 31.33,
+   "para": 4
+  },
+  {
+   "text": "Il",
+   "start": 31.92,
+   "end": 31.98,
+   "para": 5
+  },
+  {
+   "text": "a",
+   "start": 32.02,
+   "end": 32.1,
+   "para": 5
+  },
+  {
+   "text": "même",
+   "start": 32.16,
+   "end": 32.3,
+   "para": 5
+  },
+  {
+   "text": "adapté",
+   "start": 32.36,
+   "end": 32.66,
+   "para": 5
+  },
+  {
+   "text": "les",
+   "start": 32.7,
+   "end": 32.78,
+   "para": 5
+  },
+  {
+   "text": "combats",
+   "start": 32.82,
+   "end": 33.04,
+   "para": 5
+  },
+  {
+   "text": "Pokémon",
+   "start": 33.08,
+   "end": 33.48,
+   "para": 5
+  },
+  {
+   "text": "sur",
+   "start": 33.54,
+   "end": 33.64,
+   "para": 5
+  },
+  {
+   "text": "Nintendo",
+   "start": 33.68,
+   "end": 34.06,
+   "para": 5
+  },
+  {
+   "text": "64",
+   "start": 34.1,
+   "end": 34.76,
+   "para": 5
+  },
+  {
+   "text": "en",
+   "start": 34.839,
+   "end": 34.94,
+   "para": 5
+  },
+  {
+   "text": "une",
+   "start": 35.08,
+   "end": 35.22,
+   "para": 5
+  },
+  {
+   "text": "semaine",
+   "start": 35.28,
+   "end": 35.56,
+   "para": 5
+  },
+  {
+   "text": "environ,",
+   "start": 35.6,
+   "end": 35.96,
+   "para": 5
+  },
+  {
+   "text": "sans",
+   "start": 36.41,
+   "end": 36.69,
+   "para": 5
+  },
+  {
+   "text": "aucune",
+   "start": 36.73,
+   "end": 37.07,
+   "para": 5
+  },
+  {
+   "text": "notice !",
+   "start": 37.13,
+   "end": 37.59,
+   "para": 5
+  },
+  {
+   "text": "Mais",
+   "start": 38.43,
+   "end": 38.53,
+   "para": 6
+  },
+  {
+   "text": "en",
+   "start": 38.57,
+   "end": 38.65,
+   "para": 6
+  },
+  {
+   "text": "2023,",
+   "start": 38.71,
+   "end": 39.45,
+   "para": 6
+  },
+  {
+   "text": "la",
+   "start": 39.75,
+   "end": 39.83,
+   "para": 6
+  },
+  {
+   "text": "chaîne",
+   "start": 39.89,
+   "end": 40.13,
+   "para": 6
+  },
+  {
+   "text": "DidYouKnowGaming",
+   "start": 40.21,
+   "end": 41.03,
+   "para": 6
+  },
+  {
+   "text": "fouille",
+   "start": 41.25,
+   "end": 41.41,
+   "para": 6
+  },
+  {
+   "text": "le",
+   "start": 41.47,
+   "end": 41.53,
+   "para": 6
+  },
+  {
+   "text": "code",
+   "start": 41.61,
+   "end": 41.81,
+   "para": 6
+  },
+  {
+   "text": "du",
+   "start": 41.85,
+   "end": 41.95,
+   "para": 6
+  },
+  {
+   "text": "jeu...",
+   "start": 42.01,
+   "end": 42.19,
+   "para": 6
+  },
+  {
+   "text": "Surprise :",
+   "start": 42.92,
+   "end": 43.78,
+   "para": 6
+  },
+  {
+   "text": "son",
+   "start": 43.82,
+   "end": 43.92,
+   "para": 6
+  },
+  {
+   "text": "programme",
+   "start": 43.98,
+   "end": 44.36,
+   "para": 6
+  },
+  {
+   "text": "sert",
+   "start": 44.44,
+   "end": 44.64,
+   "para": 6
+  },
+  {
+   "text": "surtout",
+   "start": 44.7,
+   "end": 45.06,
+   "para": 6
+  },
+  {
+   "text": "à",
+   "start": 45.1,
+   "end": 45.14,
+   "para": 6
+  },
+  {
+   "text": "aller",
+   "start": 45.16,
+   "end": 45.4,
+   "para": 6
+  },
+  {
+   "text": "plus",
+   "start": 45.46,
+   "end": 45.6,
+   "para": 6
+  },
+  {
+   "text": "vite !",
+   "start": 45.64,
+   "end": 45.9,
+   "para": 6
+  },
+  {
+   "text": "Le",
+   "start": 46.5,
+   "end": 46.56,
+   "para": 6
+  },
+  {
+   "text": "combat",
+   "start": 46.64,
+   "end": 46.88,
+   "para": 6
+  },
+  {
+   "text": "démarre",
+   "start": 46.92,
+   "end": 47.18,
+   "para": 6
+  },
+  {
+   "text": "plus",
+   "start": 47.22,
+   "end": 47.34,
+   "para": 6
+  },
+  {
+   "text": "vite,",
+   "start": 47.38,
+   "end": 47.58,
+   "para": 6
+  },
+  {
+   "text": "le",
+   "start": 47.8,
+   "end": 47.86,
+   "para": 6
+  },
+  {
+   "text": "Pokémon",
+   "start": 47.94,
+   "end": 48.34,
+   "para": 6
+  },
+  {
+   "text": "apparaît",
+   "start": 48.38,
+   "end": 48.78,
+   "para": 6
+  },
+  {
+   "text": "plus",
+   "start": 48.84,
+   "end": 48.96,
+   "para": 6
+  },
+  {
+   "text": "vite.",
+   "start": 49.0,
+   "end": 49.26,
+   "para": 6
+  },
+  {
+   "text": "Et",
+   "start": 49.92,
+   "end": 49.98,
+   "para": 7
+  },
+  {
+   "text": "ce",
+   "start": 50.02,
+   "end": 50.12,
+   "para": 7
+  },
+  {
+   "text": "code",
+   "start": 50.18,
+   "end": 50.38,
+   "para": 7
+  },
+  {
+   "text": "vient",
+   "start": 50.42,
+   "end": 50.56,
+   "para": 7
+  },
+  {
+   "text": "d'un",
+   "start": 50.6,
+   "end": 50.76,
+   "para": 7
+  },
+  {
+   "text": "autre",
+   "start": 50.82,
+   "end": 51.1,
+   "para": 7
+  },
+  {
+   "text": "jeu :",
+   "start": 51.16,
+   "end": 51.64,
+   "para": 7
+  },
+  {
+   "text": "EarthBound !",
+   "start": 51.7,
+   "end": 52.84,
+   "para": 7
+  },
+  {
+   "text": "Kanto,",
+   "start": 53.18,
+   "end": 53.5,
+   "para": 8
+  },
+  {
+   "text": "lui,",
+   "start": 53.6,
+   "end": 53.78,
+   "para": 8
+  },
+  {
+   "text": "serait",
+   "start": 54.04,
+   "end": 54.26,
+   "para": 8
+  },
+  {
+   "text": "rentré",
+   "start": 54.3,
+   "end": 54.58,
+   "para": 8
+  },
+  {
+   "text": "sans",
+   "start": 54.7,
+   "end": 54.84,
+   "para": 8
+  },
+  {
+   "text": "ce",
+   "start": 54.88,
+   "end": 54.98,
+   "para": 8
+  },
+  {
+   "text": "tour",
+   "start": 55.02,
+   "end": 55.14,
+   "para": 8
+  },
+  {
+   "text": "de",
+   "start": 55.18,
+   "end": 55.24,
+   "para": 8
+  },
+  {
+   "text": "magie.",
+   "start": 55.3,
+   "end": 55.6,
+   "para": 8
+  },
+  {
+   "text": "Et",
+   "start": 56.32,
+   "end": 56.36,
+   "para": 9
+  },
+  {
+   "text": "le",
+   "start": 56.4,
+   "end": 56.48,
+   "para": 9
+  },
+  {
+   "text": "génie ?",
+   "start": 56.54,
+   "end": 57.22,
+   "para": 9
+  },
+  {
+   "text": "En",
+   "start": 57.41,
+   "end": 57.47,
+   "para": 9
+  },
+  {
+   "text": "2002,",
+   "start": 57.53,
+   "end": 57.99,
+   "para": 9
+  },
+  {
+   "text": "il",
+   "start": 58.21,
+   "end": 58.29,
+   "para": 9
+  },
+  {
+   "text": "devient",
+   "start": 58.33,
+   "end": 58.67,
+   "para": 9
+  },
+  {
+   "text": "président",
+   "start": 58.71,
+   "end": 59.21,
+   "para": 9
+  },
+  {
+   "text": "de",
+   "start": 59.25,
+   "end": 59.31,
+   "para": 9
+  },
+  {
+   "text": "Nintendo.",
+   "start": 59.35,
+   "end": 59.87,
+   "para": 9
+  },
+  {
+   "text": "Et",
+   "start": 60.63,
+   "end": 60.69,
+   "para": 10
+  },
+  {
+   "text": "toi,",
+   "start": 60.75,
+   "end": 60.91,
+   "para": 10
+  },
+  {
+   "text": "tu",
+   "start": 61.23,
+   "end": 61.29,
+   "para": 10
+  },
+  {
+   "text": "y",
+   "start": 61.33,
+   "end": 61.39,
+   "para": 10
+  },
+  {
+   "text": "croyais,",
+   "start": 61.43,
+   "end": 61.75,
+   "para": 10
+  },
+  {
+   "text": "à",
+   "start": 61.93,
+   "end": 61.97,
+   "para": 10
+  },
+  {
+   "text": "la",
+   "start": 62.01,
+   "end": 62.07,
+   "para": 10
+  },
+  {
+   "text": "légende ?",
+   "start": 62.11,
+   "end": 62.49,
+   "para": 10
+  }
+ ]
+}

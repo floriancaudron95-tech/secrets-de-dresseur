@@ -12,6 +12,7 @@ import {Banner, BigText, DialogBox, Flash, NamePlate, pixelOutline, SeriesLogo, 
 import {backdrop, tv} from './backdrops';
 import {back, cardPath, front, frNum, icon, nameFr, SceneCtx} from './core';
 import {img} from '../engine/assets';
+import {Fit, Race} from './diagrams';
 import {Macro, Stack} from './macro';
 import {booster, CARD_H, CARD_W, cardBackCanvas, cardCanvas, coin, drawCard, lineChart, slab} from './props';
 
@@ -721,7 +722,7 @@ export const Outro: T = ({x}) => {
 
 export const TEMPLATES: Record<string, T> = {
   hook: Hook, place: Place, pokemon: Pokemon, card: Card, booster: Booster, counter: Counter, chart: Chart,
-  quote: Quote, console: Console, battle: Battle, myth: Myth, compare: Compare, grid: Grid, tv: Tv, outro: Outro, macro: Macro, stack: Stack,
+  quote: Quote, console: Console, battle: Battle, myth: Myth, compare: Compare, grid: Grid, tv: Tv, outro: Outro, macro: Macro, stack: Stack, fit: Fit, race: Race,
 };
 export const TEMPLATE_NAMES = Object.keys(TEMPLATES);
 /** Hauteur d'une carte (export utile aux tests). */

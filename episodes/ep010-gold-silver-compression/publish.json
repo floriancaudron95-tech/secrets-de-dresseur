@@ -1,0 +1,99 @@
+{
+ "youtube": {
+  "title": "La plus belle légende de Pokémon Or et Argent est fausse… à moitié #shorts",
+  "text": "Selon la légende, Satoru Iwata aurait compressé Pokémon Or et Argent pour faire rentrer toute la région de Kanto dans la cartouche. Ce qui est vrai : alors président de HAL Laboratory, il a créé des outils de compression pour l'équipe, et adapté les combats sur Nintendo 64 en une semaine environ. Mais en 2023, une enquête de la chaîne DidYouKnowGaming dans le code du jeu conclut que son algorithme, retouché depuis celui d'EarthBound, servait surtout à gagner en vitesse, et que Kanto a été ajouté sans lui.\n\nEt toi, tu y croyais, à la légende ? 👇\n\n📚 Sources : Nintendo Life · Kotaku (Iwata Asks) · Poképédia · Wikipédia · DidYouKnowGaming, via Nintendo Life et GoNintendo.\n\nPokémon © Nintendo / Creatures / GAME FREAK. Vidéo de fan indépendante, non affiliée.\nSecrets de Dresseur.\n#pokemon #nintendo #shorts"
+ },
+ "tiktok": {
+  "text": "On raconte qu'un génie a compressé Pokémon Or et Argent pour y faire rentrer Kanto… C'est à moitié faux 🤯\nEt toi, tu y croyais, à la légende ? 👇\n\n#pokemon #pokemonor #pokemonargent #kanto #johto #satoruiwata #gameboycolor #nintendo #retrogaming #pixelart #anecdote #lesaviezvous #secretsdedresseur"
+ },
+ "facebook": {
+  "text": "On raconte qu'un génie a compressé Pokémon Or et Argent pour y faire rentrer Kanto… C'est à moitié faux 🤯\nEt toi, tu y croyais, à la légende ? 👇\n\n📚 Sources : Nintendo Life · Kotaku (Iwata Asks) · Poképédia · Wikipédia · DidYouKnowGaming, via Nintendo Life et GoNintendo.\nPokémon © Nintendo / Creatures / GAME FREAK. Vidéo de fan indépendante, non affiliée.\n\n#pokemon #pokemonor #pokemonargent #kanto #johto #satoruiwata #gameboycolor #nintendo #retrogaming #pixelart #anecdote #lesaviezvous #secretsdedresseur"
+ },
+ "coverMs": 3300,
+ "sources": [
+  {
+   "name": "Poképédia",
+   "url": "https://www.pokepedia.fr/Pok%C3%A9mon_Versions_Or_et_Argent"
+  },
+  {
+   "name": "Wikipédia",
+   "url": "https://fr.wikipedia.org/wiki/Pok%C3%A9mon_Or_et_Argent"
+  },
+  {
+   "name": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2023/10/new-details-emerge-on-satoru-iwatas-work-on-pokemon-gold-and-silver"
+  },
+  {
+   "name": "Kotaku",
+   "url": "https://kotaku.com/ultra-sun-and-moon-shouts-out-the-time-iwata-helped-sav-1820765359"
+  },
+  {
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Satoru_Iwata"
+  },
+  {
+   "name": "Nintendo (Iwata Asks)",
+   "url": "https://iwataasks.nintendo.com/interviews/ds/pokemon/0/2"
+  },
+  {
+   "name": "GoNintendo",
+   "url": "https://gonintendo.com/contents/27004-did-you-know-gaming-details-satoru-iwata-s-work-on-pokemon-gold-silver"
+  },
+  {
+   "name": "Poképédia",
+   "url": "https://www.pokepedia.fr/Satoru_Iwata"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Kanto s'ouvre après la Ligue Pokémon",
+   "sources": [
+    "Poképédia",
+    "Wikipédia"
+   ]
+  },
+  {
+   "claim": "La légende : la compression d'Iwata aurait permis d'ajouter Kanto",
+   "sources": [
+    "Nintendo Life",
+    "Kotaku"
+   ]
+  },
+  {
+   "claim": "Un personnage d'Ultra-Soleil et Ultra-Lune raconte cette histoire",
+   "sources": [
+    "Kotaku",
+    "Wikipedia"
+   ]
+  },
+  {
+   "claim": "Iwata dirigeait HAL Laboratory et a créé des outils de compression",
+   "sources": [
+    "Kotaku (Iwata Asks)",
+    "Wikipédia"
+   ]
+  },
+  {
+   "claim": "Combats portés sur Nintendo 64 en une semaine environ, sans document technique",
+   "sources": [
+    "Kotaku (Iwata Asks)",
+    "Nintendo (Iwata Asks)"
+   ]
+  },
+  {
+   "claim": "2023, DidYouKnowGaming : l'algorithme, retouché depuis EarthBound, sert surtout la vitesse ; Kanto ajouté sans lui",
+   "sources": [
+    "Nintendo Life",
+    "Nintendo Life (origine du code)",
+    "GoNintendo"
+   ]
+  },
+  {
+   "claim": "Iwata devient président de Nintendo en 2002",
+   "sources": [
+    "Poképédia",
+    "Wikipedia"
+   ]
+  }
+ ]
+}

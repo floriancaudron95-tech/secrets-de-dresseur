@@ -114,6 +114,13 @@ const BY_TYPE: Record<string, (b: B) => void> = {
     });
   },
   stack: ({s, beat, add}) => { const c = (s.cards ?? []) as {at?: number}[]; c.forEach((q, k) => add(beat(q.at, 0.04 + k * (0.55 / c.length)), 'whoosh', 0.35)); },
+  fit: ({s, beat, w, add}) => {
+    if (s.headline) add(0, 'boom', 0.4);
+    const it = (s.items ?? []) as {at?: number}[]; it.forEach((q, k) => add(beat(q.at, 0.1 + k * 0.3) + 6, 'drop', 0.5));
+    if (num(s.hit)) { add(w(s.hit) - 20, 'rise', 0.3, 0.7); add(w(s.hit) + 2, 'boom', 0.5); add(w(s.hit) + 9, 'sparkle', 0.4); }
+    ((s.stamps ?? []) as {at?: number}[]).forEach((q) => add(beat(q.at, 0.6), 'stamp', 0.5));
+  },
+  race: ({s, beat, w, add}) => { const t = beat(s.at, 0.1); add(t, 'beep', 0.4); add(t + 3, 'whoosh', 0.4); if (num(s.until)) add(w(s.until), 'coin', 0.5); },
   outro: ({s, w, add}) => {
     if (s.verdict) add(2, 'stamp', 0.6);
     const pEnd = num(s.card) ? Math.max(12, w(s.card)) : 36;

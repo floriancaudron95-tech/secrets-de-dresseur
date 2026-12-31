@@ -1,0 +1,332 @@
+{
+ "episode": "ep010",
+ "num": 10,
+ "slug": "ep010-gold-silver-compression",
+ "v": 2,
+ "title": "La plus belle légende de Pokémon Or et Argent est fausse… à moitié",
+ "stamp": "LA LÉGENDE DE KANTO",
+ "accent": "or",
+ "category": "jeux",
+ "fps": 30,
+ "tail": 3.0,
+ "lead": 0.15,
+ "hookEnd": 10,
+ "hits": [
+  10,
+  50,
+  119
+ ],
+ "keywords": {
+  "iwata": "nom",
+  "satoru": "nom",
+  "hal": "nom",
+  "kanto": "nom",
+  "nintendo": "nom",
+  "ligue": "nom",
+  "didyouknowgaming": "nom",
+  "pokémon": "nom",
+  "or": "vedette",
+  "argent": "vedette",
+  "légende": "vedette",
+  "ultra-soleil": "vedette",
+  "earthbound": "vedette",
+  "génie": "vedette",
+  "fausse": "alerte",
+  "pleine": "alerte",
+  "moitié": "alerte",
+  "2023": "nombre",
+  "2002": "nombre",
+  "64": "nombre",
+  "vite": "alerte",
+  "semaine": "nombre"
+ },
+ "scenes": [
+  {
+   "id": "accroche",
+   "word": 0,
+   "music": "hook",
+   "type": "fit",
+   "headline": [
+    "OR ET ARGENT :",
+    "LA FAUSSE LÉGENDE"
+   ],
+   "items": [
+    {
+     "label": "JOHTO",
+     "color": "#4a9c4a",
+     "at": 0
+    },
+    {
+     "label": "KANTO",
+     "color": "#d85a3a",
+     "at": 4
+    }
+   ],
+   "stamps": [
+    {
+     "text": "FAUSSE",
+     "at": 10,
+     "until": 12
+    },
+    {
+     "text": "À MOITIÉ !",
+     "at": 12
+    }
+   ]
+  },
+  {
+   "id": "ligue",
+   "word": 14,
+   "music": "hype",
+   "type": "battle",
+   "foe": 149,
+   "ally": 157,
+   "text": "Tu bats la Ligue !",
+   "textAt": 16,
+   "hit": 18,
+   "faint": 20
+  },
+  {
+   "id": "kanto",
+   "word": 23,
+   "music": "triumph",
+   "type": "place",
+   "bg": "city",
+   "title": "KANTO",
+   "sub": "8 badges de plus",
+   "at": 26,
+   "pokemons": [
+    1,
+    4,
+    7,
+    25
+   ]
+  },
+  {
+   "id": "pleine",
+   "word": 30,
+   "music": "secret",
+   "type": "fit",
+   "title": "LA LÉGENDE",
+   "items": [
+    {
+     "label": "JOHTO",
+     "color": "#4a9c4a",
+     "at": 32,
+     "size": 0.62
+    },
+    {
+     "label": "KANTO",
+     "color": "#d85a3a",
+     "at": 35,
+     "size": 0.62
+    }
+   ]
+  },
+  {
+   "id": "genie",
+   "word": 38,
+   "music": "build",
+   "type": "quote",
+   "name": "SATORU IWATA",
+   "role": "Le génie de l'histoire",
+   "bg": "lab",
+   "at": 41,
+   "look": {
+    "hair": "#1c1a24",
+    "shirt": "#3a5fb0"
+   }
+  },
+  {
+   "id": "compresse",
+   "word": 43,
+   "music": "hype",
+   "type": "fit",
+   "wipe": false,
+   "title": "LA LÉGENDE",
+   "items": [
+    {
+     "label": "JOHTO",
+     "color": "#4a9c4a",
+     "at": 43,
+     "size": 0.62
+    },
+    {
+     "label": "KANTO",
+     "color": "#d85a3a",
+     "at": 44,
+     "size": 0.62
+    }
+   ],
+   "hit": 50
+  },
+  {
+   "id": "ultra",
+   "word": 52,
+   "music": "playful",
+   "type": "place",
+   "bg": "office",
+   "title": "ULTRA-SOLEIL",
+   "sub": "Chez Game Freak",
+   "at": 54
+  },
+  {
+   "id": "hal",
+   "word": 61,
+   "music": "context",
+   "type": "quote",
+   "name": "SATORU IWATA",
+   "role": "Président de HAL",
+   "bg": "office",
+   "at": 65,
+   "look": {
+    "hair": "#1c1a24",
+    "shirt": "#3a5fb0"
+   }
+  },
+  {
+   "id": "outils",
+   "word": 71,
+   "music": "context",
+   "type": "myth",
+   "bg": "lab",
+   "claim": "Iwata a créé des outils de compression",
+   "verdict": "VRAI",
+   "ok": true,
+   "at": 80
+  },
+  {
+   "id": "stadium",
+   "word": 83,
+   "music": "hype",
+   "type": "battle",
+   "foe": 130,
+   "ally": 9,
+   "text": "Une semaine environ !",
+   "textAt": 94,
+   "hit": 88
+  },
+  {
+   "id": "notice",
+   "word": 97,
+   "music": "playful",
+   "type": "console",
+   "screen": "text",
+   "lines": [
+    "NOTICE :",
+    "AUCUNE"
+   ],
+   "at": 98
+  },
+  {
+   "id": "enquete",
+   "word": 100,
+   "music": "secret",
+   "type": "place",
+   "bg": "lab",
+   "title": "L'ENQUÊTE",
+   "sub": "DidYouKnowGaming, 2023",
+   "at": 102
+  },
+  {
+   "id": "code",
+   "word": 106,
+   "music": "glitch",
+   "type": "console",
+   "screen": "glitch",
+   "at": 108
+  },
+  {
+   "id": "vitesse",
+   "word": 111,
+   "music": "hype",
+   "type": "race",
+   "title": "LA VITESSE !",
+   "items": [
+    {
+     "pokemon": 79,
+     "label": "AVANT"
+    },
+    {
+     "pokemon": 78,
+     "label": "APRÈS"
+    }
+   ],
+   "at": 114,
+   "until": 119
+  },
+  {
+   "id": "combat",
+   "word": 120,
+   "music": "hype",
+   "type": "battle",
+   "foe": 249,
+   "ally": 157,
+   "text": "Plus vite !",
+   "textAt": 124,
+   "hit": 128
+  },
+  {
+   "id": "earthbound",
+   "word": 130,
+   "music": "dream",
+   "type": "place",
+   "bg": "night",
+   "title": "EARTHBOUND",
+   "sub": "Le code vient de là",
+   "at": 133
+  },
+  {
+   "id": "sansmagie",
+   "word": 138,
+   "music": "triumph",
+   "type": "fit",
+   "title": "SANS LA LÉGENDE",
+   "items": [
+    {
+     "label": "JOHTO",
+     "color": "#4a9c4a",
+     "at": 138
+    },
+    {
+     "label": "KANTO",
+     "color": "#d85a3a",
+     "at": 141
+    }
+   ]
+  },
+  {
+   "id": "president",
+   "word": 147,
+   "music": "slow",
+   "type": "quote",
+   "name": "SATORU IWATA",
+   "role": "Président de Nintendo",
+   "bg": "stage",
+   "at": 152,
+   "look": {
+    "hair": "#1c1a24",
+    "shirt": "#3a5fb0"
+   }
+  },
+  {
+   "id": "outro",
+   "word": 157,
+   "music": "outro",
+   "type": "outro",
+   "question": "Et toi, tu y croyais, à la légende ?",
+   "card": 161,
+   "pokemon": 250
+  }
+ ],
+ "thumbnail": {
+  "pokemon": 250,
+  "lines": [
+   "LA FAUSSE",
+   "LÉGENDE",
+   "DE KANTO"
+  ],
+  "banner": "Le secret d'OR ET ARGENT",
+  "bannerHighlight": "OR ET ARGENT"
+ }
+}

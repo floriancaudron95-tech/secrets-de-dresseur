@@ -1,0 +1,121 @@
+{
+ "total": 1974,
+ "stampFrom": 110,
+ "endCard": 1843,
+ "scenes": [
+  {
+   "id": "accroche",
+   "type": "fit",
+   "from": 0,
+   "dur": 180
+  },
+  {
+   "id": "ligue",
+   "type": "battle",
+   "from": 180,
+   "dur": 93
+  },
+  {
+   "id": "kanto",
+   "type": "place",
+   "from": 273,
+   "dur": 75
+  },
+  {
+   "id": "pleine",
+   "type": "fit",
+   "from": 348,
+   "dur": 101
+  },
+  {
+   "id": "genie",
+   "type": "quote",
+   "from": 449,
+   "dur": 67
+  },
+  {
+   "id": "compresse",
+   "type": "fit",
+   "from": 516,
+   "dur": 97
+  },
+  {
+   "id": "ultra",
+   "type": "place",
+   "from": 613,
+   "dur": 119
+  },
+  {
+   "id": "hal",
+   "type": "quote",
+   "from": 732,
+   "dur": 120
+  },
+  {
+   "id": "outils",
+   "type": "myth",
+   "from": 852,
+   "dur": 101
+  },
+  {
+   "id": "stadium",
+   "type": "battle",
+   "from": 953,
+   "dur": 134
+  },
+  {
+   "id": "notice",
+   "type": "console",
+   "from": 1087,
+   "dur": 61
+  },
+  {
+   "id": "enquete",
+   "type": "place",
+   "from": 1148,
+   "dur": 85
+  },
+  {
+   "id": "code",
+   "type": "console",
+   "from": 1233,
+   "dur": 50
+  },
+  {
+   "id": "vitesse",
+   "type": "race",
+   "from": 1283,
+   "dur": 107
+  },
+  {
+   "id": "combat",
+   "type": "battle",
+   "from": 1390,
+   "dur": 103
+  },
+  {
+   "id": "earthbound",
+   "type": "place",
+   "from": 1493,
+   "dur": 97
+  },
+  {
+   "id": "sansmagie",
+   "type": "fit",
+   "from": 1590,
+   "dur": 95
+  },
+  {
+   "id": "president",
+   "type": "quote",
+   "from": 1685,
+   "dur": 129
+  },
+  {
+   "id": "outro",
+   "type": "outro",
+   "from": 1814,
+   "dur": 160
+  }
+ ]
+}

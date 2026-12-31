@@ -1,0 +1,24 @@
+{"facts":[
+{"claim":"Kanto s'ouvre après la Ligue Pokémon","proofs":[
+ {"source":"Poképédia","url":"https://www.pokepedia.fr/Pok%C3%A9mon_Versions_Or_et_Argent","quote":"Kanto est visitable après avoir battu la Ligue Pokémon"},
+ {"source":"Wikipédia","url":"https://fr.wikipedia.org/wiki/Pok%C3%A9mon_Or_et_Argent","quote":"Il a ensuite accès à la région de Kanto"}]},
+{"claim":"La légende : la compression d'Iwata aurait permis d'ajouter Kanto","proofs":[
+ {"source":"Nintendo Life","url":"https://www.nintendolife.com/news/2023/10/new-details-emerge-on-satoru-iwatas-work-on-pokemon-gold-and-silver","quote":"The rumour goes that Iwata created a compression code that significantly decreased the size of the games, thus allowing Game Freak to include the original Kanto region"},
+ {"source":"Kotaku","url":"https://kotaku.com/ultra-sun-and-moon-shouts-out-the-time-iwata-helped-sav-1820765359","quote":"Actually, they had no idea how to make it all fit onto a Game"}]},
+{"claim":"Un personnage d'Ultra-Soleil et Ultra-Lune raconte cette histoire","proofs":[
+ {"source":"Kotaku","url":"https://kotaku.com/ultra-sun-and-moon-shouts-out-the-time-iwata-helped-sav-1820765359","quote":"When we were having trouble fitting all the data in for Gold and Silver"},
+ {"source":"Wikipedia","url":"https://en.wikipedia.org/wiki/Satoru_Iwata","quote":"they were having trouble getting data onto the Game Boy Color game cards until they were helped by an"}]},
+{"claim":"Iwata dirigeait HAL Laboratory et a créé des outils de compression","proofs":[
+ {"source":"Kotaku (Iwata Asks)","url":"https://kotaku.com/ultra-sun-and-moon-shouts-out-the-time-iwata-helped-sav-1820765359","quote":"You were kind enough to create those tools"},
+ {"source":"Wikipédia","url":"https://fr.wikipedia.org/wiki/Pok%C3%A9mon_Or_et_Argent","quote":"le président de HAL Laboratory , apporte son aide à l'équipe de développement en créant de nouveaux outils pour la compression du code graphique"}]},
+{"claim":"Combats portés sur Nintendo 64 en une semaine environ, sans document technique","proofs":[
+ {"source":"Kotaku (Iwata Asks)","url":"https://kotaku.com/ultra-sun-and-moon-shouts-out-the-time-iwata-helped-sav-1820765359","quote":"Iwata-san had been able to port it over in about a week"},
+ {"source":"Nintendo (Iwata Asks)","url":"https://iwataasks.nintendo.com/interviews/ds/pokemon/0/2","excerpt":"You'd normally expect there to be a specification document, but there was nothing of the sort…"}]},
+{"claim":"2023, DidYouKnowGaming : l'algorithme, retouché depuis EarthBound, sert surtout la vitesse ; Kanto ajouté sans lui","proofs":[
+ {"source":"Nintendo Life","url":"https://www.nintendolife.com/news/2023/10/new-details-emerge-on-satoru-iwatas-work-on-pokemon-gold-and-silver","quote":"wasn't centred around the games' size, but rather their speed"},
+ {"source":"Nintendo Life (origine du code)","url":"https://www.nintendolife.com/news/2023/10/new-details-emerge-on-satoru-iwatas-work-on-pokemon-gold-and-silver","quote":"which is a tweaked version of the same found in EarthBound"},
+ {"source":"GoNintendo","url":"https://gonintendo.com/contents/27004-did-you-know-gaming-details-satoru-iwata-s-work-on-pokemon-gold-silver","excerpt":"Satoru Iwata did indeed write up an algorithm for Pokemon Gold and Silver, but it was about speed – not size. Iwata's code saves a fraction of a second at the start of battles, when Pokemon come out"}]},
+{"claim":"Iwata devient président de Nintendo en 2002","proofs":[
+ {"source":"Poképédia","url":"https://www.pokepedia.fr/Satoru_Iwata","quote":"En mai 2002"},
+ {"source":"Wikipedia","url":"https://en.wikipedia.org/wiki/Satoru_Iwata","quote":"retired on May 24, 2002"}]}
+]}

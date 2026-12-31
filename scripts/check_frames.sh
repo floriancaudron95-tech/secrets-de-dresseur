@@ -2,6 +2,7 @@
 # Contrôle rapide avant rendu complet (environ 1 min) : images fixes choisies, en parallèle.
 #   bash scripts/check_frames.sh <slug> 0 60 130 …   -> out/<slug>/frames/planche.png
 cd "$(dirname "$0")/.."; E=$1; shift; O=out/$E; S=out/$E/frames; mkdir -p $S
+python3 scripts/sprites.py --episode $E >/dev/null && python3 scripts/fetch_cards.py $E >/dev/null || exit 1
 node -e "const fs=require('fs'),d='episodes/$E';fs.writeFileSync('$O/props.json',JSON.stringify({spec:JSON.parse(fs.readFileSync(d+'/episode.json')),words:JSON.parse(fs.readFileSync(d+'/words.json')),withAudio:false,showSafe:false}))"
 rm -rf $S/bundle $S/st*.png; npx remotion bundle --out-dir="$PWD/$S/bundle" --log=error >/dev/null 2>&1
 printf '%s\n' "$@" | xargs -P 4 -I{} sh -c "npx remotion still $S/bundle Episode $S/st{}.png --props=$O/props.json --frame={} --scale=0.3 --log=error 2>&1 | grep -i 'error' | head -2"
