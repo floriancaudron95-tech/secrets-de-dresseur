@@ -17,4 +17,7 @@ for cat in deficit:
                           "mix_actuel": count, "ordre_des_besoins": deficit}, ensure_ascii=False, indent=1))
         break
 else:
+    _b = json.load(open(os.path.join(ROOT, "editorial", "backlog.json")))
+    _r = [x for x in (_b if isinstance(_b, list) else _b.get("topics", [])) if x.get("status") == "prêt"]
+    if _r: print(json.dumps({"reprendre": _r[0], "consigne": "épisode déjà fabriqué : ne rien produire, reprendre à l'étape 11"}, ensure_ascii=False, indent=1)); raise SystemExit
     print("backlog vide : ajouter des sujets")
