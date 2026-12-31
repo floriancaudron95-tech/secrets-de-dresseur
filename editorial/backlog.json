@@ -92,14 +92,12 @@
   {
    "id": "gold-silver-compression",
    "category": "jeux",
-   "status": "prêt",
+   "status": "produit",
    "angle": "Comment Satoru Iwata a fait tenir Kanto dans Or et Argent grâce à la compression.",
    "leads": [
     "Iwata Asks HGSS",
     "Shigeki Morimoto (interview 2018)"
-   ],
-   "slug": "ep010-gold-silver-compression",
-   "note": "Fabriqué et hébergé le 31/12/2026 ; Buffer a refusé YouTube (offre gratuite). À programmer pour le 2027-01-06."
+   ]
   },
   {
    "id": "rhydon-first",

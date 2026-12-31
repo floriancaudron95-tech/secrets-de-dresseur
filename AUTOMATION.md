@@ -164,7 +164,7 @@ Ce runbook décrit une production complète : un épisode, de la recherche à la
 
 **Problème côté Buffer.**
 - File pleine : attendre le prochain run.
-- « Automatic publishing to YouTube is not available on the Free plan » (depuis le 31/12/2026) : l'offre gratuite ne publie plus sur YouTube toute seule. Ne rien programmer, notifier. L'auteur doit choisir : offre payante, rappel manuel (« Notify Me »), ou YouTube à la main.
+- YouTube : l'offre gratuite de Buffer refuse la publication automatique depuis le 31/12/2026. Choix de l'auteur : rappel manuel (`schedulingType: notification`, par défaut dans `buffer_payloads.py`), TikTok et Facebook en automatique. Le rappeler dans la notification de fin.
 - Épisode déjà fabriqué mais pas programmé (statut « prêt » dans `backlog.json`) : ne pas en produire un nouveau, reprendre à l'étape 11.
 - Autre erreur : notifier.
 

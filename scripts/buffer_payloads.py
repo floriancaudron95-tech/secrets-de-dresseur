@@ -4,6 +4,7 @@
 Par défaut la vidéo est donnée par URL (accepté le 27/12/2026, bien que la doc de l'outil n'annonce plus que l'identifiant).
 Si Buffer refuse l'URL : upload_asset (url), attendre « ready » (list_assets), puis --asset <id>. upload_asset demande que l'auteur reconnecte Buffer avec les nouvelles autorisations.
 Mention « contenu généré par IA » activée sur YouTube et TikTok (test de l'auteur, à partir de l'épisode #005 : comparer les statistiques avec #002–#004, publiés sans).
+YouTube part en rappel manuel (choix de l'auteur, 31/12/2026 : l'offre gratuite de Buffer refuse l'automatique) ; --youtube-auto si l'offre change.
 Le texte Facebook porte les sources (le 1er commentaire est réservé aux offres payantes de Buffer)."""
 import json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -16,7 +17,7 @@ media = {"id": arg("--asset")} if "--asset" in sys.argv else {"url": url}
 cover = int(p.get("coverMs", 3000))
 yt = p["youtube"]
 posts = [
-    {"channelId": ch["youtube"], "schedulingType": "automatic", "mode": "customScheduled", "dueAt": arg("--youtube"), "text": yt["text"],
+    {"channelId": ch["youtube"], "schedulingType": "automatic" if "--youtube-auto" in sys.argv else "notification", "mode": "customScheduled", "dueAt": arg("--youtube"), "text": yt["text"],
      "assets": [{"video": {**media, "metadata": {"thumbnailOffset": cover, "title": yt["title"]}}}],
      "metadata": {"youtube": {"type": "short", "title": yt["title"], "categoryId": "20", "isAiGenerated": True, "madeForKids": False,
                               "privacy": "public", "notifySubscribers": True, "license": "youtube", "embeddable": True}}},
